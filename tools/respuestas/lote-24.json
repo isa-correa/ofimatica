@@ -150,10 +150,10 @@
   "justificaciones": [
    "",
    "",
-   "Es esta. El **Centro de actividades** (hoy Centro de notificaciones) con **Administrar notificaciones** gestiona los avisos y no dice nada de la versión de Windows. Por eso es la falsa y la que hay que marcar.",
+   "Es esta. El **Centro de notificaciones** con **Administrar notificaciones** gestiona los avisos y no dice nada de la versión de Windows. Por eso es la falsa y la que hay que marcar.",
    ""
   ],
-  "ojo": "Las tres ciertas son: **winver** en la búsqueda, clic derecho en **Este equipo > Propiedades** y **Configuración > Sistema > Acerca de**. La pregunta pide la INCORRECTA, así que la que no funciona es la buena."
+  "ojo": "Las tres ciertas son: **winver** en la búsqueda, clic derecho en **Este equipo > Propiedades** y **Configuración > Sistema > Información**. La pregunta pide la INCORRECTA, así que la que no funciona es la buena."
  },
  "w-in-01-052": {
   "bloque": "word-insertar",
@@ -2003,7 +2003,7 @@
    "",
    ""
   ],
-  "ojo": "En Windows 10 se llamaba **Centro de actividades**, un nombre que aún usan algunas preguntas antiguas. Accesibilidad es otro apartado de la Configuración."
+  "ojo": "En Windows 10 se llamaba **Centro de actividades**, y el examen de mayo de 2026 todavía usó ese nombre. Accesibilidad es otro apartado de la Configuración."
  },
  "ia-in-07-046": {
   "bloque": "ia-general",

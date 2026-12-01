@@ -3669,9 +3669,9 @@
    "enunciado": "Entre los formatos de archivo que son compatibles con Word, la extensión .dotm indica:",
    "opciones": [
     "Documento de archivo binario para Word 97-Word 2003.",
-    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
+    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
    ],
    "correcta": 2
   },
@@ -8799,8 +8799,8 @@
    "enunciado": "Señale la respuesta INCORRECTA si queremos visualizar la versión de Windows que estamos utilizando:",
    "opciones": [
     "En el Explorador de archivos, clic derecho en Este equipo, y en el menú contextual, clic en Propiedades.",
-    "Clic en el menú Inicio > Configuración > Sistema > Acerca de.",
-    "Abrir el Centro de actividades y hacer clic en Administrar notificaciones.",
+    "Clic en el menú Inicio > Configuración > Sistema > Información.",
+    "Abrir el Centro de notificaciones y hacer clic en Administrar notificaciones.",
     "En la barra de búsqueda del menú Inicio escribir \"winver\" (sin comillas) y presionar la tecla Intro."
    ],
    "correcta": 2
@@ -8984,21 +8984,6 @@
     "HTTPS."
    ],
    "correcta": 2
-  },
-  {
-   "id": "int-in-01-066",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2019 ord.",
-   "n": 66,
-   "enunciado": "¿Cómo se llama el servicio que se ocupa de hospedar, servir, y mantener archivos para sitios web, ofrecido por empresas denominadas ISPs (Internet Service Provider)?",
-   "opciones": [
-    "Comercio electrónico.",
-    "ERP (Enterprise Resource Planning).",
-    "CRM (Customer relationship management).",
-    "Hosting o alojamiento web."
-   ],
-   "correcta": 3
   },
   {
    "id": "int-in-01-067",
@@ -9351,7 +9336,7 @@
    "origen": "oficiales",
    "test": "INAP 2019 extra",
    "n": 61,
-   "enunciado": "¿Cuál de los siguientes procedimientos permite cambiar el nivel de protección contra correo electrónico no deseado en Outlook 365?",
+   "enunciado": "¿Cuál de los siguientes procedimientos permite cambiar el nivel de protección contra correo electrónico no deseado en Outlook 365 clásico?",
    "opciones": [
     "Hacer clic en Inicio > Enviar y recibir > Opciones > Opciones de correo no deseado.",
     "Hacer clic en Inicio > Correo no deseado > Opciones para el correo electrónico no deseado.",
@@ -9366,7 +9351,7 @@
    "origen": "oficiales",
    "test": "INAP 2019 extra",
    "n": 62,
-   "enunciado": "¿Cuál de los siguientes es un procedimiento correcto para crear una firma de correo electrónico en Outlook?",
+   "enunciado": "¿Cuál de los siguientes es un procedimiento correcto para crear una firma de correo electrónico en Outlook clásico?",
    "opciones": [
     "No se puede crear una firma de texto para mensajes salientes sin un certificado de firma digital.",
     "Pestaña Inicio > \"Nuevo correo electrónico\". En el grupo Nombres de la pestaña Mensaje, elegir \"Libreta de direcciones\". Buscamos y seleccionamos nuestro usuario. Doble clic sobre el usuario y se insertará la tarjeta de visita en el cuerpo del mensaje.",
@@ -9654,9 +9639,9 @@
    "enunciado": "Entre los formatos de archivo que son compatibles con Word, la extensión .dotm indica:",
    "opciones": [
     "Documento de archivo binario para Word 97-Word 2003.",
-    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
+    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
    ],
    "correcta": 2
   },
@@ -9689,21 +9674,6 @@
     "Error en el cálculo"
    ],
    "correcta": 1
-  },
-  {
-   "id": "acc-in-03-056",
-   "tema": "access",
-   "origen": "oficiales",
-   "test": "INAP 2022 ord.",
-   "n": 56,
-   "enunciado": "Cuál de las siguientes opciones sobre Microsoft Access 365 es correcta:",
-   "opciones": [
-    "Access 365 no permite la ordenación en la Hoja de propiedades para formularios e informes.",
-    "Access 365 no es compatible con el tipo de datos Número grande (bigint).",
-    "Access 365 no permite la importación o vinculación a datos almacenados en archivos dBASE.",
-    "Access 365 ha establecido mejoras en la caja Tell Me."
-   ],
-   "correcta": 3
   },
   {
    "id": "acc-in-03-058",
@@ -9811,21 +9781,6 @@
    "correcta": 2
   },
   {
-   "id": "int-in-03-066",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2022 ord.",
-   "n": 66,
-   "enunciado": "¿Qué es FTP?",
-   "opciones": [
-    "Un protocolo para conectar ordenadores a Internet.",
-    "Un protocolo de transferencia de ficheros.",
-    "Un protocolo de envío de correo.",
-    "Un tipo de servidor web."
-   ],
-   "correcta": 1
-  },
-  {
    "id": "acc-in-03-067",
    "tema": "access",
    "origen": "oficiales",
@@ -9854,21 +9809,6 @@
     "Opciones de configuración de los contactos."
    ],
    "correcta": 0
-  },
-  {
-   "id": "int-in-03-069",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2022 ord.",
-   "n": 69,
-   "enunciado": "Indique cuál es el comando que se utiliza para comprobar el estado de la comunicación del ordenador local con uno o varios equipos remotos de una red que ejecuten IP:",
-   "opciones": [
-    "Ipconfig",
-    "Ping",
-    "Netstat",
-    "Address"
-   ],
-   "correcta": 1
   },
   {
    "id": "bas-in-03-070",
@@ -10216,21 +10156,6 @@
    "correcta": 1
   },
   {
-   "id": "int-in-04-064",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2022 extra",
-   "n": 64,
-   "enunciado": "¿Cuál de los siguientes bloques de direcciones TCP/IP está reservado para redes privadas?",
-   "opciones": [
-    "172.16.0.0 – 172.31.255.255",
-    "11.0.0.0 – 11.255.255.255",
-    "195.166.0.0 – 195.166.255.255",
-    "175.16.0.0 – 175.16.255.255"
-   ],
-   "correcta": 0
-  },
-  {
    "id": "out-in-04-065",
    "tema": "outlook",
    "origen": "oficiales",
@@ -10289,21 +10214,6 @@
     "Archivar"
    ],
    "correcta": 3
-  },
-  {
-   "id": "int-in-04-069",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2022 extra",
-   "n": 69,
-   "enunciado": "Según el modelo TCP/IP, el protocolo telnet pertenece a la capa de:",
-   "opciones": [
-    "Aplicación",
-    "Transporte",
-    "Internet",
-    "Sesión"
-   ],
-   "correcta": 0
   },
   {
    "id": "int-in-04-070",
@@ -10641,7 +10551,7 @@
    "origen": "oficiales",
    "test": "INAP 14 dic. 2024",
    "n": 64,
-   "enunciado": "¿Cuál de los siguientes elementos permite administrar el tamaño del buzón de correo en Outlook 365?",
+   "enunciado": "¿Cuál de los siguientes elementos permite administrar el tamaño del buzón de correo en Outlook 365 clásico?",
    "opciones": [
     "Preferencias de descarga.",
     "Pasos rápidos.",
@@ -10816,21 +10726,6 @@
    "correcta": 3
   },
   {
-   "id": "int-in-06-047",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP 2024 extra",
-   "n": 47,
-   "enunciado": "¿Qué es una dirección IP?",
-   "opciones": [
-    "La dirección de la página principal de un sitio web.",
-    "Una dirección única que identifica a un dispositivo en Internet o en una red local.",
-    "La dirección donde se encuentra la sede corporativa de una empresa.",
-    "Un enlace que lleva a la página de inicio de la empresa."
-   ],
-   "correcta": 1
-  },
-  {
    "id": "win-in-06-048",
    "tema": "windows",
    "origen": "oficiales",
@@ -10956,7 +10851,7 @@
    "origen": "oficiales",
    "test": "INAP 2024 extra",
    "n": 57,
-   "enunciado": "¿Cuál de las siguientes opciones es correcta con respecto a la Búsqueda disponible en la barra de herramientas de Windows 11?",
+   "enunciado": "¿Cuál de las siguientes opciones es correcta con respecto a la Búsqueda disponible en la barra de tareas de Windows 11?",
    "opciones": [
     "La búsqueda siempre se realiza en bibliotecas y escritorio y no es posible ningún tipo de personalización.",
     "Es posible personalizar las ubicaciones en donde se realizan las búsquedas, incluyendo las carpetas localizadas en OneDrive.",
@@ -11214,7 +11109,7 @@
    "enunciado": "¿Cuál de las siguientes opciones permite acceder a las notificaciones de Windows 11?",
    "opciones": [
     "Las notificaciones están en la sección Accesibilidad de la Configuración, a la que se accede desde el menú de Inicio de Windows.",
-    "Las notificaciones están en el Centro de actividades, al que se acceden haciendo clic en el icono del Área de calendario y notificación en la esquina inferior derecha de la barra de tareas.",
+    "Las notificaciones están en el Centro de notificaciones, al que se accede haciendo clic en la fecha y la hora, en la esquina inferior derecha de la barra de tareas.",
     "Las notificaciones están disponibles en el accesorio Noticias, al que se accede desde el menú de Inicio de Windows.",
     "Las notificaciones están en el Menú de Windows, al que se accede en el icono de la barra de tareas o mediante la tecla Windows."
    ],
@@ -11982,21 +11877,6 @@
     "Devolverá correos que contengan la cadena 9876, aunque haya espacios entre los números.",
     "Devolverá correos que contengan la cadena 9876, independientemente de la posición que ocupe cada número.",
     "No devolverá ningún resultado, ya que solo hace búsquedas de texto."
-   ],
-   "correcta": 0
-  },
-  {
-   "id": "int-in-08-067",
-   "tema": "internet",
-   "origen": "oficiales",
-   "test": "INAP julio 2026 extra",
-   "n": 67,
-   "enunciado": "¿Cuál es la función principal del protocolo DNS en internet?",
-   "opciones": [
-    "Traducir nombres de dominio a direcciones IP.",
-    "Transferir archivos entre servidores.",
-    "Proteger las comunicaciones web de posibles amenazas.",
-    "Enviar correos electrónicos."
    ],
    "correcta": 0
   },

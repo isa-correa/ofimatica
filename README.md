@@ -26,6 +26,9 @@ Para añadir tests nuevos (por ejemplo más de Excel): se meten en `informatica-
 ## Práctica del temario nuevo (convocatoria de 2026)
 `tools/practica-temario.json`: 60 preguntas propias, no oficiales, de lo que entra nuevo en el bloque VI (asistentes de IA, Teams y OneDrive), 20 de cada, con la explicación junto a la pregunta y la fuente en `precepto`. Salen con la procedencia «Práctica del temario nuevo». Para cambiarlas, se edita ese archivo y se repiten los pasos 1 y 5.
 
+## Retiradas y actualizadas
+`tools/retiradas.json` lista las preguntas que no salen en la app, con el motivo (fuera del temario 2026 o anticuadas sin arreglo). Siguen en sus archivos de origen: para recuperar una, se borra su línea y se repiten los pasos 1 y 5. Los textos con nombres de Windows 10 u opciones repetidas se han corregido en `tools/oficiales-repo.json`.
+
 ## Probar en local
 ```bash
 python3 -m http.server 8765

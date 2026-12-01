@@ -77,6 +77,8 @@ def main():
     n_repo = oficiales_del_repo(preguntas)
     for p in json.load(open(PRACTICA, encoding="utf8"))["preguntas"]:
         preguntas.append({k: p[k] for k in ("id", "tema", "origen", "test", "n", "enunciado", "opciones", "correcta")})
+    retiradas = json.load(open("tools/retiradas.json", encoding="utf8"))
+    preguntas = [p for p in preguntas if p["id"] not in retiradas]
     json.dump({"preguntas": preguntas}, open(DESTINO, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print(n_repo, "oficiales del repo incorporadas")
     print(len(preguntas), "preguntas →", DESTINO, "·", len(fuera), "apartadas por faltar la imagen:", ", ".join(fuera))

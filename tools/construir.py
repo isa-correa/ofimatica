@@ -41,6 +41,8 @@ NOMBRES = {"word": "Tema 4 · Word 365", "excel": "Tema 5 · Excel 365", "window
            "outlook": "Outlook 365, Teams y OneDrive", "internet": "Internet y redes", "ia": "Inteligencia artificial y Copilot",
            "basica": "Informática básica"}
 TEMAS = list(BLOQUES)
+for i in json.load(open("tools/retiradas.json", encoding="utf8")):
+    R.pop(i, None)
 validos = {b for bl in BLOQUES.values() for b, _ in bl}
 norm = lambda x: re.sub(r"\W+", "", x.lower())
 clave = lambda p: norm(p["enunciado"]) + "|" + "|".join(sorted(map(norm, p["opciones"])))

@@ -164,12 +164,12 @@
    "cat": "windows",
    "exam": "2019 · ord.",
    "n": 51,
-   "badge": "oficial",
+   "badge": "actualizada",
    "enunciado": "Señale la respuesta INCORRECTA si queremos visualizar la versión de Windows que estamos utilizando:",
    "opciones": [
     "En el Explorador de archivos, clic derecho en Este equipo, y en el menú contextual, clic en Propiedades.",
-    "Clic en el menú Inicio > Configuración > Sistema > Acerca de.",
-    "Abrir el Centro de actividades y hacer clic en Administrar notificaciones.",
+    "Clic en el menú Inicio > Configuración > Sistema > Información.",
+    "Abrir el Centro de notificaciones y hacer clic en Administrar notificaciones.",
     "En la barra de búsqueda del menú Inicio escribir \"winver\" (sin comillas) y presionar la tecla Intro."
    ],
    "correcta": 2,
@@ -794,7 +794,7 @@
    "exam": "2019 · extra",
    "n": 61,
    "badge": "actualizada",
-   "enunciado": "¿Cuál de los siguientes procedimientos permite cambiar el nivel de protección contra correo electrónico no deseado en Outlook 365?",
+   "enunciado": "¿Cuál de los siguientes procedimientos permite cambiar el nivel de protección contra correo electrónico no deseado en Outlook 365 clásico?",
    "opciones": [
     "Hacer clic en Inicio > Enviar y recibir > Opciones > Opciones de correo no deseado.",
     "Hacer clic en Inicio > Correo no deseado > Opciones para el correo electrónico no deseado.",
@@ -810,8 +810,8 @@
    "cat": "outlook",
    "exam": "2019 · extra",
    "n": 62,
-   "badge": "oficial",
-   "enunciado": "¿Cuál de los siguientes es un procedimiento correcto para crear una firma de correo electrónico en Outlook?",
+   "badge": "actualizada",
+   "enunciado": "¿Cuál de los siguientes es un procedimiento correcto para crear una firma de correo electrónico en Outlook clásico?",
    "opciones": [
     "No se puede crear una firma de texto para mensajes salientes sin un certificado de firma digital.",
     "Pestaña Inicio > \"Nuevo correo electrónico\". En el grupo Nombres de la pestaña Mensaje, elegir \"Libreta de direcciones\". Buscamos y seleccionamos nuestro usuario. Doble clic sobre el usuario y se insertará la tarjeta de visita en el cuerpo del mensaje.",
@@ -1137,9 +1137,9 @@
    "enunciado": "Entre los formatos de archivo que son compatibles con Word, la extensión .dotm indica:",
    "opciones": [
     "Documento de archivo binario para Word 97-Word 2003.",
-    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
-    "Plantilla para crear nuevos archivos de Word 365, Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
+    "Documento de archivo basado en XML y habilitado para macros para Word 365, Word 2013, Word 2010 y Office Word 2007. Almacena código de macros PHP.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que contienen macros.",
+    "Plantilla para crear nuevos archivos de Word 365, Word 2013, Word 2010 y Office Word 2007 que no contienen macros."
    ],
    "correcta": 2,
    "why": "La terminación t indica plantilla y la m final, que admite macros: .dotm es plantilla con macros, .dotx plantilla sin macros, .docm documento con macros y .doc el formato binario antiguo.",
@@ -2255,8 +2255,8 @@
    "cat": "outlook",
    "exam": "14 dic. 2024",
    "n": 64,
-   "badge": "oficial",
-   "enunciado": "¿Cuál de los siguientes elementos permite administrar el tamaño del buzón de correo en Outlook 365?",
+   "badge": "actualizada",
+   "enunciado": "¿Cuál de los siguientes elementos permite administrar el tamaño del buzón de correo en Outlook 365 clásico?",
    "opciones": [
     "Preferencias de descarga.",
     "Pasos rápidos.",
@@ -2613,7 +2613,7 @@
    "exam": "2024 · extra",
    "n": 57,
    "badge": "actualizada",
-   "enunciado": "¿Cuál de las siguientes opciones es correcta con respecto a la Búsqueda disponible en la barra de herramientas de Windows 11?",
+   "enunciado": "¿Cuál de las siguientes opciones es correcta con respecto a la Búsqueda disponible en la barra de tareas de Windows 11?",
    "opciones": [
     "La búsqueda siempre se realiza en bibliotecas y escritorio y no es posible ningún tipo de personalización.",
     "Es posible personalizar las ubicaciones en donde se realizan las búsquedas, incluyendo las carpetas localizadas en OneDrive.",
@@ -2901,11 +2901,11 @@
    "cat": "windows",
    "exam": "23 mayo 2026",
    "n": 45,
-   "badge": "oficial",
+   "badge": "actualizada",
    "enunciado": "¿Cuál de las siguientes opciones permite acceder a las notificaciones de Windows 11?",
    "opciones": [
     "Las notificaciones están en la sección Accesibilidad de la Configuración, a la que se accede desde el menú de Inicio de Windows.",
-    "Las notificaciones están en el Centro de actividades, al que se acceden haciendo clic en el icono del Área de calendario y notificación en la esquina inferior derecha de la barra de tareas.",
+    "Las notificaciones están en el Centro de notificaciones, al que se accede haciendo clic en la fecha y la hora, en la esquina inferior derecha de la barra de tareas.",
     "Las notificaciones están disponibles en el accesorio Noticias, al que se accede desde el menú de Inicio de Windows.",
     "Las notificaciones están en el Menú de Windows, al que se accede en el icono de la barra de tareas o mediante la tecla Windows."
    ],
