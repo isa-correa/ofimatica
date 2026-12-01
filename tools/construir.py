@@ -33,9 +33,11 @@ BLOQUES = {
     "outlook": [("outlook-general", "Outlook 365"),
                 ("outlook-teams", "Microsoft Teams"),
                 ("outlook-onedrive", "OneDrive")],
-    "internet": [("internet-general", "Internet y redes")],
+    "internet": [("internet-general", "Internet y redes"),
+                 ("internet-navegadores", "Navegadores web")],
     "ia": [("ia-general", "Asistentes de IA: uso, riesgos y Copilot")],
-    "basica": [("basica-general", "Informática básica")],
+    "basica": [("basica-general", "Informática básica"),
+               ("basica-seguridad", "Seguridad de la información")],
 }
 NOMBRES = {"word": "Tema 4 · Word 365", "excel": "Tema 5 · Excel 365", "windows": "Windows 11", "access": "Access 365",
            "outlook": "Outlook 365, Teams y OneDrive", "internet": "Internet y redes", "ia": "Inteligencia artificial y Copilot",

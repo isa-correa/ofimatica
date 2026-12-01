@@ -1400,6 +1400,1851 @@
     "No. Sí se puede mover.",
     "Es esta. **Mover** no es copiar: el archivo deja de estar en OneDrive."
    ]
+  },
+  {
+   "id": "ia-pr2-001",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 1,
+   "enunciado": "Una funcionaria quiere ayuda de un asistente de IA para redactar la respuesta a la queja de un ciudadano concreto. ¿Cuál es la forma más adecuada de pedírsela?",
+   "opciones": [
+    "Pegar la queja completa, porque el uso es profesional, se limita a ese expediente y no es particular.",
+    "Describir un caso ficticio equivalente, sin datos que permitan identificar a la persona.",
+    "Pegar la queja completa quitando solo la firma del ciudadano.",
+    "Pegar la queja completa y pedir después al asistente que la olvide."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Cuidado con lo que le confIAs (decálogo, enero 2026)",
+   "justificaciones": [
+    "No. El motivo profesional **no autoriza** a volcar datos personales en la herramienta.",
+    "Es esta. La AEPD aconseja **describir un caso ficticio** para no aportar detalles que identifiquen a nadie.",
+    "No. Quedan otros datos identificativos: **nombre, dirección, DNI** o detalles del caso.",
+    "No. Cuando lo pegas, los datos **ya se han enviado**. Pedir que olvide no lo deshace."
+   ]
+  },
+  {
+   "id": "ia-pr2-002",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 2,
+   "enunciado": "¿Cuál de estos datos NO debería considerarse un problema al incluirlo en una consulta a un asistente de IA?",
+   "opciones": [
+    "El texto de una norma ya publicada en el BOE que quieres resumir.",
+    "El número de teléfono de un compañero para redactarle un aviso.",
+    "El informe médico de una persona para que lo explique.",
+    "El contrato aún sin firmar de un proveedor para revisar sus cláusulas."
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Cuidado con lo que le confIAs (decálogo, enero 2026)",
+   "justificaciones": [
+    "Es esta. Es **información pública** y no identifica a ninguna persona en una situación privada.",
+    "No. El teléfono es un **dato personal**.",
+    "No. Es información **sensible** de salud.",
+    "No. Es información **contractual y confidencial** de la entidad."
+   ]
+  },
+  {
+   "id": "ia-pr2-003",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 3,
+   "enunciado": "Según la AEPD, ¿cuál es la diferencia clave entre un asistente de IA que solo responde y un agente de IA?",
+   "opciones": [
+    "El agente nunca se equivoca porque comprueba sus acciones antes de ejecutarlas.",
+    "El agente puede actuar en tu nombre, así que un error puede ser un correo enviado o una compra hecha.",
+    "El agente no necesita permisos de acceso, porque trabaja siempre con información previamente anonimizada.",
+    "El agente solo funciona sin conexión a internet y por eso es más seguro."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. Los agentes **también fallan**, y sus fallos tienen consecuencias directas.",
+    "Es esta. El paso de **responder a actuar** cambia la naturaleza de los errores.",
+    "No. Necesita **accesos**, y por eso hay que limitarlos.",
+    "No. Un agente suele conectarse a **correo, agenda o servicios** en línea."
+   ]
+  },
+  {
+   "id": "ia-pr2-004",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 4,
+   "enunciado": "Un agente de IA te pide acceso para preparar y enviar convocatorias de reunión. ¿Qué configuración es la más prudente?",
+   "opciones": [
+    "Marcar “permitir siempre” en las convocatorias, para que no te interrumpa en las tareas que son repetitivas.",
+    "Darle solo los permisos imprescindibles y exigir tu confirmación antes de cada envío.",
+    "Escribirle en el chat que no envíe nada raro, sin tocar los permisos.",
+    "Darle acceso completo al correo y revisar los envíos una vez al mes."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. La AEPD advierte de que no se marque sin comprender **todo su alcance**.",
+    "Es esta. **Mínimos permisos** y la regla de que el agente prepara y la persona aprueba.",
+    "No. Las instrucciones orientan, pero **no sustituyen** a los permisos ni a las confirmaciones.",
+    "No. El acceso es **excesivo** y la revisión llega cuando el daño ya está hecho."
+   ]
+  },
+  {
+   "id": "ia-pr2-005",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 5,
+   "enunciado": "Un agente de IA revisa un correo que contiene texto blanco sobre fondo blanco con órdenes para reenviar documentos a un tercero. ¿De qué riesgo se trata?",
+   "opciones": [
+    "De un sesgo de los datos con los que se entrenó el agente.",
+    "De instrucciones ocultas dirigidas al agente para que haga algo distinto de lo pedido.",
+    "De una alucinación, porque el agente se inventa una orden de reenvío que en realidad no existe en el correo.",
+    "De un keylogger instalado en el equipo a través del correo."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. El **sesgo** es una inclinación sistemática en los resultados.",
+    "Es esta. Pueden ir en **correos, webs, documentos o invitaciones**, incluso invisibles a la vista.",
+    "No. La orden **sí existe** en el correo. Alucinar es inventar contenido.",
+    "No. Un **keylogger** registra las teclas que pulsas. Aquí se manipula a la IA con texto."
+   ],
+   "ojo": "A este ataque se le llama también inyección de instrucciones (prompt injection)."
+  },
+  {
+   "id": "ia-pr2-006",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 6,
+   "enunciado": "Frente a las instrucciones ocultas en documentos, ¿cuál es según la AEPD la mejor protección?",
+   "opciones": [
+    "Abrir únicamente correos de remitentes conocidos.",
+    "Pedir al agente que ignore cualquier instrucción sospechosa y confiar en ello.",
+    "Usar el agente solo con documentos en formato PDF.",
+    "Limitar lo que el agente puede hacer en caso de que llegue a ser engañado."
+   ],
+   "correcta": 3,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. Ayuda, pero un **remitente conocido** puede reenviar o tener la cuenta comprometida.",
+    "No. Esa petición **también puede ser burlada** por el contenido malicioso.",
+    "No. El formato **no impide** que haya texto oculto.",
+    "Es esta. Como ninguna medida elimina del todo el riesgo, se reduce el **daño posible**."
+   ]
+  },
+  {
+   "id": "ia-pr2-007",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 7,
+   "enunciado": "En el trabajo, ¿qué conducta es conforme con las recomendaciones de la AEPD sobre asistentes y agentes de IA?",
+   "opciones": [
+    "Usar cualquier asistente gratuito siempre que no guardes el historial.",
+    "Usar solo asistentes y conexiones que la organización haya autorizado.",
+    "Instalar complementos de cualquier origen que amplíen las funciones del asistente.",
+    "Conectar el correo del trabajo a tu cuenta personal de IA para avanzar desde casa."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. Borrar el historial no convierte en **autorizada** una herramienta.",
+    "Es esta. En el ámbito profesional se usan los **autorizados por la organización**.",
+    "No. Solo complementos y conectores de **origen conocido**.",
+    "No. Se debe evitar **vincular información laboral con cuentas personales**."
+   ]
+  },
+  {
+   "id": "ia-pr2-008",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 8,
+   "enunciado": "Un asistente con memoria activada va acumulando tus rutinas y preocupaciones. Para eliminar esa información, ¿qué recomienda la AEPD?",
+   "opciones": [
+    "Usar los controles de memoria, historial y privacidad que ofrece el servicio.",
+    "Cerrar la ventana de la conversación y la sesión en cuanto termines cada tarea.",
+    "Pedirle en el chat que lo olvide, que es suficiente.",
+    "Cambiar la contraseña de la cuenta del asistente."
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "Es esta. No hay que fiarse solo de **pedírselo en la conversación**.",
+    "No. La memoria **se conserva** aunque cierres la ventana.",
+    "No. Es justo lo que la AEPD dice que **no basta**.",
+    "No. Protege el acceso, pero **no borra** lo memorizado."
+   ]
+  },
+  {
+   "id": "ia-pr2-009",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 9,
+   "enunciado": "Un asistente de IA responde con tono empático y muy seguro a una consulta delicada. ¿Qué afirmación es correcta?",
+   "opciones": [
+    "El tono seguro y empático indica que ha verificado la información antes de ofrecer la respuesta.",
+    "Si comprende el problema, puede sustituir el criterio de un profesional.",
+    "Puede aparentar que comprende, pero no lo hace, y su respuesta hay que contrastarla.",
+    "Basta con preguntarle dos veces y, si coincide, darlo por cierto."
+   ],
+   "correcta": 2,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Cuidado con lo que le confIAs (decálogo, enero 2026)",
+   "justificaciones": [
+    "No. La seguridad del tono **no es prueba** de verificación.",
+    "No. Para asesoramiento especializado se debe acudir a un **profesional cualificado**.",
+    "Es esta. La AEPD recuerda que la IA **no comprende ni empatiza** y pide postura crítica.",
+    "No. Repetirse no es contrastar: hay que acudir a **otras fuentes**."
+   ]
+  },
+  {
+   "id": "ia-pr2-010",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 10,
+   "enunciado": "Un empleado quiere crear con IA una felicitación animada a partir de la foto de varios compañeros. Según la AEPD:",
+   "opciones": [
+    "No debe usar imágenes en las que aparezcan otras personas para generar contenido nuevo.",
+    "Puede hacerlo siempre que la foto estuviera publicada en la intranet.",
+    "Puede hacerlo si la felicitación tiene un tono amable y se va a usar solo dentro de su unidad de trabajo.",
+    "Puede hacerlo si después borra la foto de su ordenador."
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Cuidado con lo que le confIAs (decálogo, enero 2026)",
+   "justificaciones": [
+    "Es esta. La AEPD aconseja **no utilizarlas nunca**: puede infringir protección de datos o incluso ser delito.",
+    "No. Que esté publicada no autoriza a **reutilizarla** con IA.",
+    "No. La AEPD alerta del riesgo **incluso en contextos lúdicos**.",
+    "No. La imagen **ya se ha entregado** a la herramienta."
+   ]
+  },
+  {
+   "id": "ia-pr2-011",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 11,
+   "enunciado": "¿Cuál de las siguientes NO figura entre los seis principios de IA responsable de Microsoft?",
+   "opciones": [
+    "Inclusión.",
+    "Equidad.",
+    "Rentabilidad.",
+    "Transparencia."
+   ],
+   "correcta": 2,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Principios de IA responsable de Microsoft",
+   "justificaciones": [
+    "Es verdadera, así que no se marca: la **inclusión** es uno de los principios.",
+    "Es verdadera, así que no se marca: la **equidad** es uno de los principios.",
+    "Esta es la falsa, y por eso es la que hay que marcar. La **rentabilidad** no es un principio de IA responsable.",
+    "Es verdadera, así que no se marca: la **transparencia** es uno de los principios."
+   ],
+   "ojo": "Los seis: equidad, confiabilidad y seguridad, privacidad y seguridad, inclusión, transparencia y responsabilidad."
+  },
+  {
+   "id": "ia-pr2-012",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 12,
+   "enunciado": "Un sistema de IA que criba solicitudes puntúa peor, sin justificación, a las personas de mayor edad. ¿Qué principio de IA responsable se está vulnerando sobre todo?",
+   "opciones": [
+    "Trazabilidad.",
+    "Confiabilidad del servicio.",
+    "Disponibilidad.",
+    "Equidad."
+   ],
+   "correcta": 3,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Principios de IA responsable de Microsoft",
+   "justificaciones": [
+    "No. La **trazabilidad** permite saber quién hizo qué.",
+    "No. Se refiere a que funcione de forma **segura y estable**, no al trato desigual.",
+    "No. La **disponibilidad** es poder acceder al sistema cuando se necesita.",
+    "Es esta. La **equidad** exige tratar a todas las personas de forma justa, sin sesgos."
+   ]
+  },
+  {
+   "id": "ia-pr2-013",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 13,
+   "enunciado": "“Las personas deben seguir respondiendo de los sistemas de IA y de las decisiones que se apoyan en ellos”. ¿A qué principio corresponde?",
+   "opciones": [
+    "Inclusión.",
+    "Transparencia.",
+    "Responsabilidad.",
+    "Privacidad."
+   ],
+   "correcta": 2,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Principios de IA responsable de Microsoft",
+   "justificaciones": [
+    "No. La **inclusión** busca que la IA sirva a personas con distintas capacidades y experiencias.",
+    "No. La **transparencia** trata de que se entienda cómo funciona y cuándo se usa.",
+    "Es esta. La **responsabilidad** (rendición de cuentas) deja la última palabra y la obligación en las personas.",
+    "No. La **privacidad** protege los datos."
+   ]
+  },
+  {
+   "id": "ia-pr2-014",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 14,
+   "enunciado": "Recibes una llamada con la voz de tu jefa que pide una transferencia urgente y reservada. ¿Qué es lo correcto?",
+   "opciones": [
+    "Hacerla, porque reconoces la voz sin ninguna duda.",
+    "Pedir en la misma llamada que confirme su identidad con su nombre completo.",
+    "Pedir que te lo confirme por un SMS desde el mismo número.",
+    "Verificar la petición por otro canal conocido antes de hacer nada."
+   ],
+   "correcta": 3,
+   "bloque": "ia-general",
+   "precepto": "Práctica · INCIBE · Inteligencia Artificial y ciberseguridad",
+   "justificaciones": [
+    "No. Una voz **se puede clonar** con IA.",
+    "No. Quien suplanta **ya conoce** esos datos.",
+    "No. Es el **mismo canal** que puede estar suplantado.",
+    "Es esta. La IA puede **imitar voces**: se confirma por un medio que ya tengas, no por el de la llamada."
+   ],
+   "ojo": "Urgencia y secreto son las señales típicas de la ingeniería social."
+  },
+  {
+   "id": "ia-pr2-015",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 15,
+   "enunciado": "Pides a un asistente de IA la cita exacta de un artículo de una ley y te la da con número y texto. ¿Cómo debes proceder?",
+   "opciones": [
+    "Comprobarla en el texto consolidado de la fuente oficial antes de usarla.",
+    "Usarla, porque las normas publicadas no admiten alucinaciones.",
+    "Pedir al asistente que confirme que la cita es literal y fiarte de su sí.",
+    "Usarla si el asistente es de pago, porque ahí no inventa."
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Concepto general de IA",
+   "justificaciones": [
+    "Es esta. Puede **inventar artículos** con apariencia correcta: se coteja en el BOE.",
+    "No. Las alucinaciones afectan **también** a textos legales.",
+    "No. Puede confirmar **su propio error**.",
+    "No. Ningún asistente está **libre de errores**."
+   ]
+  },
+  {
+   "id": "ia-pr2-016",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 16,
+   "enunciado": "¿Qué indicación a un asistente es más probable que produzca un resultado útil?",
+   "opciones": [
+    "“Resume este texto en cinco puntos, para personal no jurista, destacando los plazos.”",
+    "“Haz algo con este texto.”",
+    "“Resume bien, ya sabes lo que quiero.”",
+    "“Resume este texto largo lo mejor que puedas, con todo lo importante y sin equivocarte nunca.”"
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Concepto general de IA",
+   "justificaciones": [
+    "Es esta. Dice **qué hacer, formato, destinatario y qué destacar**.",
+    "No. No hay **objetivo** ni formato.",
+    "No. El asistente **no adivina** el contexto que falta.",
+    "No. Pedir que no falle **no aporta** información ni lo garantiza."
+   ]
+  },
+  {
+   "id": "ia-pr2-017",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 17,
+   "enunciado": "Un asistente generativo no conoce una norma aprobada hace una semana. ¿Cuál es la explicación más probable si no consulta fuentes en línea?",
+   "opciones": [
+    "Las normas recién publicadas están protegidas durante un plazo y la IA no puede leerlas.",
+    "Sus datos de entrenamiento llegan hasta una fecha y no incluyen lo posterior.",
+    "El asistente olvida a propósito las normas que cambian.",
+    "La norma no existe, ya que el asistente lo sabría."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Concepto general de IA",
+   "justificaciones": [
+    "No. No hay tal protección: simplemente **no estaban** en el entrenamiento.",
+    "Es esta. Sin acceso a fuentes actuales tiene una **fecha de corte** de conocimiento.",
+    "No. No hay un olvido **intencionado**.",
+    "No. Que no la conozca **no prueba** que no exista."
+   ]
+  },
+  {
+   "id": "ia-pr2-018",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 18,
+   "enunciado": "Respecto al uso de la IA en la tramitación de un expediente, señala la afirmación INCORRECTA.",
+   "opciones": [
+    "Si la propuesta la redactó la IA, la responsabilidad de su contenido deja de ser de quien la firma.",
+    "La IA puede servir para preparar un borrador que luego se revisa.",
+    "No deben introducirse datos personales o reservados del expediente en herramientas que no estén autorizadas.",
+    "Conviene comprobar cifras, fechas y referencias normativas."
+   ],
+   "correcta": 0,
+   "bloque": "ia-general",
+   "precepto": "Práctica · Concepto general de IA",
+   "justificaciones": [
+    "Esta es la falsa, y por eso es la que hay que marcar. Quien la firma **sigue respondiendo** de lo que dice.",
+    "Es verdadera, así que no se marca: es un **apoyo** con revisión humana.",
+    "Es verdadera, así que no se marca: protege la **confidencialidad**.",
+    "Es verdadera, así que no se marca: son los datos que **más** se inventan."
+   ]
+  },
+  {
+   "id": "ia-pr2-019",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 19,
+   "enunciado": "¿Cómo está cambiando la IA los correos de phishing?",
+   "opciones": [
+    "No ha cambiado nada, porque la IA no puede escribir correos.",
+    "Permite redactarlos mejor y más personalizados, así que las faltas de ortografía ya no son una señal fiable.",
+    "Los hace fáciles de detectar, porque el texto generado automáticamente siempre contiene errores de redacción y formato.",
+    "Los hace inofensivos, porque los filtros de IA los bloquean todos."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · INCIBE · Inteligencia Artificial y ciberseguridad",
+   "justificaciones": [
+    "No. La **redacción** es una de sus capacidades principales.",
+    "Es esta. Hay que fijarse en **remitente, enlaces y petición**, no solo en cómo está escrito.",
+    "No. El texto generado suele ser **correcto y convincente**.",
+    "No. Los filtros ayudan, pero **no detienen todos**."
+   ]
+  },
+  {
+   "id": "ia-pr2-020",
+   "tema": "ia",
+   "origen": "practica",
+   "test": "Práctica IA 2",
+   "n": 20,
+   "enunciado": "¿Cuál de estas preguntas propone la AEPD hacerse antes de delegar una tarea en un agente de IA?",
+   "opciones": [
+    "Qué nota tiene en las tiendas de aplicaciones y cuántas descargas.",
+    "Qué puede ver, qué puede recordar y qué puede hacer en mi nombre.",
+    "Cuántos parámetros tiene el modelo y en qué lenguaje está programado.",
+    "Cuánto tarda en responder y cuántos idiomas habla."
+   ],
+   "correcta": 1,
+   "bloque": "ia-general",
+   "precepto": "Práctica · AEPD · Asistentes y agentes de IA: decálogo para personas usuarias (octubre 2026)",
+   "justificaciones": [
+    "No. La popularidad **no dice** qué hace con tus datos.",
+    "Es esta. A estas se suman **dónde envía los datos** y **si afecta a otras personas**.",
+    "No. Son detalles técnicos que **no figuran** en las cinco preguntas.",
+    "No. Es **rendimiento**, no control sobre tus datos."
+   ]
+  },
+  {
+   "id": "out-pr-te2-001",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 1,
+   "enunciado": "En una reunión de Teams, la opción “¿Quién puede presentar?” está en “Todos”. ¿Qué ocurre?",
+   "opciones": [
+    "Todos se unen como asistentes y pueden pedir la palabra para presentar.",
+    "Solo presentan los usuarios de la organización y el resto asiste.",
+    "Quien tenga acceso al vínculo se une a la reunión como moderador.",
+    "Quien tenga acceso al vínculo se une como coorganizador."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Roles en reuniones de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Eso sería lo contrario: aquí todos son **moderadores**.",
+    "No. Eso corresponde a la opción de **personas de mi organización** e invitados.",
+    "Es esta. Con “Todos”, cualquiera con el enlace entra como **moderador**.",
+    "No. El **coorganizador** lo elige el organizador, no se asigna solo."
+   ]
+  },
+  {
+   "id": "out-pr-te2-002",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 2,
+   "enunciado": "Sobre los roles de una reunión de Teams, señala la afirmación FALSA.",
+   "opciones": [
+    "Coorganizadores y moderadores comparten la mayoría de los permisos del organizador.",
+    "Durante la reunión se puede convertir a una persona en moderador o en asistente.",
+    "El organizador puede traspasar su rol de organizador a un moderador durante la reunión.",
+    "Hay que enviar la invitación antes de poder asignar roles."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Roles en reuniones de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "Es verdadera, así que no se marca.",
+    "Es verdadera, así que no se marca: se hace desde la **lista de participantes**.",
+    "Esta es la falsa, y por eso es la que hay que marcar. El rol de **organizador no se puede cambiar**.",
+    "Es verdadera, así que no se marca."
+   ]
+  },
+  {
+   "id": "out-pr-te2-003",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 3,
+   "enunciado": "Alguien sale de una reunión de Teams en la que le habían cambiado el rol y vuelve a entrar. ¿Con qué rol entra?",
+   "opciones": [
+    "Con el último rol que se le había asignado.",
+    "Siempre como asistente, hasta que se le vuelva a promover.",
+    "Con el rol que figuraba en la invitación original.",
+    "Como moderador, por haber estado ya en la reunión."
+   ],
+   "correcta": 0,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Roles en reuniones de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "Es esta. Al volver conserva el **último rol asignado**.",
+    "No. El cambio **no se pierde** al salir.",
+    "No. Prevalece la **última asignación**.",
+    "No. Haber estado antes no da **permisos extra**."
+   ]
+  },
+  {
+   "id": "out-pr-te2-004",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 4,
+   "enunciado": "Un canal estándar ha empezado a tratar asuntos reservados. ¿Se puede convertir en canal privado?",
+   "opciones": [
+    "No: un canal estándar no se puede convertir en privado, ni al revés.",
+    "Sí, lo puede hacer cualquier miembro si el equipo es privado.",
+    "Sí, lo puede hacer el propietario desde los permisos del canal.",
+    "Sí, pero solo si el canal no tiene todavía archivos."
+   ],
+   "correcta": 0,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Canales de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "Es esta. Hay que **crear un canal privado** nuevo.",
+    "No. Que el equipo sea privado **no cambia** el tipo de canal.",
+    "No. El tipo de canal **no se cambia** desde los permisos.",
+    "No. No depende de que tenga o no **archivos**."
+   ]
+  },
+  {
+   "id": "out-pr-te2-005",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 5,
+   "enunciado": "¿Quién NO puede crear un canal privado en un equipo de Teams?",
+   "opciones": [
+    "El propietario del equipo.",
+    "Un miembro al que el administrador haya autorizado.",
+    "Un miembro del equipo, con la configuración predeterminada.",
+    "Un invitado."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Canales de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. El **propietario** sí puede crearlo.",
+    "No. Si está **autorizado**, puede crearlo.",
+    "No. Por defecto los **miembros** sí pueden.",
+    "Es esta. Los **invitados no pueden** crear canales privados."
+   ]
+  },
+  {
+   "id": "out-pr-te2-006",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 6,
+   "enunciado": "En un canal compartido, ¿quién puede agregar miembros o compartir el canal con otro equipo?",
+   "opciones": [
+    "Cualquier miembro del canal compartido.",
+    "Cualquier invitado que ya participe en el canal.",
+    "Solo los propietarios del canal compartido.",
+    "Cualquier miembro del equipo anfitrión."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Canales de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Los miembros participan, pero **no amplían** el canal.",
+    "No. Los invitados no **administran** el canal.",
+    "Es esta. Es una función reservada a los **propietarios del canal**.",
+    "No. Ni siquiera tienen acceso si no se les ha **invitado**."
+   ]
+  },
+  {
+   "id": "out-pr-te2-007",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 7,
+   "enunciado": "Un miembro del equipo que no pertenece a un canal privado busca en SharePoint del equipo los archivos de ese canal. ¿Qué ocurre?",
+   "opciones": [
+    "Los encuentra en el OneDrive de quien creó el canal.",
+    "No los ve: se guardan en un sitio de SharePoint aparte, solo para los miembros del canal.",
+    "Los ve listados en una carpeta del sitio del equipo, pero no puede abrirlos ni descargarlos sin permiso.",
+    "Los ve y puede leerlos, porque pertenece al equipo."
+   ],
+   "correcta": 1,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Canales de Teams y SharePoint (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Los archivos de canal van a **SharePoint**, no a un OneDrive personal.",
+    "Es esta. El canal privado tiene **su propio sitio** de SharePoint.",
+    "No. No están en el **sitio del equipo**.",
+    "No. Pertenecer al equipo **no basta**."
+   ]
+  },
+  {
+   "id": "out-pr-te2-008",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 8,
+   "enunciado": "¿Dónde se almacena la grabación de una reunión de canal de Teams?",
+   "opciones": [
+    "En el OneDrive del organizador de la reunión.",
+    "En el disco local del equipo del organizador.",
+    "En el OneDrive de quien pulsó “Grabar”.",
+    "En el sitio de SharePoint del equipo del canal."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Grabar reuniones en Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Ahí van las que **no son de canal**.",
+    "No. Teams graba **en la nube**.",
+    "No. No depende de **quién inicia** la grabación.",
+    "Es esta. Las reuniones **de canal** van a SharePoint."
+   ],
+   "ojo": "Reunión de canal: SharePoint. Reunión normal: OneDrive del organizador."
+  },
+  {
+   "id": "out-pr-te2-009",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 9,
+   "enunciado": "Teams no consigue subir una grabación a su destino en OneDrive o SharePoint. ¿Qué ocurre?",
+   "opciones": [
+    "Se borra en el momento en que termina la reunión.",
+    "Se conserva sin límite de tiempo en el chat de la reunión hasta que alguien la descargue.",
+    "Se envía por correo a todos los participantes.",
+    "Puede guardarla temporalmente hasta 21 días y, si no se resuelve, se elimina."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Grabar reuniones en Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Hay un **plazo temporal** para recuperarla.",
+    "No. El almacenamiento temporal **no es indefinido**.",
+    "No. Teams **no la envía** por correo.",
+    "Es esta. Hay que **descargarla** o reintentar la carga antes de que venza."
+   ]
+  },
+  {
+   "id": "out-pr-te2-010",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 2",
+   "n": 10,
+   "enunciado": "¿Quiénes reciben aviso cuando alguien entra en la sala de espera de una reunión de Teams?",
+   "opciones": [
+    "Los organizadores, coorganizadores y moderadores.",
+    "Solo el organizador de la reunión.",
+    "Solo el administrador de TI.",
+    "Todos los participantes que ya están dentro."
+   ],
+   "correcta": 0,
+   "bloque": "outlook-teams",
+   "precepto": "Práctica · Sala de espera de Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "Es esta. Son quienes pueden **dejar entrar** a la persona.",
+    "No. También avisan a **coorganizadores y moderadores**.",
+    "No. TI fija la configuración predeterminada, pero **no admite** en cada reunión.",
+    "No. Los **asistentes** no admiten a nadie."
+   ]
+  },
+  {
+   "id": "out-pr-od2-001",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 1,
+   "enunciado": "Quieres que una persona proponga cambios en un documento de Word compartido sin modificarlo directamente. ¿Qué permiso es el adecuado?",
+   "opciones": [
+    "Puede revisar.",
+    "No se puede descargar.",
+    "Puede editar.",
+    "Puede ver."
+   ],
+   "correcta": 0,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Compartir en OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "Es esta. **Puede revisar** permite sugerir cambios en los tipos de archivo admitidos.",
+    "No. Permite ver **sin descargar**, no proponer cambios.",
+    "No. **Puede editar** deja cambiar el archivo directamente.",
+    "No. **Puede ver** no permite sugerir ni cambiar nada."
+   ]
+  },
+  {
+   "id": "out-pr-od2-002",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 2,
+   "enunciado": "Envías un vínculo de “Personas de tu organización” y el destinatario lo reenvía a una compañera de la misma organización. ¿Puede ella abrirlo?",
+   "opciones": [
+    "No, el vínculo solo sirve para el primer destinatario.",
+    "Sí, esas personas pueden abrirlo aunque les llegue reenviado.",
+    "No, porque los vínculos de organización caducan al reenviarse.",
+    "Sí, pero únicamente si tú la añades antes como persona con acceso."
+   ],
+   "correcta": 1,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Compartir en OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Eso sería un vínculo de **personas concretas**.",
+    "Es esta. Vale para cualquiera **de la organización** que reciba el vínculo.",
+    "No. Reenviar **no caduca** el vínculo.",
+    "No. No hace falta añadirla **una a una**."
+   ]
+  },
+  {
+   "id": "out-pr-od2-003",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 3,
+   "enunciado": "Agregas a una persona a un archivo de OneDrive y desmarcas “Enviar notificación por correo electrónico”. ¿Qué ocurre?",
+   "opciones": [
+    "El uso compartido queda guardado como borrador hasta que envíes el correo.",
+    "Solo tiene acceso de lectura hasta que se le notifique.",
+    "La persona tiene acceso igualmente, aunque no haya recibido aviso.",
+    "No tiene acceso hasta que reciba y abra la invitación."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Compartir en OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. No existe ese **borrador**.",
+    "No. Tiene el **permiso que elegiste**.",
+    "Es esta. El acceso se concede al **compartir**, no al recibir el correo.",
+    "No. La notificación es **opcional**."
+   ]
+  },
+  {
+   "id": "out-pr-od2-004",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 4,
+   "enunciado": "Creas un vínculo adicional con contraseña para un archivo de OneDrive. ¿Cómo conviene hacer llegar la contraseña?",
+   "opciones": [
+    "No hace falta enviarla, porque OneDrive la rellena sola cuando el destinatario abre el vínculo.",
+    "Por separado, porque los destinatarios deben escribirla y el vínculo no la incluye.",
+    "En el mismo mensaje y justo al lado del vínculo, siempre.",
+    "En el nombre del archivo, para que no se pierda."
+   ],
+   "correcta": 1,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Compartir en OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. El destinatario **tiene que escribirla**.",
+    "Es esta. La contraseña se envía **aparte** del vínculo.",
+    "No. Si se reenvía el mensaje, la contraseña **va con él**.",
+    "No. Quedaría **a la vista** de cualquiera que lo vea."
+   ]
+  },
+  {
+   "id": "out-pr-od2-005",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 5,
+   "enunciado": "Usas “Restaurar su OneDrive” para volver a ayer. ¿Qué pasa con los archivos creados después del punto de restauración?",
+   "opciones": [
+    "Se eliminan de forma permanente.",
+    "Se copian a una carpeta llamada Restaurados.",
+    "Se conservan en su sitio sin ningún cambio.",
+    "Se mueven a la papelera de reciclaje de OneDrive."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Restaurar su OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Quedan en la **papelera**, desde donde se recuperan.",
+    "No. No se crea esa **carpeta**.",
+    "No. La restauración devuelve OneDrive **al estado anterior**.",
+    "Es esta. No se pierden de golpe: van a la **papelera**."
+   ]
+  },
+  {
+   "id": "out-pr-od2-006",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 6,
+   "enunciado": "¿Qué NO puede recuperar la función “Restaurar su OneDrive”?",
+   "opciones": [
+    "Los archivos sobrescritos hace una semana.",
+    "Los archivos dañados por malware hace diez días.",
+    "Los archivos que se movieron a la papelera de reciclaje hace tres días.",
+    "Los archivos eliminados permanentemente de la papelera de reciclaje."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Restaurar su OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Está dentro de los **30 días** y se puede.",
+    "No. Es uno de los **usos previstos**.",
+    "No. Siguen **recuperables**.",
+    "Es esta. Lo borrado **de forma permanente** no se recupera."
+   ]
+  },
+  {
+   "id": "out-pr-od2-007",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 7,
+   "enunciado": "Has restaurado tu OneDrive a una fecha y te das cuenta de que era un error. ¿Qué puedes hacer?",
+   "opciones": [
+    "Reinstalar la aplicación de sincronización.",
+    "Pulsar Ctrl + Z en el Explorador de archivos.",
+    "Volver a ejecutar la restauración y elegir la acción de restauración anterior.",
+    "Nada, porque la restauración completa de un OneDrive es una operación irreversible."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Restaurar su OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Reinstalar **no cambia** lo que hay en la nube.",
+    "No. No es una acción local del **Explorador**.",
+    "Es esta. La restauración **se puede deshacer** así.",
+    "No. **Sí** se puede deshacer."
+   ]
+  },
+  {
+   "id": "out-pr-od2-008",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 8,
+   "enunciado": "Sobre el historial de versiones de OneDrive, señala la afirmación correcta.",
+   "opciones": [
+    "Permite restaurar de una vez todas las versiones de una carpeta entera.",
+    "Al restaurar, la versión que era actual se borra definitivamente.",
+    "Funciona con todos los tipos de archivo, también PDF, fotos y vídeos.",
+    "Solo funciona con documentos de Word, Excel y PowerPoint."
+   ],
+   "correcta": 2,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Historial de versiones de OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. Se restaura **un archivo a la vez**.",
+    "No. Pasa a ser una **versión anterior** de la lista.",
+    "Es esta. No se limita a los documentos de **Microsoft 365**.",
+    "No. Admite **cualquier tipo** de archivo."
+   ]
+  },
+  {
+   "id": "out-pr-od2-009",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 9,
+   "enunciado": "Una compañera compartió contigo un archivo suyo y ella lo ha eliminado. ¿Puedes restaurarlo desde tu papelera de OneDrive?",
+   "opciones": [
+    "Sí, si tenías permiso de edición sobre él.",
+    "Sí, siempre que no hayan pasado 93 días.",
+    "Sí, aparece en tu papelera de reciclaje igual que los archivos propios.",
+    "No: solo puedes restaurar archivos que estén en tu propio OneDrive."
+   ],
+   "correcta": 3,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Papelera de reciclaje de OneDrive (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. El permiso de edición **no lo convierte** en tuyo.",
+    "No. El plazo no cambia **de quién** es el archivo.",
+    "No. Tu papelera es para **lo tuyo**.",
+    "Es esta. Lo debe recuperar **quien lo tiene** en su OneDrive."
+   ]
+  },
+  {
+   "id": "out-pr-od2-010",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 2",
+   "n": 10,
+   "enunciado": "Envías un archivo en el chat de Teams con tu cuenta de trabajo. ¿Con qué OneDrive trabaja Teams?",
+   "opciones": [
+    "Con el OneDrive personal, siempre que hayas iniciado sesión en Windows con esa cuenta de Microsoft.",
+    "Con el OneDrive para el trabajo asociado a tu cuenta de Microsoft 365, nunca con el personal.",
+    "Con el OneDrive personal si es el que tiene más espacio libre.",
+    "Con ambos, y se guarda una copia en cada uno."
+   ],
+   "correcta": 1,
+   "bloque": "outlook-onedrive",
+   "precepto": "Práctica · Almacenamiento de archivos en Teams (ayuda de Microsoft)",
+   "justificaciones": [
+    "No. La sesión de Windows **no cambia** esto.",
+    "Es esta. Teams **no se conecta** al OneDrive personal.",
+    "No. El **espacio** no influye.",
+    "No. **No se duplica** el archivo."
+   ]
+  },
+  {
+   "id": "bas-pr-001",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 1,
+   "enunciado": "¿Qué dimensión de la seguridad garantiza que la información no se revela a personas o procesos no autorizados?",
+   "opciones": [
+    "Disponibilidad.",
+    "Integridad.",
+    "Autenticidad.",
+    "Confidencialidad."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · glosario",
+   "justificaciones": [
+    "No. La **disponibilidad** es poder acceder cuando se necesita.",
+    "No. La **integridad** asegura que no se ha alterado sin autorización.",
+    "No. La **autenticidad** asegura que alguien es quien dice ser.",
+    "Es esta. **Confidencialidad**: solo accede quien está autorizado."
+   ]
+  },
+  {
+   "id": "bas-pr-002",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 2,
+   "enunciado": "Alguien modifica sin permiso las cifras de una hoja de cálculo. ¿Qué dimensión de la seguridad se ha visto afectada principalmente?",
+   "opciones": [
+    "La integridad.",
+    "La confidencialidad.",
+    "La trazabilidad.",
+    "La disponibilidad."
+   ],
+   "correcta": 0,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · glosario",
+   "justificaciones": [
+    "Es esta. La **integridad** significa que el activo no se ha alterado de forma no autorizada.",
+    "No. El problema descrito es la **modificación**, no la revelación.",
+    "No. La **trazabilidad** permite saber quién actuó. No es lo que se ha roto.",
+    "No. El archivo **sigue accesible**."
+   ]
+  },
+  {
+   "id": "bas-pr-003",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 3,
+   "enunciado": "Un ataque deja fuera de servicio la sede electrónica de un organismo durante horas. ¿Qué dimensión se ve afectada de forma directa?",
+   "opciones": [
+    "La confidencialidad.",
+    "La integridad.",
+    "La autenticidad.",
+    "La disponibilidad."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · glosario",
+   "justificaciones": [
+    "No. No se ha **revelado** nada.",
+    "No. No se dice que se haya **alterado** información.",
+    "No. No hay una **suplantación**.",
+    "Es esta. Los usuarios autorizados **no pueden acceder** cuando lo necesitan."
+   ]
+  },
+  {
+   "id": "bas-pr-004",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 4,
+   "enunciado": "Poder atribuir de forma indiscutible una actuación a la persona o proceso que la hizo es:",
+   "opciones": [
+    "Trazabilidad.",
+    "Autenticidad.",
+    "Integridad.",
+    "Confidencialidad."
+   ],
+   "correcta": 0,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · glosario",
+   "justificaciones": [
+    "Es esta. La **trazabilidad** permite seguir las actuaciones hasta quien las hizo.",
+    "No. La **autenticidad** es que alguien sea quien dice ser o que el origen sea cierto.",
+    "No. Se refiere a que la información no se **altere**.",
+    "No. Se refiere a quién puede **ver** la información."
+   ],
+   "ojo": "Autenticidad: quién eres. Trazabilidad: qué hiciste."
+  },
+  {
+   "id": "bas-pr-005",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 5,
+   "enunciado": "¿Cuáles son las cinco dimensiones de la seguridad en el Esquema Nacional de Seguridad?",
+   "opciones": [
+    "Confidencialidad, integridad, portabilidad, autenticidad y disponibilidad.",
+    "Confidencialidad, integridad, trazabilidad, autenticidad y disponibilidad.",
+    "Confidencialidad, legalidad, trazabilidad, autenticidad y disponibilidad.",
+    "Privacidad, integridad, trazabilidad, accesibilidad y disponibilidad."
+   ],
+   "correcta": 1,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · anexo I",
+   "justificaciones": [
+    "No. La **portabilidad** no es una dimensión de seguridad.",
+    "Es esta. Se identifican con las iniciales **C, I, T, A y D**.",
+    "No. La **legalidad** no es una de las cinco.",
+    "No. **Privacidad** y **accesibilidad** no son esas dimensiones."
+   ]
+  },
+  {
+   "id": "bas-pr-006",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 6,
+   "enunciado": "Dar a cada persona usuaria solo los permisos necesarios para hacer su trabajo se llama:",
+   "opciones": [
+    "Autenticación multifactor.",
+    "Copia de seguridad incremental.",
+    "Principio de máxima disponibilidad.",
+    "Principio de mínimo privilegio."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · Real Decreto 311/2022, Esquema Nacional de Seguridad · mínimo privilegio",
+   "justificaciones": [
+    "No. Es una forma de **comprobar la identidad**.",
+    "No. Es un tipo de **copia**, sin relación con permisos.",
+    "No. La disponibilidad no consiste en **recortar** permisos.",
+    "Es esta. Se conceden los **mínimos privilegios** necesarios."
+   ]
+  },
+  {
+   "id": "bas-pr-007",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 7,
+   "enunciado": "Un programa prueba miles de combinaciones por segundo hasta acertar una contraseña. ¿De qué ataque se trata?",
+   "opciones": [
+    "Keylogger.",
+    "Smishing.",
+    "Fuerza bruta.",
+    "Man in the middle."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Gestión de contraseñas seguras",
+   "justificaciones": [
+    "No. El **keylogger** registra las teclas que pulsa la víctima.",
+    "No. Es un engaño por **SMS**.",
+    "Es esta. Prueba **combinaciones** de forma automática.",
+    "No. Consiste en **interceptar** la comunicación."
+   ]
+  },
+  {
+   "id": "bas-pr-008",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 8,
+   "enunciado": "Un atacante intercepta la comunicación entre dos dispositivos para capturar contraseñas. Este ataque es:",
+   "opciones": [
+    "Phishing dirigido.",
+    "Ataque de diccionario.",
+    "Man in the middle (intermediario).",
+    "Adware de navegador."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Gestión de contraseñas seguras",
+   "justificaciones": [
+    "No. Es un engaño para que la propia víctima **entregue** los datos.",
+    "No. Prueba **palabras** de un diccionario como contraseña.",
+    "Es esta. El atacante se coloca **en medio** de emisor y receptor.",
+    "No. Es un programa que muestra **publicidad** no deseada."
+   ]
+  },
+  {
+   "id": "bas-pr-009",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 9,
+   "enunciado": "Según las recomendaciones de INCIBE sobre contraseñas, señala la afirmación INCORRECTA.",
+   "opciones": [
+    "Es aconsejable usar la misma contraseña robusta en todos los servicios.",
+    "Conviene combinar mayúsculas, minúsculas, números y símbolos.",
+    "Cuanto más larga sea la contraseña, más difícil será romperla.",
+    "No debe incluir datos personales como la fecha de nacimiento."
+   ],
+   "correcta": 0,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Gestión de contraseñas seguras",
+   "justificaciones": [
+    "Esta es la falsa, y por eso es la que hay que marcar. Si se filtra, **caen todas las cuentas**.",
+    "Es verdadera, así que no se marca.",
+    "Es verdadera, así que no se marca: la **longitud** la hace más difícil de romper.",
+    "Es verdadera, así que no se marca: son **fáciles de averiguar**."
+   ]
+  },
+  {
+   "id": "bas-pr-010",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 10,
+   "enunciado": "¿Cuál de estas combinaciones es una verificación en dos pasos con factores de distinto tipo?",
+   "opciones": [
+    "El nombre de usuario y una contraseña.",
+    "Una contraseña y la respuesta a una pregunta secreta personal.",
+    "Una contraseña y un código generado por una app en tu móvil.",
+    "Dos contraseñas distintas, una detrás de otra."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · El factor de autenticación doble y múltiple",
+   "justificaciones": [
+    "No. El usuario **identifica**, no es un segundo factor.",
+    "No. Las dos son **algo que sabes**.",
+    "Es esta. Combina **algo que sabes** con **algo que tienes**.",
+    "No. Es el **mismo tipo** de factor repetido."
+   ]
+  },
+  {
+   "id": "bas-pr-011",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 11,
+   "enunciado": "La huella dactilar usada para iniciar sesión es un factor de autenticación del tipo:",
+   "opciones": [
+    "Algo que sabes.",
+    "Algo que tienes.",
+    "Algo que haces periódicamente.",
+    "Algo que eres."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · El factor de autenticación doble y múltiple",
+   "justificaciones": [
+    "No. Eso es una **contraseña** o un PIN.",
+    "No. Eso es una **tarjeta** o un token.",
+    "No. No es una de las **categorías** habituales.",
+    "Es esta. Es una **característica física** (biometría)."
+   ]
+  },
+  {
+   "id": "bas-pr-012",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 12,
+   "enunciado": "Un SMS que parece de tu banco te pide pulsar un enlace para desbloquear la tarjeta. ¿Cómo se llama este fraude?",
+   "opciones": [
+    "Ransomware.",
+    "Spoofing de pantalla.",
+    "Vishing.",
+    "Smishing."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Ingeniería social y fraudes online",
+   "justificaciones": [
+    "No. El **ransomware** cifra archivos y pide rescate.",
+    "No. No es el nombre de esta técnica por **mensaje de texto**.",
+    "No. El **vishing** se hace por llamada de voz.",
+    "Es esta. Es phishing por **SMS**."
+   ]
+  },
+  {
+   "id": "bas-pr-013",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 13,
+   "enunciado": "Un programa cifra los archivos de un equipo y exige un pago para recuperarlos. Es:",
+   "opciones": [
+    "Adware de navegador.",
+    "Spyware.",
+    "Ransomware.",
+    "Botnet."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Virus y otras amenazas",
+   "justificaciones": [
+    "No. El **adware** muestra publicidad.",
+    "No. El **spyware** espía y recoge información.",
+    "Es esta. Es el secuestro de datos a cambio de un **rescate**.",
+    "No. Una **botnet** es una red de equipos infectados controlados a distancia."
+   ]
+  },
+  {
+   "id": "bas-pr-014",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 14,
+   "enunciado": "¿Cómo se denomina la red de equipos infectados que un atacante controla a distancia?",
+   "opciones": [
+    "VPN.",
+    "Troyano.",
+    "Botnet.",
+    "Keylogger."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Virus y otras amenazas",
+   "justificaciones": [
+    "No. Es una **conexión cifrada** legítima.",
+    "No. Es un programa que se **hace pasar** por legítimo. Puede servir para sumar equipos a la red, pero no es la red.",
+    "Es esta. Cada equipo actúa como un “zombi” de la **botnet**.",
+    "No. Registra las **pulsaciones** del teclado."
+   ]
+  },
+  {
+   "id": "bas-pr-015",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 15,
+   "enunciado": "Sospechas que tu ordenador está infectado y puede estar propagando la amenaza. Según INCIBE, ¿qué conviene hacer en primer lugar?",
+   "opciones": [
+    "Enviar un correo a todos los contactos desde ese equipo.",
+    "Hacer una copia sobre la copia de seguridad anterior.",
+    "Desconectarlo de la red.",
+    "Seguir trabajando hasta que el antivirus avise."
+   ],
+   "correcta": 2,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Virus y otras amenazas",
+   "justificaciones": [
+    "No. Podrías **extender** la infección.",
+    "No. Podrías **sobrescribir** la copia limpia con archivos infectados.",
+    "Es esta. Evita que se **propague** y que reciba órdenes del atacante.",
+    "No. Da **tiempo** a la amenaza para actuar."
+   ]
+  },
+  {
+   "id": "bas-pr-016",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 16,
+   "enunciado": "¿Cuál de estas medidas ayuda directamente a cerrar fallos de seguridad que el malware podría explotar?",
+   "opciones": [
+    "Vaciar la papelera de reciclaje cada día.",
+    "Mantener actualizados el sistema operativo y los programas.",
+    "Cerrar la sesión de usuario al terminar cada jornada.",
+    "Desfragmentar el disco."
+   ],
+   "correcta": 1,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Virus y otras amenazas",
+   "justificaciones": [
+    "No. Libera espacio, no **corrige fallos**.",
+    "Es esta. Las actualizaciones corrigen **vulnerabilidades**.",
+    "No. No tiene efecto en la **seguridad**.",
+    "No. Es una tarea de **rendimiento**."
+   ]
+  },
+  {
+   "id": "bas-pr-017",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 17,
+   "enunciado": "Respecto a las copias de seguridad, señala la afirmación correcta.",
+   "opciones": [
+    "La mejor copia es otra carpeta del mismo disco.",
+    "Conviene comprobar periódicamente que la copia se puede restaurar.",
+    "Basta con hacer una única copia completa cuando se estrena el equipo.",
+    "Las copias automáticas no necesitan revisarse nunca."
+   ],
+   "correcta": 1,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Copias de seguridad",
+   "justificaciones": [
+    "No. Si falla el disco, se **pierden las dos**.",
+    "Es esta. Una copia que **no se puede restaurar** no sirve.",
+    "No. Hay que hacerlas **con frecuencia**.",
+    "No. También hay que **verificarlas**."
+   ]
+  },
+  {
+   "id": "bas-pr-018",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 18,
+   "enunciado": "¿Qué caracteriza al cifrado simétrico?",
+   "opciones": [
+    "Usa la misma clave para cifrar y para descifrar.",
+    "Solo sirve para comprimir archivos antes de enviarlos.",
+    "Usa una clave pública para cifrar y otra privada para descifrar.",
+    "No necesita ninguna clave, solo un algoritmo secreto."
+   ],
+   "correcta": 0,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Cifrado de la información",
+   "justificaciones": [
+    "Es esta. Hay **una sola clave** compartida. Ejemplo: AES.",
+    "No. **Comprimir** no es cifrar.",
+    "No. Eso es el cifrado **asimétrico**.",
+    "No. El cifrado simétrico **usa clave**."
+   ]
+  },
+  {
+   "id": "bas-pr-019",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 19,
+   "enunciado": "¿Cuál de estos es un algoritmo de cifrado asimétrico?",
+   "opciones": [
+    "RSA.",
+    "El cifrado César.",
+    "DES.",
+    "AES."
+   ],
+   "correcta": 0,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Cifrado de la información",
+   "justificaciones": [
+    "Es esta. **RSA** usa un par de claves, pública y privada.",
+    "No. Es un cifrado antiguo de **una sola clave**.",
+    "No. **DES** es de cifrado simétrico.",
+    "No. **AES** es de cifrado simétrico."
+   ]
+  },
+  {
+   "id": "bas-pr-020",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información",
+   "n": 20,
+   "enunciado": "¿En qué se basa principalmente la ingeniería social?",
+   "opciones": [
+    "En probar de forma automática todas las contraseñas posibles.",
+    "En saturar un servidor con peticiones hasta que deja de responder.",
+    "En aprovechar errores de programación del sistema operativo o de las aplicaciones para entrar sin permiso.",
+    "En manipular a las personas para que hagan algo o revelen información sin saber que las engañan."
+   ],
+   "correcta": 3,
+   "bloque": "basica-seguridad",
+   "precepto": "Práctica · INCIBE · Ingeniería social y fraudes online",
+   "justificaciones": [
+    "No. Eso es **fuerza bruta**.",
+    "No. Eso es una **denegación de servicio**.",
+    "No. Eso es explotar **vulnerabilidades técnicas**.",
+    "Es esta. El punto débil que explota es la **persona**."
+   ]
+  },
+  {
+   "id": "int-pr-001",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 1,
+   "enunciado": "Has cerrado sin querer una pestaña del navegador. ¿Qué combinación la vuelve a abrir en Edge o Chrome para Windows?",
+   "opciones": [
+    "Ctrl + Mayús + W",
+    "Ctrl + Mayús + T",
+    "Ctrl + Mayús + N",
+    "Ctrl + T"
+   ],
+   "correcta": 1,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. **Cierra la ventana** entera.",
+    "Es esta. Reabre la **última pestaña cerrada**.",
+    "No. Abre una ventana **privada**.",
+    "No. Abre una pestaña **nueva** en blanco."
+   ]
+  },
+  {
+   "id": "int-pr-002",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 2,
+   "enunciado": "¿Qué combinación abre una ventana de navegación privada (InPrivate en Edge, Incógnito en Chrome) en Windows?",
+   "opciones": [
+    "Ctrl + Mayús + I",
+    "Ctrl + Mayús + P",
+    "Ctrl + Mayús + N",
+    "Ctrl + N"
+   ],
+   "correcta": 2,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge y ayuda de Chrome",
+   "justificaciones": [
+    "No. Se usa para las **herramientas de desarrollo**.",
+    "No. En Edge **imprime** con el cuadro del sistema.",
+    "Es esta. Vale para **InPrivate** y para **Incógnito**.",
+    "No. Abre una ventana **normal**."
+   ]
+  },
+  {
+   "id": "int-pr-003",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 3,
+   "enunciado": "¿Qué combinación abre el historial del navegador?",
+   "opciones": [
+    "Ctrl + H",
+    "Ctrl + L",
+    "Ctrl + D",
+    "Ctrl + J"
+   ],
+   "correcta": 0,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "Es esta. **Ctrl + H** abre el historial.",
+    "No. Selecciona la **barra de direcciones**.",
+    "No. Guarda la página como **favorita**.",
+    "No. Abre las **descargas**."
+   ]
+  },
+  {
+   "id": "int-pr-004",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 4,
+   "enunciado": "Acabas de descargar un formulario y quieres ver la lista de descargas. ¿Qué atajo usas?",
+   "opciones": [
+    "Ctrl + H",
+    "Ctrl + J",
+    "Ctrl + S",
+    "Ctrl + O"
+   ],
+   "correcta": 1,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. Abre el **historial**.",
+    "Es esta. Abre **Descargas**.",
+    "No. **Guarda** la página que estás viendo.",
+    "No. **Abre un archivo** de tu equipo."
+   ]
+  },
+  {
+   "id": "int-pr-005",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 5,
+   "enunciado": "Una página no muestra los últimos cambios porque carga contenido antiguo guardado. ¿Qué atajo la recarga ignorando la caché?",
+   "opciones": [
+    "Esc",
+    "Mayús + F5",
+    "Ctrl + F11",
+    "F5 (actualizar)"
+   ],
+   "correcta": 1,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. **Detiene** la carga de la página.",
+    "Es esta. Recarga **omitiendo la caché** (también Ctrl + Mayús + R).",
+    "No. No recarga la página. **F11** es la pantalla completa.",
+    "No. Recarga, pero **puede usar** lo guardado en caché."
+   ]
+  },
+  {
+   "id": "int-pr-006",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 6,
+   "enunciado": "¿Qué combinación muestra u oculta la barra de favoritos?",
+   "opciones": [
+    "Ctrl + Mayús + B",
+    "Ctrl + Mayús + D",
+    "Ctrl + D",
+    "Ctrl + Mayús + O"
+   ],
+   "correcta": 0,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "Es esta. Muestra u oculta la **barra de favoritos** o marcadores.",
+    "No. Guarda **todas las pestañas** abiertas como favoritos.",
+    "No. Guarda **la pestaña actual**.",
+    "No. Abre los **favoritos** o su administrador, no la barra."
+   ]
+  },
+  {
+   "id": "int-pr-007",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 7,
+   "enunciado": "Tienes doce pestañas abiertas y pulsas Ctrl + 9. ¿A cuál saltas?",
+   "opciones": [
+    "A la novena pestaña de la ventana.",
+    "A la pestaña abierta hace más tiempo.",
+    "A la primera pestaña de la ventana.",
+    "A la última pestaña de la ventana."
+   ],
+   "correcta": 3,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. Del 1 al 8 van por posición, pero el **9 es la última**.",
+    "No. Depende de la **posición**, no de la antigüedad.",
+    "No. La primera es **Ctrl + 1**.",
+    "Es esta. **Ctrl + 9** va siempre a la **última**."
+   ]
+  },
+  {
+   "id": "int-pr-008",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 8,
+   "enunciado": "Has ampliado mucho una página y quieres volver al tamaño normal. ¿Qué pulsas?",
+   "opciones": [
+    "Ctrl + signo menos",
+    "Ctrl + 1",
+    "F11",
+    "Ctrl + 0"
+   ],
+   "correcta": 3,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. Solo **reduce un paso**.",
+    "No. Salta a la **primera pestaña**.",
+    "No. Es la **pantalla completa**, no el zoom.",
+    "Es esta. **Restablece el zoom**."
+   ]
+  },
+  {
+   "id": "int-pr-009",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 9,
+   "enunciado": "Al cerrar todas las ventanas InPrivate de Edge, ¿qué se conserva?",
+   "opciones": [
+    "El historial de las páginas visitadas durante esa sesión.",
+    "Las cookies y los datos de los sitios que has visitado.",
+    "Los archivos descargados y los favoritos que hayas guardado.",
+    "Los datos que escribiste en los formularios de las páginas."
+   ],
+   "correcta": 2,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Explorar InPrivate en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. El historial **no se guarda**.",
+    "No. Se **eliminan** al terminar.",
+    "Es esta. InPrivate permite **guardar descargas y favoritos**.",
+    "No. Las entradas de formularios **no se guardan**."
+   ]
+  },
+  {
+   "id": "int-pr-010",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 10,
+   "enunciado": "Sobre el modo Incógnito, señala la afirmación FALSA.",
+   "opciones": [
+    "Los sitios web que visitas pueden seguir recopilando información.",
+    "La sesión privada no termina hasta que cierras todas las ventanas de Incógnito.",
+    "Impide que la organización que gestiona la red pueda observar tu actividad.",
+    "Limita la información de la navegación que se queda guardada en el propio dispositivo."
+   ],
+   "correcta": 2,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Navegar en modo Incógnito (ayuda de Google Chrome)",
+   "justificaciones": [
+    "Es verdadera, así que no se marca: **no te hace invisible**.",
+    "Es verdadera, así que no se marca.",
+    "Esta es la falsa, y por eso es la que hay que marcar. Tu empresa, centro o proveedor **pueden verla**.",
+    "Es verdadera, así que no se marca: ese es su **objetivo**."
+   ]
+  },
+  {
+   "id": "int-pr-011",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 11,
+   "enunciado": "¿Qué son las cookies de terceros?",
+   "opciones": [
+    "Las que crean sitios distintos del que aparece en la barra de direcciones.",
+    "Las que crea el sitio que estás visitando para recordar tus preferencias.",
+    "Las que se guardan en el equipo de otra persona de tu misma red.",
+    "Las que instala el navegador para actualizarse de forma automática."
+   ],
+   "correcta": 0,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Eliminar y gestionar cookies en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "Es esta. Suelen venir de **contenido insertado** (anuncios, imágenes).",
+    "No. Esas son las cookies **propias**.",
+    "No. Las cookies se guardan en **tu navegador**.",
+    "No. Las actualizaciones **no usan** ese concepto."
+   ]
+  },
+  {
+   "id": "int-pr-012",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 12,
+   "enunciado": "Después de borrar las cookies del navegador, ¿qué efecto es más probable?",
+   "opciones": [
+    "Que se cierre tu sesión en sitios que te recordaban y pierdas preferencias.",
+    "Que el navegador vuelva a la versión anterior a la última actualización.",
+    "Que se eliminen todos los favoritos o marcadores que habías guardado.",
+    "Que se borren los archivos que habías descargado en tu carpeta de Descargas."
+   ],
+   "correcta": 0,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Eliminar y gestionar cookies en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "Es esta. La sesión y las preferencias **se apoyan en cookies**.",
+    "No. Borrar datos **no cambia la versión**.",
+    "No. Los **favoritos** se guardan aparte.",
+    "No. Los **archivos descargados** no son cookies."
+   ]
+  },
+  {
+   "id": "int-pr-013",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 13,
+   "enunciado": "¿Para qué guarda el navegador archivos e imágenes en caché?",
+   "opciones": [
+    "Para impedir que los sitios web registren las visitas que haces.",
+    "Para abrir más rápido las páginas la próxima vez que entres en ellas.",
+    "Para tener una copia de seguridad de los documentos que subes a internet.",
+    "Para guardar las contraseñas cifradas de los sitios en los que te registras."
+   ],
+   "correcta": 1,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Eliminar los datos de navegación en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "No. La caché **no protege** tu privacidad.",
+    "Es esta. Recuerda **partes de las páginas** y no las vuelve a descargar enteras.",
+    "No. La caché **no es una copia** de seguridad.",
+    "No. Las contraseñas se gestionan **aparte**."
+   ]
+  },
+  {
+   "id": "int-pr-014",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 14,
+   "enunciado": "¿Qué ocurre al eliminar el historial de navegación en Chrome?",
+   "opciones": [
+    "Se borran además los archivos que hayas descargado desde esas direcciones.",
+    "Se desinstalan también las extensiones del navegador que hayas añadido desde esas páginas.",
+    "Se borra además toda la actividad de búsqueda que tengas guardada en tu cuenta de Google.",
+    "Las direcciones visitadas desaparecen del historial y de las predicciones de la barra."
+   ],
+   "correcta": 3,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Eliminar los datos de navegación en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "No. Los archivos **siguen en tu equipo**.",
+    "No. Las extensiones **no son historial**.",
+    "No. Esa se elimina **desde la cuenta**.",
+    "Es esta. También salen de la **página Nueva pestaña**."
+   ]
+  },
+  {
+   "id": "int-pr-015",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 15,
+   "enunciado": "¿Qué combinación abre directamente las opciones para borrar los datos de navegación?",
+   "opciones": [
+    "Ctrl + Mayús + H",
+    "Ctrl + Supr",
+    "Ctrl + Mayús + Supr",
+    "Alt + Mayús + Supr"
+   ],
+   "correcta": 2,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. No abre el borrado de datos: el historial es **Ctrl + H**.",
+    "No. Al escribir, **borra una palabra**, no los datos.",
+    "Es esta. Abre **borrar datos de exploración**.",
+    "No. No es el atajo para **borrar datos**."
+   ]
+  },
+  {
+   "id": "int-pr-016",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 16,
+   "enunciado": "Un trámite en una sede electrónica no abre la ventana del justificante. ¿Qué conviene revisar primero?",
+   "opciones": [
+    "La carpeta de Descargas, borrando todo lo que haya antes de repetir.",
+    "El tamaño de zoom de la página, restableciéndolo al cien por cien.",
+    "La configuración de la impresora predeterminada del equipo.",
+    "El icono de ventana emergente bloqueada en la barra de direcciones."
+   ],
+   "correcta": 3,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Bloquear o permitir ventanas emergentes en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "No. Una emergente bloqueada **no tiene que ver** con lo que haya en Descargas.",
+    "No. El zoom **no bloquea** ventanas.",
+    "No. La ventana no llega ni a **abrirse**.",
+    "Es esta. Chrome **bloquea las emergentes** por defecto y avisa ahí, donde puedes permitirlas para ese sitio."
+   ]
+  },
+  {
+   "id": "int-pr-017",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 17,
+   "enunciado": "Una página muestra conexión segura (HTTPS). ¿Qué afirmación es correcta?",
+   "opciones": [
+    "El sitio no puede usar cookies ni registrar las visitas de quienes entran en sus páginas.",
+    "La información viaja de forma privada, pero hay que comprobar que el sitio es el que buscas.",
+    "La página no puede contener ningún archivo malicioso, porque el contenido ya viaja cifrado.",
+    "El sitio es legítimo con total garantía y se puede entregar cualquier dato sin más."
+   ],
+   "correcta": 1,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Comprobar si la conexión de un sitio es segura (ayuda de Google Chrome)",
+   "justificaciones": [
+    "No. HTTPS **no tiene que ver** con las cookies.",
+    "Es esta. Revisa el **nombre del sitio** en la barra de direcciones.",
+    "No. HTTPS protege el **transporte**, no revisa el contenido.",
+    "No. Un sitio **fraudulento** también puede usar HTTPS."
+   ]
+  },
+  {
+   "id": "int-pr-018",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 18,
+   "enunciado": "Quieres tener los mismos marcadores en el ordenador del trabajo y en el móvil. ¿Qué lo permite en Chrome?",
+   "opciones": [
+    "Iniciar sesión en Chrome con la misma cuenta y usar sus datos en los dos dispositivos.",
+    "Abrir las dos veces el navegador en modo Incógnito antes de guardar el marcador.",
+    "Guardar la página con Ctrl + S en la carpeta de Descargas de cada dispositivo.",
+    "Activar la barra de marcadores, que se comparte con cualquier equipo cercano."
+   ],
+   "correcta": 0,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Crear y editar marcadores en Chrome (ayuda de Google)",
+   "justificaciones": [
+    "Es esta. Con la **sesión iniciada** los marcadores están en todos tus dispositivos.",
+    "No. Incógnito **no sincroniza** nada.",
+    "No. Eso guarda **la página**, no un marcador compartido.",
+    "No. La barra solo **muestra** los marcadores."
+   ]
+  },
+  {
+   "id": "int-pr-019",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 19,
+   "enunciado": "El navegador te pregunta si quieres guardar un archivo .exe que no esperabas. ¿Qué es lo correcto?",
+   "opciones": [
+    "Guardarlo y abrirlo para comprobar qué contiene realmente.",
+    "Cambiarle la extensión por .pdf y abrirlo.",
+    "Descartarlo si no sabes con seguridad qué contiene.",
+    "Guardarlo sin más siempre que la página de origen use HTTPS."
+   ],
+   "correcta": 2,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Descargar archivos (ayuda de Google Chrome)",
+   "justificaciones": [
+    "No. Abrirlo es justo lo que **activa** la amenaza.",
+    "No. Cambiar el nombre **no cambia** el contenido.",
+    "Es esta. Los **ejecutables** de origen dudoso pueden ser malware.",
+    "No. HTTPS **no garantiza** que el archivo sea bueno."
+   ]
+  },
+  {
+   "id": "int-pr-020",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores",
+   "n": 20,
+   "enunciado": "¿Qué hace en el navegador la combinación Ctrl + F?",
+   "opciones": [
+    "Buscar en internet desde la barra de direcciones del navegador.",
+    "Poner el navegador a pantalla completa hasta volver a pulsarlo.",
+    "Guardar la página actual en la carpeta de favoritos.",
+    "Buscar una palabra o frase dentro de la página que estás viendo."
+   ],
+   "correcta": 3,
+   "bloque": "internet-navegadores",
+   "precepto": "Práctica · Métodos abreviados de teclado en Microsoft Edge (soporte de Microsoft)",
+   "justificaciones": [
+    "No. Para eso están **Ctrl + E** o Ctrl + K.",
+    "No. La pantalla completa es **F11**.",
+    "No. Eso es **Ctrl + D**.",
+    "Es esta. Abre la **búsqueda en la página**."
+   ]
   }
  ]
 }
