@@ -8,6 +8,9 @@ D = json.load(open("tools/preguntas.json", encoding="utf8"))["preguntas"]
 R = {}
 for f in sorted(glob.glob("tools/respuestas/*.json")):
     R.update(json.load(open(f, encoding="utf8")))
+# Las de práctica llevan la explicación junto a la pregunta.
+for p in json.load(open("tools/practica-temario.json", encoding="utf8"))["preguntas"]:
+    R[p["id"]] = {k: p[k] for k in ("bloque", "precepto", "correcta", "justificaciones", "ojo") if k in p}
 
 # Bloques: los apartados del temario. Una pregunta sin explicar va al bloque "pendiente" de su tema.
 BLOQUES = {
@@ -27,13 +30,15 @@ BLOQUES = {
               ("excel-pendiente", "Excel: preguntas aún sin explicar")],
     "windows": [("windows-general", "Windows 11")],
     "access": [("access-general", "Access 365")],
-    "outlook": [("outlook-general", "Outlook 365")],
+    "outlook": [("outlook-general", "Outlook 365"),
+                ("outlook-teams", "Microsoft Teams"),
+                ("outlook-onedrive", "OneDrive")],
     "internet": [("internet-general", "Internet y redes")],
-    "ia": [("ia-general", "Inteligencia artificial y Copilot")],
+    "ia": [("ia-general", "Asistentes de IA: uso, riesgos y Copilot")],
     "basica": [("basica-general", "Informática básica")],
 }
 NOMBRES = {"word": "Tema 4 · Word 365", "excel": "Tema 5 · Excel 365", "windows": "Windows 11", "access": "Access 365",
-           "outlook": "Outlook 365", "internet": "Internet y redes", "ia": "Inteligencia artificial y Copilot",
+           "outlook": "Outlook 365, Teams y OneDrive", "internet": "Internet y redes", "ia": "Inteligencia artificial y Copilot",
            "basica": "Informática básica"}
 TEMAS = list(BLOQUES)
 validos = {b for bl in BLOQUES.values() for b, _ in bl}
@@ -93,7 +98,7 @@ tema_de = {p["id"]: p["tema"] for p in D}
 casos = {t: [] for t in TEMAS}
 por_test = {}
 for p in salida:
-    if p["origen"] in ("oficiales", "examenes"):
+    if p["origen"] in ("oficiales", "examenes", "practica"):
         por_test.setdefault((tema_de[p["id"]], p["test"]), []).append(p)
 for (tema, t), ps in por_test.items():
     ps.sort(key=lambda p: p["n"])

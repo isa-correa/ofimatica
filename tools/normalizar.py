@@ -14,6 +14,8 @@ LETRA = {"word": "w", "excel": "x"}
 # Preguntas que dependen de una imagen que no tenemos. No entran hasta que se añada la imagen.
 SIN_IMAGEN = {"w-ex-05-004", "w-ex-06-005", "w-ex-06-006"}
 REPO = "tools/oficiales-repo.json"
+# Preguntas de práctica (no oficiales) de lo que entra nuevo en la convocatoria de 2026: IA, Teams y OneDrive.
+PRACTICA = "tools/practica-temario.json"
 LETRA_REPO = {"word": "w", "excel": "x", "windows": "win", "access": "acc", "outlook": "out", "internet": "int", "ia": "ia", "basica": "bas"}
 EXAMENES_REPO = ["2019 · ord.", "2019 · extra", "2022 · ord.", "2022 · extra", "14 dic. 2024", "2024 · extra",
                  "23 mayo 2026", "julio 2026 · extra"]  # en orden cronológico
@@ -73,6 +75,8 @@ def main():
                                   "enunciado": enun, "opciones": [limpio(o) for o in q["opciones"]],
                                   "correcta": q["correcta"]})
     n_repo = oficiales_del_repo(preguntas)
+    for p in json.load(open(PRACTICA, encoding="utf8"))["preguntas"]:
+        preguntas.append({k: p[k] for k in ("id", "tema", "origen", "test", "n", "enunciado", "opciones", "correcta")})
     json.dump({"preguntas": preguntas}, open(DESTINO, "w", encoding="utf8"), ensure_ascii=False, indent=1)
     print(n_repo, "oficiales del repo incorporadas")
     print(len(preguntas), "preguntas →", DESTINO, "·", len(fuera), "apartadas por faltar la imagen:", ", ".join(fuera))

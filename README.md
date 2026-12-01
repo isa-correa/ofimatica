@@ -23,6 +23,9 @@ Para añadir tests nuevos (por ejemplo más de Excel): se meten en `informatica-
 ## Oficiales del INAP
 `tools/oficiales-repo.json` guarda las 226 preguntas oficiales que había en el repo `isa-correa/ofimatica`, ya con su texto actualizado a Windows 11 y Microsoft 365. Entran como procedencia «Oficiales», en tests completos por convocatoria (INAP 2019 ord., 2019 extra, 2022 ord., 2022 extra, 14 dic. 2024, 2024 extra, 23 mayo 2026 y julio 2026 extra). Sus explicaciones salen de `tools/trabajo/respuestas_oficiales_repo.py` (`tools/respuestas/lote-24.json`): solo la opción correcta lleva explicación, ampliada con la ruta de menú, el porqué y un «Ojo» con la confusión típica; está escrita en `tools/explicaciones-oficiales/<tema>.json` y las demás opciones no se muestran. Las plantillas de 2026 son provisionales. Las preguntas que ya estaban en la plataforma con la misma redacción se unen como repetidas.
 
+## Práctica del temario nuevo (convocatoria de 2026)
+`tools/practica-temario.json`: 60 preguntas propias, no oficiales, de lo que entra nuevo en el bloque VI (asistentes de IA, Teams y OneDrive), 20 de cada, con la explicación junto a la pregunta y la fuente en `precepto`. Salen con la procedencia «Práctica del temario nuevo». Para cambiarlas, se edita ese archivo y se repiten los pasos 1 y 5.
+
 ## Probar en local
 ```bash
 python3 -m http.server 8765

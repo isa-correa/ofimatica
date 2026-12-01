@@ -10,7 +10,7 @@
     t.bloques.forEach(function (b) { BLOQUES[b.id] = b.nombre; });
     Object.keys(t.calendarios || {}).forEach(function (k) { CALENDARIOS[k] = t.calendarios[k]; });
   });
-  var ORIGENES = [["oficiales", "Oficiales"], ["examenes", "Exámenes de clase"], ["votaciones", "Votaciones"], ["autoevaluacion", "Autoevaluación"]];
+  var ORIGENES = [["oficiales", "Oficiales"], ["examenes", "Exámenes de clase"], ["votaciones", "Votaciones"], ["autoevaluacion", "Autoevaluación"], ["practica", "Práctica del temario nuevo"]];
   var NOMBRE_ORIGEN = {}; ORIGENES.forEach(function (o) { NOMBRE_ORIGEN[o[0]] = o[1]; });
   /* Lo que el profesor marca en sus apuntes como muy preguntado o poco preguntado (sale de tools/marcas.py). */
   var MARCAS = { estrella: "Estrella del profesor", clave: "Clave de examen", poco: "Poco preguntado" };
@@ -74,6 +74,11 @@
   var ajustes = Object.assign({
     modo: "examen", bloques: null, origenes: ORIGENES.map(function (o) { return o[0]; }), n: 10, tiempo: "libre", caso: null, soloClave: false
   }, leer(K_AJUSTES, {}));
+  /* Quien ya tenía ajustes guardados no tendría marcada la procedencia nueva: se marca una vez. */
+  if (!ajustes.conPractica) {
+    if (ajustes.origenes.indexOf("practica") < 0) ajustes.origenes.push("practica");
+    ajustes.conPractica = true;
+  }
   /* Temas que solo se practican en Supuestos: no aparecen en Examen ni entran en sus preguntas. */
   var SOLO_SUPUESTOS = {};
   var HAY_MARCAS = Object.keys(PREGUNTAS).some(function (id) { return PREGUNTAS[id].marca; });
