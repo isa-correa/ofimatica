@@ -1,0 +1,84 @@
+{
+ "w-vf-02-002": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.1 grupo Vistas (pág. 94)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Lo que describe es la vista **Diseño de impresión**, no Diseño web.",
+   "Es esta. Es falsa: **Diseño web** muestra el documento como una página web. Ver la hoja como saldrá en papel es Diseño de impresión."
+  ]
+ },
+ "w-vf-02-003": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.2 grupo Inmersivo (pág. 95)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El **Lector inmersivo** no es exclusivo de la web.",
+   "Es esta. Es falsa: Word 365 de escritorio también lo tiene, en **Vista > Inmersivo**."
+  ]
+ },
+ "w-vf-02-004": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 3. Opciones de Presentación, marcas de formato (pág. 5)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las marcas de formato son ayudas visuales y **no se imprimen** por mostrarlas en pantalla.",
+   "Es esta. Es falsa: marcas de párrafo, espacios o tabulaciones sirven para ver cómo está construido el texto, no salen impresas."
+  ]
+ },
+ "w-vf-02-005": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4 grupo Estilos (pág. 40) y 4.6.1 (pág. 81)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **estilos** aplican un formato completo y los de título permiten crear la **tabla de contenido**.",
+   "No. La afirmación es correcta en las dos partes."
+  ]
+ },
+ "w-vf-02-006": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.4 grupo Ventana (pág. 97)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dividir** separa la ventana en dos zonas independientes del mismo documento.",
+   "No. La afirmación es correcta: no abre otro archivo, solo parte la vista."
+  ]
+ },
+ "w-vf-02-007": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.3 grupo Párrafo, bordes (pág. 31)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El comando Bordes no es solo para tablas.",
+   "Es esta. Es falsa: **Bordes** (Inicio > Párrafo) se aplica también a **párrafos y texto**."
+  ]
+ },
+ "w-vf-02-008": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.5 grupo Seguimiento (pág. 92)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta compartir el documento.",
+   "Es esta. Es falsa: **Control de cambios** funciona también en un documento que solo usas tú. Compartido es cuando resulta más útil."
+  ]
+ },
+ "w-vf-02-009": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.3 grupo Párrafo (págs. 30 a 33)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La ficha **Insertar** no tiene grupo Párrafo.",
+   "Es esta. Es falsa: el grupo **Párrafo** con alineación, sangrías e interlineado está en la ficha **Inicio**."
+  ],
+  "ojo": "La frase es casi toda verdad: solo cambia el nombre de la ficha."
+ },
+ "w-vf-02-010": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.1 grupo Vistas (pág. 94)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El Modo de lectura **oculta** las herramientas de edición.",
+   "Es esta. Es falsa: el **Modo de lectura** está pensado para leer, no para editar."
+  ]
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "x-au-05-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. C7 también tiene que cambiar, porque es relativa.",
+   "Es esta. De B14 a B17 bajas 3 filas: C7 pasa a **C10** y H3 a **H6**.",
+   "No. H3 baja 3 filas, hasta H6, no hasta H14.",
+   "No. Es al revés: cada referencia baja 3 filas."
+  ]
+ },
+ "x-au-05-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Bajas una fila, así que las dos referencias bajan una: **C4*E3**.",
+   "No. Las referencias no retroceden.",
+   "No. Las dos se desplazan lo mismo, una fila.",
+   "No. Son relativas: cambian al copiar."
+  ]
+ },
+ "x-au-05-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (pág. 25)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Por defecto no son 4.",
+   "No. El formato Número sí muestra decimales.",
+   "Es esta. El formato **Número** muestra **2 decimales** por defecto.",
+   "No. Por defecto no se muestra solo 1."
+  ]
+ },
+ "x-au-05-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación (pág. 22)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Orientación** gira el texto dentro de la celda sin cambiar el valor.",
+   "No. **Ajustar texto** reparte el contenido en varias líneas.",
+   "No. **Aumentar sangría** separa el texto del borde.",
+   "No. **Combinar y centrar** une celdas."
+  ]
+ },
+ "x-au-05-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación, ajustar texto (pág. 23)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Reducir la letra es **Reducir hasta ajustar**.",
+   "Es esta. **Ajustar texto** muestra el contenido en **varias líneas** dentro de la celda y la fila crece.",
+   "No. No cambia el ancho de la columna.",
+   "No. No reparte el texto entre varias celdas."
+  ],
+  "ojo": "Ajustar texto cambia las líneas. Reducir hasta ajustar cambia el tamaño de letra."
+ },
+ "x-au-05-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Porcentaje (pág. 26)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El porcentaje **multiplica por 100**, no queda en 0,76.",
+   "No. No se trunca: se **redondea**.",
+   "Es esta. 0,758 × 100 = 75,8, que sin decimales se muestra **76 %**.",
+   "No. 758 % supondría multiplicar por 1000."
+  ]
+ },
+ "x-au-06-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación (pág. 22)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Relleno** es el color de fondo de la celda.",
+   "No. **Fuente** trata el tipo de letra, tamaño y efectos.",
+   "Es esta. La **orientación** está en la pestaña **Alineación**.",
+   "No. **Número** trata cómo se muestran los valores."
+  ]
+ },
+ "x-au-06-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Contabilidad (pág. 25)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Moneda** sí permite elegir cómo se ven los negativos.",
+   "Es esta. **Contabilidad** no ofrece formatos para los números negativos.",
+   "No. **Número** sí permite configurarlos.",
+   "No. Moneda y Número sí lo permiten, así que esta frase es falsa."
+  ]
+ },
+ "x-au-06-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (pág. 25)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Alineación** coloca el contenido en la celda.",
+   "No. **Fuente** cambia la letra.",
+   "No. **Estilos** tiene formato condicional y estilos de celda.",
+   "Es esta. El grupo **Número** de la ficha Inicio configura el formato numérico."
+  ]
+ },
+ "x-au-06-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Porcentaje (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Por defecto no propone 1 decimal.",
+   "Es esta. En el cuadro Formato de celdas, **Porcentaje** propone **2 decimales**.",
+   "No. Por defecto no propone 3 decimales."
+  ]
+ },
+ "x-au-06-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación (pág. 23)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Reducir hasta ajustar** baja el tamaño de la letra para que todo quepa.",
+   "No. **Ajustar texto** usa varias líneas, sin reducir la letra.",
+   "No. **Contexto** no es una herramienta de control de texto.",
+   "No. **Combinar** une celdas."
+  ]
+ },
+ "x-au-06-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Especial (pág. 26)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Especial** tiene formatos para **teléfonos**, códigos postales y Seguridad Social.",
+   "No. **General** no da formato específico.",
+   "No. **Personalizado** serviría creando el código a mano, pero ya existe Especial.",
+   "No. **Número** está pensado para cantidades."
+  ]
+ },
+ "x-au-06-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación, orientación (pág. 22)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. En **Disposición de página**, Orientación cambia la **hoja** (vertical u horizontal), no el texto de la celda.",
+   "No. Es verdad que se puede desde Inicio > Orientación, pero no es el único sitio.",
+   "No. Es verdad que se puede desde Formato de celdas > Alineación, pero no es el único sitio.",
+   "Es esta. Valen las dos: **Inicio > Orientación** y **Formato de celdas > Alineación**."
+  ]
+ },
+ "x-au-06-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 General (pág. 25)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Eso describe los formatos de **Fecha y Hora**.",
+   "No. El formato General no hace seguimiento de listas ni bases de datos.",
+   "No. Tratar todo como texto es el formato **Texto**.",
+   "Es esta. **General** es el predeterminado y **no aplica un formato numérico específico**."
+  ]
+ },
+ "x-au-06-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Hora (pág. 26)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La categoría Hora no muestra un decimal por defecto.",
+   "No. Los dos decimales son propios de Número, Moneda o Porcentaje.",
+   "No. Por defecto no muestra cuatro decimales.",
+   "Es esta. El formato **Hora** muestra horas: **no tiene decimales** que configurar por defecto."
+  ]
+ },
+ "x-au-06-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.1 y 5.2 (págs. 21 a 23)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Es verdadera, así que no se marca: hay **8** alineaciones horizontales.",
+   "No. Es verdadera, así que no se marca: la orientación se puede poner a mano o por grados.",
+   "No. Es verdadera, así que no se marca: los de contabilidad extienden la línea a lo ancho de la celda.",
+   "Esta es la falsa, y por eso es la que hay que marcar. **Ajustar texto** reparte en varias líneas. Reducir la letra es **Reducir hasta ajustar**."
+  ]
+ },
+ "x-au-07-001": {
+  "bloque": "excel-general",
+  "precepto": "Funciones de Excel 365 (categorías)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **SUMAR.SI** pertenece a **Matemáticas y trigonométricas**.",
+   "No. **MAX** es una función estadística.",
+   "No. **VALOR** es una función de texto.",
+   "No. **PROMEDIO** es estadística."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan las categorías de funciones."
+ },
+ "x-au-07-002": {
+  "bloque": "excel-general",
+  "precepto": "Funciones de Excel 365 (categorías)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **POTENCIA** no es financiera.",
+   "No. Las lógicas son SI, Y, O y similares.",
+   "No. No pertenece a las estadísticas.",
+   "Es esta. **POTENCIA** eleva un número y es de **Matemáticas y trigonométricas**."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan las categorías de funciones."
+ },
+ "x-au-07-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Con **aa** el año sale con dos cifras, y **m** da el mes en número.",
+   "No. El año saldría con 4 cifras solo con **aaaa**.",
+   "Es esta. **aa** = 26, **m** = 5 (sin cero) y **dd** = 30: **26-5-30**.",
+   "No. Ese orden sería dd-mmm-aa."
+  ],
+  "ojo": "m = 5, mm = 05, mmm = may, mmmm = mayo."
+ },
+ "x-au-07-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Solo hay dos posiciones decimales, y el # de la izquierda no añade un cero de millar.",
+   "No. El # de la izquierda no obliga a mostrar un cero de millar.",
+   "Es esta. Los tres **0** obligan a tres cifras enteras (085) y **##** deja dos decimales: **085,79**.",
+   "No. Los tres ceros obligan a completar con un cero delante."
+  ]
+ },
+ "x-au-07-005": {
+  "bloque": "excel-general",
+  "precepto": "Funciones matemáticas de Excel 365",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Es verdadera, así que no se marca: **RESIDUO(numerador; denominador)** devuelve el resto.",
+   "No. Es verdadera, así que no se marca: **POTENCIA(número; potencia)** es correcta.",
+   "Esta es la falsa, y por eso es la que hay que marcar. En **COCIENTE** va primero el **numerador** y después el denominador.",
+   "No. Es verdadera, así que no se marca: **ENTERO(número)** es correcta."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan estas funciones."
+ },
+ "x-au-07-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 29)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Con **#** a la izquierda de la coma no aparece el cero inicial.",
+   "No. No hay marcadores **0**, así que no se rellena con ceros.",
+   "Es esta. Solo hay # delante de la coma y un decimal: se ve **,8**.",
+   "No. Solo hay una posición decimal."
+  ]
+ },
+ "x-au-07-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Excel **redondea**, no corta.",
+   "No. El punto es separador de miles y # no añade el cero.",
+   "Es esta. El código no tiene decimales, así que 525,87 se redondea a **526**.",
+   "No. No hay coma decimal en el código."
+  ],
+  "ojo": "En España el punto del código es el separador de miles, no el decimal."
+ },
+ "x-au-07-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo hay **un** decimal y los ceros obligan a cuatro cifras enteras.",
+   "Es esta. Cuatro ceros enteros dan **0.508** y el decimal se redondea: **0.508,3**.",
+   "No. Falta el cero obligatorio de los millares y el redondeo es a ,3.",
+   "No. Solo hay una posición decimal."
+  ]
+ },
+ "x-au-07-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **aaaa** = 2026 y **mmmm** = nombre completo del mes: **2026-abril**.",
+   "No. El formato personalizado cambia la forma en que se ve la fecha.",
+   "No. El código no incluye el día.",
+   "No. Eso correspondería a dd-mmm-aa."
+  ]
+ }
+}

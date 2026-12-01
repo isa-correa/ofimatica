@@ -1,0 +1,282 @@
+{
+ "x-ex-04-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. No existe la categoría **Decimal**: los decimales se configuran dentro de otras.",
+   "No. **Número** sí es una categoría.",
+   "No. **Fracción** sí es una categoría.",
+   "No. **Científica** sí es una categoría."
+  ]
+ },
+ "x-ex-04-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Fracción (pág. 26)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El formato Fracción no usa decimales.",
+   "No. No muestra tres decimales.",
+   "No. No muestra cuatro decimales.",
+   "Es esta. **Fracción** representa quebrados, así que **no tiene decimales**."
+  ]
+ },
+ "x-ex-04-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Contabilidad** sí está.",
+   "No. **General** sí es una categoría.",
+   "Es esta. No existe una categoría **Texto corto**: la categoría se llama Texto.",
+   "No. **Especial** sí está."
+  ]
+ },
+ "x-ex-04-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Formatos de archivo (pág. 5)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **.pptx** es de **PowerPoint**.",
+   "No. Excel guarda en **.csv**.",
+   "No. Excel guarda en **.pdf**.",
+   "No. Excel guarda en **.ods**."
+  ]
+ },
+ "x-ex-04-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cuatro columnas y dos filas: D4 pasa a **H6** y $F$7 no cambia.",
+   "No. D4 es relativa y tiene que cambiar.",
+   "No. $F$7 es absoluta y D4 no pasa a G6.",
+   "No. La columna de D4 también se desplaza."
+  ]
+ },
+ "x-ex-04-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Combinar celdas (pág. 23)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Combinar y centrar** además centra el contenido. La plantilla busca la que solo combina.",
+   "Es esta. **Combinar celdas** une el rango y conserva la **superior izquierda**.",
+   "No. **Ajustar texto** reparte en líneas.",
+   "No. **Separar celdas** deshace la combinación."
+  ],
+  "revisar": "Combinar y centrar también conserva el contenido de la celda superior izquierda. La diferencia es que centra."
+ },
+ "x-ex-04-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **F1** abre la ayuda.",
+   "No. **F2** edita la celda.",
+   "No. **F12** es Guardar como.",
+   "Es esta. **F4** alterna entre relativa, absoluta y mixta."
+  ]
+ },
+ "x-ex-04-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias, nota sobre Cortar (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al **cortar** y pegar, las referencias **no cambian**: =D3+E7.",
+   "No. Eso sería copiar, que sí desplaza.",
+   "No. No se rompe ninguna referencia.",
+   "No. Cortar no recalcula ninguna celda."
+  ]
+ },
+ "x-ex-04-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Área de trabajo (pág. 5)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Hay **1.048.576 filas** (y 16.384 columnas).",
+   "No. 16.384 es el número de **columnas**.",
+   "No. Esa cifra no es la de filas.",
+   "No. El número es fijo, no depende del equipo."
+  ]
+ },
+ "x-ex-04-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso sería el error **#¡REF!**.",
+   "Es esta. El resultado es un número **demasiado grande**, no válido: **#¡NUM!**.",
+   "No. Eso sería el error **#¡NULO!**.",
+   "No. Eso sería el error **#¡VALOR!**."
+  ]
+ },
+ "x-ex-04-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las partes sin $ cambian.",
+   "Es esta. Cuatro columnas y seis filas: C7 pasa a **G13** y $D10 a **$D16**.",
+   "No. Las filas no se calculan así.",
+   "No. La columna D está fija con $."
+  ]
+ },
+ "x-ex-05-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Combinar celdas (pág. 23)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No existe una herramienta llamada “Unir celdas”.",
+   "Es esta. **Combinar y centrar** une las celdas y centra el contenido.",
+   "No. **Combinar celdas** une pero no centra.",
+   "No. “Unir y centrar” no es el nombre de la herramienta."
+  ]
+ },
+ "x-ex-05-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.1 y 4.2 Funciones y operadores (págs. 13 y 14)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No devuelve esa cifra.",
+   "Es esta. En Excel en español los argumentos se separan con **punto y coma**; con comas la fórmula da **error**.",
+   "No. 109 sería la suma si se separaran con punto y coma.",
+   "No. No devuelve solo el último número."
+  ],
+  "ojo": "La coma es el separador decimal."
+ },
+ "x-ex-05-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Porcentaje (pág. 26)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. 0,75 se vería como 75,00 %.",
+   "No. 7,5 convertido después daría 750,00 %.",
+   "No. Con 75 se vería 7500,00 %.",
+   "Es esta. 0,075 × 100 = **7,50 %**."
+  ]
+ },
+ "x-ex-05-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Especial (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Texto** guarda las cifras pero no tiene formato de teléfono.",
+   "Es esta. **Especial** incluye los **números de teléfono**.",
+   "No. **Número** es para cantidades.",
+   "No. **General** no aplica formato concreto."
+  ]
+ },
+ "x-ex-05-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Se redondea a 59, no a 580.",
+   "No. El formato limita a dos decimales.",
+   "Es esta. **00** da dos cifras enteras (07) y **##** dos decimales redondeados: **07,59**.",
+   "No. Los decimales no desaparecen."
+  ]
+ },
+ "x-ex-05-006": {
+  "bloque": "excel-general",
+  "precepto": "Función ENTERO de Excel 365",
+  "correcta": 1,
+  "justificaciones": [
+   "No. ENTERO no quita el signo.",
+   "Es esta. **ENTERO** redondea al entero **inferior**: -12,6 baja a **-13**.",
+   "No. -12 sería cortar los decimales (TRUNCAR).",
+   "No. ENTERO no cambia el signo."
+  ],
+  "ojo": "Con negativos, ENTERO y TRUNCAR dan resultados distintos.",
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan esta función."
+ },
+ "x-ex-05-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La coma y el decimal se muestran.",
+   "Es esta. **0** obliga el cero entero y **##** solo enseña los decimales que hay: **0,7**.",
+   "No. El segundo # no añade un cero.",
+   "No. El 0 del código obliga a poner el cero inicial."
+  ]
+ },
+ "x-ex-05-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El formato sí cambia la forma de verlo.",
+   "No. No se redondea de esa manera.",
+   "Es esta. Seis cifras enteras con miles y dos decimales: **065.897,69**.",
+   "No. El punto del código añade el separador de miles."
+  ]
+ },
+ "x-ex-05-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los negativos son la **segunda** sección.",
+   "Es esta. La **tercera** sección es la de los valores **cero**.",
+   "No. Los positivos son la primera.",
+   "No. El texto es la cuarta."
+  ]
+ },
+ "x-ex-05-010": {
+  "bloque": "excel-general",
+  "precepto": "Función TRUNCAR de Excel 365",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se han pedido 2 decimales.",
+   "Es esta. **TRUNCAR** corta sin redondear: 7,678554 queda en **7,67**.",
+   "No. No redondea al entero.",
+   "No. 7,68 sería **REDONDEAR**."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan esta función."
+ },
+ "x-ex-05-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Solo hay un decimal en el código.",
+   "No. Ni dos decimales ni sin cero inicial.",
+   "No. El código solo admite un decimal.",
+   "Es esta. Dos cifras enteras y un decimal redondeado: **05,3**."
+  ]
+ },
+ "x-ex-05-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay ninguna referencia rota.",
+   "No. La función no devuelve 0.",
+   "No. No devuelve el numerador.",
+   "Es esta. Dividir entre cero da **#¡DIV/0!**, también dentro de COCIENTE."
+  ]
+ },
+ "x-ex-05-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **00** obliga a mostrar dos decimales.",
+   "No. Los # no añaden ceros de millar.",
+   "Es esta. Los tres ceros enteros ya los cubre 275 y se añaden dos decimales: **275,00**.",
+   "No. Son dos decimales obligatorios."
+  ]
+ },
+ "x-ex-05-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los **#** no ponen el cero delante.",
+   "No. Los ceros decimales obligan a mostrar dos cifras.",
+   "Es esta. Los # no rellenan y **00** obliga dos decimales: **2,50**.",
+   "No. No hay cero inicial ni un solo decimal."
+  ]
+ }
+}

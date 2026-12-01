@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "x-ex-05-015",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 15,
+   "enunciado": "En el formato número personalizado de Excel 365, ¿qué significa el carácter #?",
+   "opciones": [
+    "a) Muestra un dígito o cero (dígito obligatorio).",
+    "b) Muestra el caracter #",
+    "c) Muestra un dígito o nada (dígito no obligatorio).",
+    "d) Muestra los valores de una fecha."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 1,
+   "enunciado": "En Excel 365, las referencias a las celdas son de 3 tipos:",
+   "opciones": [
+    "Absolutas, relativas y mixtas.",
+    "Filas, columnas y celdas.",
+    "Textos, fechas y números",
+    "Totales, parciales y relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-02-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 2,
+   "enunciado": "La referencia $A1 es un tipo de referencia…",
+   "opciones": [
+    "Absoluta",
+    "Relativa",
+    "Externa",
+    "Mixta"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-003",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 3,
+   "enunciado": "Si trabajamos con un libro de Excel con varias hojas, y queremos hacer referencia a la celda C2 de la Hoja 3, ¿cómo construimos esa referencia?",
+   "opciones": [
+    "[Hoja3]C2",
+    "Hoja3!C2",
+    "C2!Hoja3",
+    "Hoja3"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-02-005",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 5,
+   "enunciado": "¿Qué indica el error #¿NOMBRE? en Excel 365?",
+   "opciones": [
+    "El ancho de la columna no es suficiente",
+    "Se ha introducido un valor numérico no válido",
+    "No se reconoce el nombre de la función",
+    "La referencia introducida no es válida"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 6,
+   "enunciado": "Señala qué tipo de error mostrará Excel cuando se introduce un argumento u operando incorrecto (por ejemplo, sumar productos de un texto).",
+   "opciones": [
+    "#¿NOMBRE?",
+    "#¡VALOR!",
+    "#¡REF!",
+    "#¡NUM!"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-02-009",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 9,
+   "enunciado": "En una celda de mi hoja Excel aparece el siguiente resultado: #REF!, ¿Por qué cree que ha pasado?:",
+   "opciones": [
+    "Es el resultado de una fórmula que divide por cero.",
+    "Tenemos en una celda del rango un argumento de texto donde espera uno numérico.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula.",
+    "Olvidé añadir el signo = al comienzo de la formula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-010",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 10,
+   "enunciado": "Indica qué error se produce cuando utilizamos un operador de intersección de dos rangos, que no tienen celdas en común.",
+   "opciones": [
+    "#¡REF!",
+    "#¡N/D!",
+    "#¡VALOR!",
+    "#¡NULO!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-011",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 11,
+   "enunciado": "Señala qué error se produce cuando se introduce un valor numérico no válido en una función (por ejemplo, un número negativo en una raíz cuadrad.",
+   "opciones": [
+    "#¡REF!",
+    "#¡VALOR!",
+    "#¡NULO!",
+    "#¡NUM!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-012",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 12,
+   "enunciado": "¿Cuál de los siguientes no es un tipo de operador?",
+   "opciones": [
+    "Operador de referencia",
+    "Operador de función",
+    "Operador de comparación",
+    "Operador de texto"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-03-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 1,
+   "enunciado": "¿Qué atajo usamos para abrir el cuadro formato de celdas?",
+   "opciones": [
+    "CTRL + F1",
+    "F1",
+    "CTRL + 1",
+    "F4"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-03-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 2,
+   "enunciado": "Señala cuál de las siguientes no es un tipo de alineación vertical de celdas:",
+   "opciones": [
+    "Rellenar",
+    "Superior",
+    "Inferior",
+    "Distribuida"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-004",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 4,
+   "enunciado": "¿Qué efecto tendrá en Excel activar la función “Ajustar texto”?",
+   "opciones": [
+    "Permite cambiar el ángulo de orientación del texto.",
+    "Reduce el tamaño de la fuente hasta que se muestre entero en una sola.",
+    "El contenido se muestra en la celda donde lo hemos introducido, adaptando el alto y mostrándose incluso en varias líneas.",
+    "Si tenemos varias celdas seleccionadas, al activar esta casilla se unirán en una sola."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-03-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 6,
+   "enunciado": "¿Cuántos decimales por defecto muestra el formato “Número”?",
+   "opciones": [
+    "Ninguno",
+    "2",
+    "3",
+    "1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-03-007",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 7,
+   "enunciado": "Por defecto, ¿cuál es el formato número aplicado en Excel 365?",
+   "opciones": [
+    "General",
+    "Número",
+    "Texto",
+    "Contabilidad"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-008",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 8,
+   "enunciado": "¿Qué formato de número vamos a configurar si queremos introducir en una celda un número de la seguridad social?",
+   "opciones": [
+    "Especial",
+    "Texto",
+    "Número",
+    "Personalizado"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-009",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 9,
+   "enunciado": "En Excel 365, en un campo de tipo Fracción introducimos el valor 2/4. ¿Qué valor mostrará en la hoja tras sacar el foco de la celda? (Aux AGE 2017)",
+   "opciones": [
+    "2/4",
+    "1/2",
+    "0,5",
+    "50%"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 1,
+   "enunciado": "En el formato personalizado, ¿qué carácter utilizamos para añadir un dígito no obligatorio?",
+   "opciones": [
+    "a) 0",
+    "b) $",
+    "c) *",
+    "d) #"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 2,
+   "enunciado": "¿En cuántas secciones como máximo se puede dividir el formato personalizado de Excel?",
+   "opciones": [
+    "a) Dos",
+    "b) Cuatro",
+    "c) Una",
+    "d) El formato personalizado no existe en Excel."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-003",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 3,
+   "enunciado": "En Excel 365, el tipo de formato personalizado \"#.##0,00 €;[Rojo]-#.##0,00 €\" (comillas no incluidas), aplicado a una celda, ¿qué representación tendría en la celda?",
+   "opciones": [
+    "a) Daría un error de formato pues no es posible anidar formatos.",
+    "b) Corta sin redondeo a dos decimales, coloca el símbolo del euro y cambia a color rojo los valores negativos.",
+    "d) Redondea a dos decimales y aplica formato condicional con color rojo a la resta del valor de la celda con el de la fórmula aplicada.",
+    "c) Redondea a dos decimales, coloca el símbolo del euro y cambia a color rojo los valores negativos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-004",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 4,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/01/2021\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"mmm-aa\". ¿Qué se visualizará en la celda? (Adm. AGE Extraordinario 365)",
+   "opciones": [
+    "d) 01-ene-21",
+    "c) 44197",
+    "b) 01/01/2021",
+    "a) ene-21"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-005",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 5,
+   "enunciado": "En Excel, si una celda tiene el siguiente tipo de formato personalizado #.### y el valor que introduzco es 123456,98 ¿cuál de las siguientes visualizaciones es la correcta? (Aux AGE 2018)",
+   "opciones": [
+    "a) 123.456,98",
+    "c) 123.457",
+    "b) 123456,98",
+    "d) 123457"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 6,
+   "enunciado": "¿Cuál será el resultado de la función =COCIENTE(9;4)?",
+   "opciones": [
+    "b) 2",
+    "a) 36",
+    "d) 44",
+    "c) 2,25"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-04-007",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 7,
+   "enunciado": "¿Qué función utilizaremos en Excel 365 si queremos redondear el contenido de una celda al entero inferior más próximo?",
+   "opciones": [
+    "b) TRUNCAR",
+    "c) ENTERO",
+    "a) REDONDEAR",
+    "REDINF"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-008",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 8,
+   "enunciado": "¿Cuál es la finalidad de =TRUNCAR(número; nº decimales)?",
+   "opciones": [
+    "d) Convertir el número en texto",
+    "c) Eliminar decimales dejando solo los indicados, sin redondear",
+    "b) Eliminar todos los decimales",
+    "a) Redondear al número entero más cercano"
+   ],
+   "correcta": 1
+  }
+ ]
+}

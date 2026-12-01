@@ -9,7 +9,7 @@ Se publica tal cual en GitHub Pages: solo hay que subir `index.html`, `favicon.s
 - **Tests completos**: los exámenes de clase y los oficiales, enteros y en su orden.
 - **Apuntes**: aparece sola cuando exista `data/esquemas.js`. Todavía no está.
 
-Las preguntas sin explicar ya salen, con su respuesta correcta (la de la plantilla) y un aviso en la justificación. Están en el bloque "aún sin explicar" de su tema y van pasando a su bloque a medida que se explican.
+Hoy están todas explicadas. Si se añade una sin explicar, sale con su respuesta correcta (la de la plantilla) y un aviso en la justificación. Queda en el bloque "aún sin explicar" de su tema hasta que se explique.
 
 ## Flujo
 1. `python3 tools/normalizar.py`: de `informatica-todo.json` y `tools/oficiales-repo.json` a `tools/preguntas.json`, con un id estable por pregunta (`w-of-01-003`: Word, oficial 1, pregunta 3; `win-in-03-045`: Windows, INAP 2022 ordinaria, nº 45). Tres preguntas que dependen de una imagen que no tenemos están apartadas (`SIN_IMAGEN`).

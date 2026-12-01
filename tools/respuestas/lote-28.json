@@ -1,0 +1,285 @@
+{
+ "w-re-02-002": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Vínculos (pág. 60)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Dirección** es adónde lleva el enlace. Si pones ahí un mensaje, el enlace deja de funcionar.",
+   "No. El **nombre de un marcador** no admite espacios ni se muestra al pasar el ratón.",
+   "Es esta. El botón **Información en pantalla** del cuadro del hipervínculo permite escribir el mensaje que sale al poner el puntero encima.",
+   "No. El **estilo Hipervínculo** cambia el aspecto (color, subrayado), no añade mensajes."
+  ]
+ },
+ "w-re-02-003": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Ilustraciones, gráficos (pág. 57)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No hace falta importarlo como imagen y sus datos **sí se pueden cambiar**.",
+   "Es esta. Se crea con **Insertar > Gráfico** y se editan los datos en la **hoja de cálculo asociada**.",
+   "No. Se pueden cambiar también los **valores**, no solo las etiquetas.",
+   "No. El de **dispersión** (XY) sí está entre los tipos disponibles."
+  ]
+ },
+ "w-re-02-004": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.3 grupo Organizar, ajustar texto (págs. 78 y 79)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **En línea con el texto** trata la imagen como un carácter: no tiene contorno que ajustar.",
+   "No. **Delante del texto** pone la imagen encima: el texto no la rodea.",
+   "No. **Detrás del texto** deja la imagen de fondo, y Agrupar junta objetos.",
+   "Es esta. **Estrecho** y **Transparente** hacen que el texto siga la silueta, y con los **puntos de ajuste** moldeas ese contorno."
+  ],
+  "revisar": "Los apuntes explican Estrecho y Transparente, pero no el comando de modificar los puntos de ajuste."
+ },
+ "w-re-02-005": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Configurar página, márgenes (pág. 73)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Con **Formato libro** la posición del margen de encuadernación no se puede elegir libremente.",
+   "Es esta. Con **Márgenes simétricos** el medianil va siempre al lado interior, así que Word bloquea la elección de posición.",
+   "No. Los márgenes simétricos están pensados precisamente para la **doble cara**.",
+   "No. **Dos páginas por hoja** no obliga a lo que dice esta opción."
+  ],
+  "revisar": "Los apuntes describen las opciones de Varias páginas, pero no dicen que se deshabilite la posición del medianil."
+ },
+ "w-re-02-006": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Saltos de sección (págs. 75 y 76)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sin secciones, la orientación cambia en **todo el documento**.",
+   "No. Un **salto de página** no crea sección: la orientación seguiría siendo común.",
+   "Es esta. Con **saltos de sección** antes y después aíslas la página y le pones orientación **horizontal** solo a esa sección.",
+   "No. Un **salto de línea** solo cambia de renglón."
+  ]
+ },
+ "w-re-02-007": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Saltos de sección (pág. 76)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El salto **Continua** abre una sección nueva **en la misma página**.",
+   "No. Eso hace el salto **Página siguiente**.",
+   "No. Eso hace el salto **Página par**.",
+   "No. El salto continuo **sí crea una sección** independiente."
+  ]
+ },
+ "w-re-02-008": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Tablas (pág. 51)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Son tablas de Word, no **imágenes** de Excel.",
+   "No. No se limitan a una fila y dos columnas ni se crean con TAB.",
+   "Es esta. Son **diseños prediseñados** en **Insertar > Tabla > Tablas rápidas**.",
+   "No. No necesitas texto previo: eso es **Convertir texto en tabla**."
+  ]
+ },
+ "w-re-02-009": {
+  "bloque": "word-insertar",
+  "precepto": "Panel Formato de imagen de Word 365",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Efectos** sí es una categoría del panel (sombra, reflexión, brillo).",
+   "No. **Imagen** sí es una categoría (correcciones, color, recorte).",
+   "No. **Diseño y propiedades** sí es una categoría del panel.",
+   "Es esta. **Diseño de gráfico** es una ficha auxiliar que aparece con los **gráficos**, no una categoría del formato de imagen."
+  ],
+  "revisar": "Los apuntes no detallan las categorías del panel Formato de imagen."
+ },
+ "w-re-02-010": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Comentarios (pág. 61) y 4.8.4 (pág. 90)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Desde **Insertar > Comentario** escribes la observación y la publicas.",
+   "No. **Control de cambios** y **Aceptar** gestionan modificaciones, no crean comentarios.",
+   "No. **Mostrar marcado** solo decide qué revisiones se ven.",
+   "No. En Revisar el botón se llama **Nuevo comentario**, no “Comentario”. La plantilla da por buena la ruta de Insertar."
+  ],
+  "revisar": "La opción de la ficha Revisar también permite crear un comentario (pág. 90: Revisar > Nuevo comentario). Solo falla en el nombre del botón. Consúltalo si te la encuentras."
+ },
+ "w-re-03-001": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.2 Notas al pie y al final (pág. 82)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Ninguna de las dos va en el **encabezado**.",
+   "No. No van las dos al final: la nota al pie va **en su página**.",
+   "Es esta. La **nota al pie** sale al pie de la página y la **nota al final** al terminar el documento o la sección.",
+   "No. Las dos se numeran y colocan **automáticamente**."
+  ]
+ },
+ "w-re-03-002": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.3 grupo Mostrar (pág. 96)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Son **referencias visuales** para alinear objetos y se activan en **Vista > Mostrar**.",
+   "No. No son bordes y **no se imprimen**.",
+   "No. No aparecen solas con las imágenes: se **activan y desactivan** con una casilla.",
+   "No. Cubren la página, no solo los márgenes de arriba y abajo."
+  ]
+ },
+ "w-re-03-003": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7.1 Escribir e insertar campos (pág. 86)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No sirve para mostrar u ocultar campos en **tablas**.",
+   "No. **Filtrar y ordenar** se hace en la lista de destinatarios.",
+   "No. No crea ningún **origen de datos**: usa el que ya has elegido.",
+   "Es esta. **Asignar campos** empareja las columnas de tu lista con los campos que Word espera (Nombre, Apellidos, Dirección)."
+  ],
+  "revisar": "Los apuntes no explican Asignar campos (solo aparece en el anexo de la cinta)."
+ },
+ "w-re-03-004": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.5 grupo Seguimiento (pág. 92)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es verdadera, así que no se marca: **registra las modificaciones** de la revisión.",
+   "Esta es la falsa, y por eso es la que hay que marcar. **Revisión simple** no lista las inserciones en el margen: muestra el texto como quedaría, con una **línea en el margen** que avisa de que hay cambios.",
+   "No. Es verdadera, así que no se marca: lo eliminado aparece **tachado** y lo añadido **subrayado**.",
+   "No. Es verdadera, así que no se marca: en **Revisar** eliges cómo se ven las marcas."
+  ],
+  "revisar": "Los apuntes no describen el modo Revisión simple."
+ },
+ "w-re-03-005": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.3 Tabla de ilustraciones (págs. 83 y 84)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es una tabla con **imágenes dentro de las celdas**.",
+   "No. Eso son las **tablas rápidas**.",
+   "Es esta. Es una **lista generada a partir de los títulos** de ilustraciones o tablas, con sus páginas.",
+   "No. La que usa Título 1 y Título 2 es la **tabla de contenido**."
+  ]
+ },
+ "w-re-03-006": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.6 grupo Comparar (pág. 93)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Ayuda** sirve para soporte sobre Word.",
+   "Es esta. **Comparar** está en la pestaña **Revisar**.",
+   "No. En **Vista** está “Ver en paralelo”, que muestra dos documentos a la vez pero no señala diferencias.",
+   "No. **Insertar** añade elementos al documento."
+  ],
+  "ojo": "Comparar (Revisar) marca las diferencias. Ver en paralelo (Vista) solo los pone uno al lado del otro."
+ },
+ "w-re-03-007": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9 Ficha Vista (págs. 94 a 97)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El grupo **Macros** está al final de la ficha **Vista**.",
+   "No. **Disposición** es para la configuración de página.",
+   "No. **Referencias** es para tablas de contenido, notas e índices.",
+   "No. **Insertar** añade elementos, no graba macros."
+  ]
+ },
+ "w-re-03-008": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8 Ficha Revisar (pág. 88)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El grupo **Vínculos** de Insertar es para enlaces, marcadores y referencias cruzadas.",
+   "No. En **Vista** no está la traducción.",
+   "No. **Referencias** no tiene traductor.",
+   "Es esta. El recorrido es **Revisar > Idioma > Traducir**."
+  ]
+ },
+ "w-re-03-009": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.4 Índice (págs. 84 y 85)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La **tabla de contenido** recoge títulos en el orden del documento, no términos alfabéticos.",
+   "No. **Autotexto** guarda fragmentos reutilizables.",
+   "Es esta. El **índice** ordena alfabéticamente los términos con sus páginas, tras **marcar las entradas**.",
+   "No. Un **marcador** da nombre a un lugar, no genera listas."
+  ]
+ },
+ "w-re-03-010": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.1 Tabla de contenido (pág. 81)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Word construye la tabla de contenido a partir de los estilos **Título 1, Título 2**, etc.",
+   "No. Cambiar el **tamaño** no convierte el texto en título.",
+   "No. Escribirlo a mano no es automático y no se actualiza.",
+   "No. **Negrita y subrayado** son formato directo: Word no los reconoce como niveles."
+  ]
+ },
+ "w-re-04-001": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 cuadro Fuente, pestaña Avanzado (pág. 29)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El grupo Párrafo no modifica la escala de los caracteres.",
+   "No. En el grupo **Fuente** de la cinta no hay un comando Escala.",
+   "Es esta. Está en el **cuadro Fuente > pestaña Avanzado > Escala**, en porcentaje (100 % por defecto).",
+   "No. Sí se puede, desde la pestaña Avanzado."
+  ],
+  "ojo": "Escala ensancha o estrecha cada letra. Espaciado separa las letras entre sí."
+ },
+ "w-re-04-002": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Configurar página (pág. 73)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Orientación** pone la página en **vertical u horizontal**.",
+   "No. Girar el texto es **Dirección del texto**.",
+   "No. Las imágenes se giran con **Girar**, en el grupo Organizar.",
+   "No. La alineación está en el grupo **Párrafo**."
+  ]
+ },
+ "w-re-04-003": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.1 grupo Vistas (pág. 94)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Las marcas de formato se ven con **Mostrar todo**.",
+   "No. Trabajar con niveles es propio de la vista **Esquema**.",
+   "Es esta. El **Modo de lectura** adapta el texto a la pantalla y **oculta las herramientas de edición**.",
+   "No. No está pensado para revisar marcas de cambios por defecto."
+  ]
+ },
+ "w-re-04-004": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 1)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **F5** abre Buscar y reemplazar en “Ir a”.",
+   "Es esta. **F7** abre el panel **Editor**.",
+   "No. **CTRL + E** selecciona todo el documento.",
+   "No. **ALT + F7** no es el atajo del Editor."
+  ]
+ },
+ "w-re-04-005": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 formatos de archivo (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **.rtf** es **texto enriquecido**: lo abren distintos procesadores y conserva parte del formato.",
+   "No. La plantilla con macros es **.dotm**.",
+   "No. No es un formato cifrado ni exclusivo de Word.",
+   "No. No es de solo lectura: se puede editar."
+  ]
+ },
+ "w-re-04-006": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Tablas (pág. 51)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al insertar una tabla aparecen **Diseño de tabla** y **Disposición de tabla**.",
+   "No. No existe una ficha “Formato de tabla”.",
+   "No. No existen “Referencias de tabla” ni “Vista de tabla”.",
+   "No. Ninguno de esos dos nombres es una ficha auxiliar de tabla."
+  ]
+ }
+}

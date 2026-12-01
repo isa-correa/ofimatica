@@ -1,0 +1,279 @@
+{
+ "x-of-02-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 3. Introducción de datos (pág. 12)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **F2** entra a modificar la celda y deja el cursor **al final**, sin borrar nada.",
+   "No. **Intro** confirma y baja a la celda siguiente.",
+   "No. **F5** abre el cuadro **Ir a**.",
+   "No. **CTRL + R** no sirve para editar el contenido de la celda."
+  ]
+ },
+ "x-of-02-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.2 Operadores de referencia (págs. 6 y 14)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El **punto y coma** separa argumentos, no marca un rango.",
+   "Es esta. Un rango se escribe con **dos puntos**: A1:D6.",
+   "No. El signo **&** sirve para unir textos.",
+   "No. El **punto** no delimita rangos."
+  ]
+ },
+ "x-of-02-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Un error de sintaxis impide introducir la fórmula o da otro error.",
+   "Es esta. **#####** significa que la **columna es demasiado estrecha** para mostrar el contenido.",
+   "No. La altura de la fila no produce este símbolo.",
+   "No. Es al contrario: el problema es que falta anchura."
+  ]
+ },
+ "x-of-02-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **#N/A** (en español #N/D) indica un valor no disponible.",
+   "No. **#¡NUM!** es un valor numérico no válido en una función.",
+   "Es esta. Sumar un número y un texto es un operando incorrecto: **#¡VALOR!**.",
+   "No. **#ERROR!!!** no existe en Excel."
+  ]
+ },
+ "x-of-02-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las referencias son **absolutas, relativas y mixtas**.",
+   "No. Filas, columnas y celdas son partes de la hoja.",
+   "No. Textos, fechas y números son tipos de datos.",
+   "No. No existen referencias totales ni parciales."
+  ]
+ },
+ "x-of-02-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **D$2** fija solo la fila: es **mixta**.",
+   "No. La absoluta sería $D$2.",
+   "No. La relativa sería D2.",
+   "No. No existe la referencia abreviada."
+  ]
+ },
+ "x-of-02-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.2 Operadores (pág. 14)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **&** es el operador de texto: **une** cadenas.",
+   "No. El signo & no separa textos.",
+   "No. Para fijar referencias se usa **$**.",
+   "No. Para comparar se usan =, <, > o <>."
+  ]
+ },
+ "x-of-02-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencia absoluta (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **$B$1** fija columna y fila, y D1 va cambiando al copiar hacia abajo.",
+   "No. Los paréntesis no fijan la referencia.",
+   "No. **$B1** fija solo la columna: al copiar hacia abajo la fila cambiaría.",
+   "No. Entre comillas, \"B1\" es un texto, no una celda."
+  ]
+ },
+ "x-of-02-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **#####** aparece con una columna estrecha o con **fechas u horas negativas**.",
+   "No. Una referencia que no se encuentra da **#¡REF!**.",
+   "No. Una fórmula mal escrita suele dar **#¿NOMBRE?** u otro aviso.",
+   "No. Operar con texto da **#¡VALOR!**."
+  ]
+ },
+ "x-of-03-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Fecha (pág. 26)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En el sistema de 1900, el número **1** es el **01/01/1900**.",
+   "No. El sistema empieza en 1900, no en 1990.",
+   "No. Excel no cuenta fechas desde el año 1.",
+   "No. El número 1 no depende de la fecha actual."
+  ]
+ },
+ "x-of-03-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Porcentaje (pág. 26)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Excel **redondea**, no corta.",
+   "No. El porcentaje multiplica el valor por 100.",
+   "Es esta. 0,758 × 100 = 75,8, que sin decimales es **76 %**.",
+   "No. No se redondea el valor antes de multiplicar."
+  ]
+ },
+ "x-of-03-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación (pág. 22)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En Excel el grupo se llama **Alineación**; Párrafo es de Word.",
+   "Es esta. Los botones están en **Inicio > Alineación**.",
+   "No. **Configurar página** afecta a la impresión de la hoja.",
+   "No. **Vista** cambia cómo ves el libro."
+  ]
+ },
+ "x-of-03-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Número (pág. 25)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Por defecto no son 4.",
+   "Es esta. El formato **Número** muestra **2** decimales por defecto.",
+   "No. Por defecto no es solo uno."
+  ]
+ },
+ "x-of-03-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Científica** permite elegir decimales.",
+   "No. **Número** permite elegir decimales.",
+   "Es esta. **Fracción** representa los decimales como quebrado: no deja configurar decimales.",
+   "No. **Moneda** permite elegir decimales."
+  ]
+ },
+ "x-of-03-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Combinar celdas (pág. 23)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al combinar, solo se conserva el contenido de la celda **superior izquierda**.",
+   "No. No se borra todo: queda ese primer dato.",
+   "No. Al combinar no se suman los datos.",
+   "No. Combinar no calcula promedios."
+  ]
+ },
+ "x-of-03-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Fracción (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El formato Fracción la **simplifica**.",
+   "Es esta. **2/4** se muestra simplificada: **1/2**.",
+   "No. Con formato Fracción no se ve en decimal.",
+   "No. Tampoco se ve en decimal con este formato."
+  ]
+ },
+ "x-of-03-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Especial (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Texto** conserva las cifras, pero no está pensado para códigos postales.",
+   "Es esta. **Especial** tiene el formato de **código postal**.",
+   "No. **Número** quitaría los ceros de la izquierda.",
+   "No. **General** también quitaría los ceros iniciales."
+  ]
+ },
+ "x-of-03-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Ajustar texto (pág. 23)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Reducir hasta ajustar** achica la letra sin cambiar la celda.",
+   "Es esta. **Ajustar texto** reparte en varias líneas y la fila crece en altura.",
+   "No. **Combinar celdas** une varias celdas.",
+   "No. **Rellenar** repite el contenido hasta llenar la celda."
+  ]
+ },
+ "x-of-03-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.1 y 4.3.2 Referencias a hojas y libros (pág. 16)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Para otro libro aparecería su nombre **entre corchetes**.",
+   "No. La fórmula puede estar en cualquier hoja del libro.",
+   "Es esta. **Hoja!Celda** sin corchetes apunta a hojas del **mismo libro** y resta los dos valores.",
+   "No. Sí se puede calcular con celdas de otras hojas."
+  ]
+ },
+ "x-of-03-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.1 Referencia a otra hoja (pág. 16)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esa fórmula apunta a la propia celda: daría referencia circular.",
+   "No. Hay que escribir en la Hoja1, y el origen es la Hoja2.",
+   "No. Traería A1 de la Hoja2, y se pide A2.",
+   "Es esta. En A1 de la Hoja1 se escribe **=Hoja2!A2**: primero la hoja de origen y luego su celda."
+  ]
+ },
+ "x-of-03-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Vínculo** no es una categoría.",
+   "Es esta. **General, Número, Fecha, Texto y Personalizada** son categorías de la pestaña Número.",
+   "No. **Externa** es un tipo de referencia.",
+   "No. **Vínculo** no es una categoría de número."
+  ]
+ },
+ "x-of-03-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Porcentaje (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Convertir 21 daría 2100,00 %.",
+   "Es esta. El porcentaje multiplica por 100: **0,21** pasa a **21,00 %**.",
+   "No. 21,00 es lo mismo que 21 y daría 2100 %.",
+   "No. Con 0,0021 se vería 0,21 %."
+  ]
+ },
+ "x-of-03-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Vínculo** no es un formato de celda.",
+   "No. **Externa** es una clase de referencia.",
+   "No. **Vínculo** no está entre las categorías.",
+   "Es esta. **General, Número, Fecha, Texto y Personalizada** son formatos principales."
+  ]
+ },
+ "x-of-04-001": {
+  "bloque": "excel-general",
+  "precepto": "Funciones de Excel 365 (categorías)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **RESIDUO** devuelve el resto de una división: es matemática.",
+   "No. **PROMEDIO** es estadística.",
+   "No. **TASA** es financiera.",
+   "No. **MEDIANA** es estadística."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan las categorías de funciones."
+ },
+ "x-of-04-002": {
+  "bloque": "excel-general",
+  "precepto": "Función COCIENTE de Excel 365",
+  "correcta": 1,
+  "justificaciones": [
+   "No. 24 sería multiplicar 8 por 3.",
+   "Es esta. **COCIENTE** devuelve la parte **entera** de la división: 8 entre 3 es **2**.",
+   "No. 66 no es el resultado de la división.",
+   "No. COCIENTE no devuelve decimales."
+  ],
+  "ojo": "COCIENTE da la parte entera y RESIDUO el resto.",
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan esta función."
+ }
+}

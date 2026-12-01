@@ -1,0 +1,357 @@
+{
+ "preguntas": [
+  {
+   "id": "w-re-04-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes es la función que cumplen los estilos en Word 365?",
+   "opciones": [
+    "Agrupar los párrafos en función de los formatos aplicados previamente.",
+    "Ordenar los párrafos según los formatos aplicados.",
+    "Aplicar de forma rápida un conjunto de formatos predefinidos al contenido del documento.",
+    "Eliminar automáticamente el formato del texto."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 8,
+   "enunciado": "El comando “Espaciado entre párrafos” en Word 365, cambia rápidamente el interlineado y el espacio entre párrafos, afectando a todos los párrafos existentes en el documento y a los nuevos. ¿En qué ficha de la cinta de opciones podemos encontrarlo?",
+   "opciones": [
+    "Diseño.",
+    "Disposición.",
+    "Inicio.",
+    "Revisar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 9,
+   "enunciado": "En Word 365, ¿qué ocurre si seleccionamos un párrafo de nuestro documento?",
+   "opciones": [
+    "Se activa la pestaña auxiliar “Formato de párrafo”.",
+    "Se muestra una mini barra de herramientas.",
+    "Se activa el panel de navegación.",
+    "Se abre el panel de estilos."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 10,
+   "enunciado": "¿Qué estilo se aplica por defecto al contenido de un documento nuevo de Word?",
+   "opciones": [
+    "Estilo “Título1”.",
+    "Estilo “Normal”.",
+    "Estilo “Párrafo”.",
+    "Estilo “Subtítulo1”."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-011",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 11,
+   "enunciado": "¿Qué herramienta de Word debemos usar para que se resalten todos los resultados coincidentes de una búsqueda?",
+   "opciones": [
+    "Por defecto, se resaltan todas las coincidencias.",
+    "Una vez realizada la búsqueda, dentro del cuadro de búsqueda pulsamos “Resaltado de lectura” > “Resaltar todo”.",
+    "Una vez realizada la búsqueda, pulsamos “Buscar todo”.",
+    "No es posible resaltar todas las coincidencias de una búsqueda en Word 365."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-012",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 12,
+   "enunciado": "Señale cuál de los siguientes métodos es adecuado para acceder a la edición de encabezado o pie de página:",
+   "opciones": [
+    "Doble clic en el área del margen izquierdo o derecho de la página.",
+    "Usando el comando correspondiente de la ficha “Inicio” de la cinta de opciones.",
+    "Clic con el botón secundario del ratón o doble clic en el área de encabezado o pie.",
+    "A través de “Opciones de Word”, activando el comando “Editar Encabezado y pie de página”."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-013",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 13,
+   "enunciado": "Al iniciar una combinación de correspondencia, ¿cuál de los siguientes documentos NO está disponible?",
+   "opciones": [
+    "Cartas.",
+    "Libro de Excel.",
+    "Mensajes de correo electrónico.",
+    "Etiquetas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-014",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 14,
+   "enunciado": "En Word 365, ¿para qué sirve un comentario?",
+   "opciones": [
+    "Para resaltar un texto del documento.",
+    "Para identificar una posición o selección de texto.",
+    "Para enlazar a una página web.",
+    "Para añadir una nota sobre una parte del documento."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-04-015",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 15,
+   "enunciado": "De forma predeterminada, en Word 365, dentro de la pestaña “Inicio” de la cinta de opciones, ¿cuál de los siguientes NO es un grupo de comandos?",
+   "opciones": [
+    "Fuente.",
+    "Portapapeles.",
+    "Referencias.",
+    "Estilos."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-016",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 16,
+   "enunciado": "Queremos aplicar medidas de seguridad a un documento de Word 365 antes de enviarlo a otros usuarios. Dentro de Archivo > Información > Proteger documento, indique qué opción NO está disponible:",
+   "opciones": [
+    "Cifrar con contraseña.",
+    "Restringir edición.",
+    "Marcar como final.",
+    "Convertir a PDF."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-04-017",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 17,
+   "enunciado": "En Word 365, ¿cuál de las siguientes opciones describe correctamente el funcionamiento de un salto de sección “Continua”?",
+   "opciones": [
+    "Crea una nueva sección, comenzando en la siguiente página impar.",
+    "Inserta una nueva sección y sitúa el contenido en la página siguiente.",
+    "Crea una nueva sección, comenzando en la misma página.",
+    "Inserta una nueva sección comenzando siempre en una página par."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-018",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 18,
+   "enunciado": "¿Qué es una combinación de correspondencia en Word 365?",
+   "opciones": [
+    "Una herramienta que permite unir un documento con una fuente de datos para generar documentos personalizados, como cartas o etiquetas.",
+    "Una función destinada exclusivamente a combinar varias imágenes dentro de un mismo documento.",
+    "Un sistema utilizado para proteger documentos mediante contraseña y firma digital.",
+    "Una utilidad que convierte automáticamente documentos Word en archivos PDF interactivos."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-019",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 19,
+   "enunciado": "¿Qué acción lleva a cabo la combinación de teclas Ctrl + L en Microsoft Word 365, con la configuración en español?",
+   "opciones": [
+    "Abre el cuadro de diálogo Buscar y reemplazar, en la pestaña Reemplazar.",
+    "Aplica alineación izquierda al párrafo seleccionado.",
+    "Abre el panel de navegación para buscar texto en el documento.",
+    "Permite seleccionar todo el contenido del documento."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-020",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 20,
+   "enunciado": "Si queremos aplicar alineación izquierda a un párrafo de un documento de Microsoft Word 365, con la configuración en español, ¿qué combinación de teclas debemos utilizar?",
+   "opciones": [
+    "Ctrl + J.",
+    "Ctrl + E.",
+    "Ctrl + Q.",
+    "Ctrl + T."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-vf-01-001",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 1,
+   "enunciado": "No se puede cambiar el color de la Cinta de Opciones o de sus iconos (SOLO se puede\ncambiar la combinación de colores de Office, lo que afecta a la interfaz de todo el\nprograma).",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-002",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 2,
+   "enunciado": "La barra de herramientas acceso rápido, ofrece acceso rápido a comandos más usados.\nMuestra los botones de Autoguardado, guardar, rehacer y deshacer, aunque pueden\nmodificarse. No podemos cambiar la posición de la barra ni ocultarla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-003",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 3,
+   "enunciado": "La opción \"Agregar una firma digital\", en Word, permite agregar la firma digital del autor del documento,\ngarantizando su autenticidad e integridad.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-004",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 4,
+   "enunciado": "La herramienta Autoguardado está habilitada por defecto cuando el archivo está almacenado en OneDrive; si lo\nguardamos en el almacenamiento local, aparecerá desactivada.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-005",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 5,
+   "enunciado": "El tipo de fuente por defecto en Word es “Times New Roman (cuerpo)” tamaño 12. Con respecto al\ntamaño de la fuente, Word ofrece una lista de tamaños predefinidos que podemos elegir en\nla lista desplegable, donde el mínimo es 1 punto y el máximo es 72.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-006",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 6,
+   "enunciado": "Si trabajamos con una tabla en Word, el comando \"Dividir tabla\", divide la tabla en dos. La fila seleccionada, será la última fila de la primera tabla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-007",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 7,
+   "enunciado": "En Word, un marcador marca un lugar del documento que queramos encontrar fácilmente. . Los nombres de\nmarcador tienen que comenzar por una letra. Pueden incluir números y letras, pero no espacios.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-008",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 8,
+   "enunciado": "Un tema es un conjunto único de colores, fuentes y efectos, que se aplican a los elementos de un documento (formas, líneas, conjuntos de estilos, etc.). Por defecto, se utiliza el tema Office.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-009",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 9,
+   "enunciado": "El inspector de estilo nos muestra en un panel todos los estilos disponibles en Word: los predefinidos y los personales.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-010",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 10,
+   "enunciado": "En Word existen 6 tipos de interlineado: Mínimo, máximo, múltiple, 1,5 líneas, doble y sencillo",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-001",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 1,
+   "enunciado": "En Word 365, el panel de navegación permite desplazarse por títulos, páginas y resultados de búsqueda dentro del documento.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  }
+ ]
+}

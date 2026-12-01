@@ -1,0 +1,284 @@
+{
+ "w-of-08-014": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8 Ficha Revisar (pág. 88)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Vista** cambia la forma de ver el documento, no traduce.",
+   "No. **Diseño** tiene temas y fondo de página.",
+   "No. **Ayuda** sirve para soporte y formación.",
+   "Es esta. La traducción está en la pestaña **Revisar**, grupo Idioma."
+  ]
+ },
+ "w-of-08-015": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.1 Tabla de contenido (pág. 81)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Correspondencia** es para cartas, sobres y etiquetas combinadas.",
+   "No. **Vista** permite ver el panel de navegación, pero no crea tablas de contenido.",
+   "Es esta. La **tabla de contenido** está en la pestaña **Referencias**.",
+   "No. **Disposición** trata márgenes, orientación, columnas y saltos."
+  ]
+ },
+ "w-of-08-016": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.2 Leer en voz alta (pág. 90)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En **Inicio > Voz** está Dictar, que es lo contrario: pasar tu voz a texto.",
+   "Es esta. De forma predeterminada está en **Revisar**, y también aparece dentro del Lector inmersivo (ficha Vista).",
+   "No. **Diseño** tiene temas y fondo de página.",
+   "No. **Ayuda** no incluye la lectura en voz alta."
+  ],
+  "ojo": "Dictar (Inicio) escribe lo que dices. Leer en voz alta (Revisar) te lee lo escrito."
+ },
+ "w-of-08-017": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.3 grupo Mostrar, panel de navegación (págs. 96 y 97)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Marcadores y Miniaturas** no son pestañas del panel de navegación.",
+   "No. Las miniaturas se ven dentro de la pestaña **Páginas**, no hay una pestaña Miniaturas aparte.",
+   "No. Ni **Miniaturas** ni **Marcadores** son pestañas del panel.",
+   "Es esta. Las tres pestañas son **Títulos, Páginas y Resultados**."
+  ]
+ },
+ "w-of-08-018": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Configurar página, Columnas (pág. 75)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Correspondencia** es para combinar correspondencia.",
+   "No. **Vista** no cambia el número de columnas del texto.",
+   "No. En **Insertar** se añaden elementos, pero las columnas no están ahí.",
+   "Es esta. **Columnas** está en **Disposición > Configurar página**."
+  ]
+ },
+ "w-of-08-019": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7 Ficha Correspondencia, origen de datos (pág. 85)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Usar una lista existente** sí está disponible.",
+   "No. **Elegir de los contactos de Outlook** sí está disponible.",
+   "No. **Escribir una nueva lista** sí está disponible.",
+   "Es esta. No existen los **contactos de Excel**. Un archivo de Excel se usa como lista existente, pero Excel no tiene contactos."
+  ],
+  "ojo": "Pide la que NO está. Los contactos son de Outlook."
+ },
+ "w-of-08-020": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.1 grupo Vistas (pág. 94)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Modo de lectura** oculta las herramientas de edición y usa toda la pantalla para leer.",
+   "No. **Diseño de impresión** muestra la página como saldrá en papel, con la cinta visible.",
+   "No. **Esquema** sirve para trabajar con niveles de títulos.",
+   "No. **Diseño web** muestra el documento como una página web."
+  ]
+ },
+ "w-of-08-021": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 2)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Intro** crea un párrafo nuevo y **MAYÚS + Intro** un salto de línea, dentro del mismo párrafo.",
+   "No. Intro crea párrafo, no salto de línea. Y MAYÚS + Intro no crea secciones.",
+   "No. MAYÚS + Intro es **salto de línea**, no de sección.",
+   "No. Sí hay diferencia: uno cambia de párrafo y el otro no."
+  ]
+ },
+ "w-of-08-022": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7 Ficha Correspondencia (pág. 85)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Conectar con Access** no aparece. Una base de Access se usa a través de “Usar una lista existente”.",
+   "No. **Elegir de los contactos de Outlook** sí aparece.",
+   "No. **Usar una lista existente** sí aparece.",
+   "No. **Escribir una nueva lista** sí aparece."
+  ],
+  "ojo": "Pide la que NO aparece en Seleccionar destinatarios."
+ },
+ "w-re-01-001": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 Ficha Archivo, formatos de archivo (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La plantilla de las versiones antiguas es **.dot**.",
+   "Es esta. **.doc** es un documento de Word **97-2003**.",
+   "No. El formato actual basado en XML es **.docx**.",
+   "No. El documento habilitado para macros es **.docm**."
+  ]
+ },
+ "w-re-01-002": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 Imprimir, impresión personalizada (pág. 16)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **1-3** imprimiría la 1, la 2 y la 3, y queremos solo la 1 y la 3.",
+   "No. Con comas, **5,12** son solo esas dos páginas, faltan las de en medio.",
+   "Es esta. Las páginas sueltas van con **comas** y los intervalos con **guion**: 1,3,5-12,14.",
+   "No. El separador es la **coma**, no el punto y coma."
+  ]
+ },
+ "w-re-01-003": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 4. Área de trabajo, barra de estado (pág. 11)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El **panel de navegación** sirve para moverte por títulos, páginas y resultados.",
+   "Es esta. La **barra de estado**, abajo, muestra la página, el número de palabras y el idioma.",
+   "No. La **barra de acceso rápido** tiene botones de comandos, como Guardar o Deshacer.",
+   "No. La **barra de título** muestra el nombre del documento y el cuadro de búsqueda."
+  ]
+ },
+ "w-re-01-004": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 grupo Fuente, cuadro Fuente (págs. 27 y 28)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Doble tachado** está en el **cuadro Fuente**, que abres con el iniciador del grupo Fuente (Inicio).",
+   "No. **Diseño > Formato del documento** tiene conjuntos de estilos, colores y fuentes del tema, no efectos de texto sueltos.",
+   "No. El menú **Bordes** pone bordes, no tacha texto.",
+   "No. **Espaciado**, en la pestaña Avanzado, separa los caracteres: no tiene ningún valor “Doble tachado”."
+  ],
+  "ojo": "En la cinta solo está el tachado simple. El doble está en el cuadro Fuente."
+ },
+ "w-re-01-005": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 4. Área de trabajo, barra de herramientas de acceso rápido (pág. 10)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No tiene que contener los comandos de Inicio y **sí se puede modificar**.",
+   "No. La información de palabras y posición está en la **barra de estado**.",
+   "Es esta. Reúne los **comandos que más usas** y están a mano estés en la pestaña que estés.",
+   "No. Sirve para **ejecutar comandos**, no es el cuadro de opciones de Word."
+  ]
+ },
+ "w-re-01-006": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 3. Opciones de Word y 4. barra de acceso rápido (págs. 7 y 10)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Personalizar cinta de opciones** cambia la cinta, no la barra de acceso rápido.",
+   "No. La **barra de estado** da información del documento y no se llena desde Disposición.",
+   "Es esta. En **Archivo > Opciones > Barra de herramientas de acceso rápido** eliges el comando y pulsas **Agregar**.",
+   "No. No existe esa ruta en el grupo Edición ni se añaden comandos así a la barra de título."
+  ]
+ },
+ "w-re-01-007": {
+  "bloque": "word-entorno",
+  "precepto": "Atajos de teclado Word, teclas ALT (pág. 3)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Pulsar **ALT** sola no abre Guardar como (eso es F12).",
+   "No. No abre ningún cuadro de personalizar teclado.",
+   "No. El panel de navegación con búsqueda se abre con **CTRL + B**.",
+   "Es esta. Aparecen unas **letras o números sobre las pestañas** (Key Tips) para manejar la cinta con el teclado."
+  ]
+ },
+ "w-re-01-008": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 4. Cinta de opciones, modos de visualización (pág. 9)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Modo de pantalla completa** oculta la cinta, y la puedes mostrar un momento con los tres puntos o con ALT.",
+   "No. **Mostrar solo pestañas** deja ver las pestañas: los comandos salen solo cuando pulsas una.",
+   "No. **Mostrar siempre** hace lo contrario: la cinta se queda siempre visible.",
+   "No. En pantalla completa se ocultan **también las pestañas**."
+  ]
+ },
+ "w-re-01-009": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 Información, comprobar si hay problemas (pág. 14)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Comprobar accesibilidad** detecta problemas para personas con discapacidad, no borra datos personales.",
+   "Es esta. **Inspeccionar documento** (Comprobar si hay problemas) busca propiedades, datos personales e información oculta y deja eliminarlos.",
+   "No. **Administrar documento** sirve para recuperar versiones, no para limpiar datos ocultos.",
+   "No. **Marcar como final** deja el documento en solo lectura, no elimina nada."
+  ]
+ },
+ "w-re-01-010": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 grupo Párrafo, sangrías (págs. 33 y 34)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No se mide desde el **margen** si el párrafo ya tiene sangría izquierda.",
+   "No. El margen **derecho** no interviene en la primera línea.",
+   "Es esta. El desplazamiento de la primera línea se suma a partir de la **sangría izquierda** del párrafo.",
+   "No. La sangría **derecha** solo afecta al borde derecho."
+  ],
+  "revisar": "Los apuntes explican las sangrías, pero no dicen expresamente desde dónde se mide la de primera línea."
+ },
+ "w-re-01-011": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 Ficha Inicio (págs. 24 a 49)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Organizar** es un grupo de la ficha **Disposición**, no de Inicio.",
+   "No. **Portapapeles** está en Inicio.",
+   "No. **Párrafo** está en Inicio.",
+   "No. **Estilos** está en Inicio."
+  ],
+  "ojo": "Pide el que NO está en Inicio."
+ },
+ "w-re-01-012": {
+  "bloque": "word-entorno",
+  "precepto": "Funcionamiento de Word 365 (texto de ejemplo)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **=rand()** genera texto de ejemplo, no números aleatorios.",
+   "No. No abre ningún cuadro: escribe el texto directamente.",
+   "Es esta. Inserta **texto de ejemplo en cinco párrafos**. La respuesta de la plantilla es cinco párrafos de tres oraciones.",
+   "No. De forma predeterminada no son tres párrafos de tres líneas."
+  ],
+  "revisar": "No está en los apuntes. En Word 365 salen cinco párrafos, pero el número de oraciones puede variar según la versión. Quédate con los cinco párrafos."
+ },
+ "w-re-01-013": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 grupo Fuente, cuadro Fuente (págs. 27 y 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La **negrita** es un estilo de fuente, no una casilla del apartado Efectos.",
+   "No. El **color de fuente** se elige en su propio desplegable, no es un efecto.",
+   "No. El **tamaño** tiene su propia lista.",
+   "Es esta. **Superíndice** es una de las casillas del apartado **Efectos**, junto a tachado, subíndice o versalitas."
+  ]
+ },
+ "w-re-01-014": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 formatos de archivo (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **.docm** es un documento con macros, no una plantilla.",
+   "Es esta. **.dotm** es la **plantilla habilitada para macros**: “dot” de plantilla y “m” de macros.",
+   "No. **.dotx** es una plantilla sin macros.",
+   "No. **.docx** es un documento normal sin macros."
+  ]
+ },
+ "w-re-01-015": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 grupo Edición, búsqueda avanzada (págs. 46 y 47)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Solo palabras completas** evita coincidencias parciales, no filtra por formato.",
+   "No. Los **comodines** buscan patrones de caracteres, no atributos de fuente.",
+   "Es esta. En **Búsqueda avanzada** pones la palabra y con **Formato > Fuente** pides que sea negrita.",
+   "No. **Coincidir mayúsculas y minúsculas** distingue la escritura, no la negrita."
+  ]
+ },
+ "w-re-02-001": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Encabezado y pie de página (pág. 62)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El encabezado no es el primer párrafo de la página ni se configura en Párrafo.",
+   "Es esta. Es la zona **superior de la página**, que puede repetirse, y se inserta desde **Insertar > Encabezado**.",
+   "No. No es un cuadro de texto de Inicio, y **sí admite imágenes**.",
+   "No. Puede salir en **todas las páginas**, no solo en la primera, y no se configura en Vista."
+  ]
+ }
+}

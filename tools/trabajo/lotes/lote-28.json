@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "w-re-02-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 2,
+   "enunciado": "Hemos creado un hipervínculo a una página web y queremos mostrar un mensaje personalizado al situar el puntero sobre él. ¿Qué opción debemos utilizar?",
+   "opciones": [
+    "Editar vínculo > Dirección, sustituyendo la URL por el mensaje deseado.",
+    "Insertar > Marcador, escribiendo el mensaje como nombre del marcador.",
+    "Información en pantalla, en el cuadro de diálogo Insertar o Modificar hipervínculo.",
+    "Inicio > Estilos, modificando el estilo Hipervínculo para incluir el mensaje."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 3,
+   "enunciado": "Al insertar un gráfico en Word 365, ¿cuál de las siguientes afirmaciones es correcta?",
+   "opciones": [
+    "Debe importarse necesariamente como imagen desde Excel, por lo que sus datos no pueden modificarse.",
+    "Es posible crearlo desde Insertar > Gráfico y modificar sus datos en la hoja de cálculo asociada.",
+    "Word permite insertarlo, pero solo admite cambiar las etiquetas, no los valores de los ejes.",
+    "Los gráficos de dispersión no se encuentran entre los tipos admitidos por Word 365."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-02-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 4,
+   "enunciado": "Para modificar manualmente el contorno que sigue el texto alrededor de una imagen de Word 365, ¿qué opción de ajuste debe utilizarse?",
+   "opciones": [
+    "En línea con el texto, mediante el comando Editar puntos de ajuste.",
+    "Delante del texto, mediante las opciones de alineación del párrafo.",
+    "Detrás del texto, utilizando el comando Organizar > Agrupar.",
+    "Estrecho o Transparente y, después, Editar puntos de ajuste."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-02-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 5,
+   "enunciado": "Respecto a la configuración del margen de encuadernación en Word 365, señale la afirmación correcta.",
+   "opciones": [
+    "La posición del medianil puede fijarse libremente en Superior incluso cuando se activa Formato libro.",
+    "Al utilizar Márgenes simétricos, Word determina automáticamente la posición del medianil y deshabilita su selección manual.",
+    "Los márgenes simétricos no pueden emplearse para documentos impresos a doble cara.",
+    "La opción Dos páginas por hoja obliga a establecer el medianil en la posición Superior."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-02-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 6,
+   "enunciado": "Un documento contiene varias páginas en orientación vertical. Se desea que una página intermedia aparezca en horizontal, sin afectar a las demás. ¿Cómo puede conseguirse?",
+   "opciones": [
+    "Aplicando Horizontal desde Disposición, porque Word conserva automáticamente la orientación de las restantes páginas.",
+    "Insertando saltos de página antes y después de la página que se quiere modificar.",
+    "Delimitando esa página mediante saltos de sección y estableciendo la orientación horizontal en dicha sección.",
+    "Utilizando exclusivamente un salto de línea manual al principio de la página."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 7,
+   "enunciado": "En Microsoft Word 365, ¿qué efecto produce insertar un salto de sección Continua?",
+   "opciones": [
+    "Crea una sección nueva en la misma página, siempre que la distribución del contenido lo permita.",
+    "Inicia la siguiente sección en la página siguiente, con independencia del espacio disponible.",
+    "Comienza una sección nueva en la siguiente página par.",
+    "Finaliza únicamente el párrafo actual sin crear una sección independiente."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-02-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 8,
+   "enunciado": "En relación con las Tablas rápidas de Word 365, señale la afirmación correcta.",
+   "opciones": [
+    "Son tablas de Excel que Word convierte automáticamente en imágenes.",
+    "Son exclusivamente tablas de una fila y dos columnas que se generan al pulsar TAB.",
+    "Constituyen diseños de tabla predeterminados disponibles desde Insertar > Tabla > Tablas rápidas, que pueden reutilizarse.",
+    "Permiten crear tablas únicamente a partir de texto previamente seleccionado."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 9,
+   "enunciado": "Al acceder al panel Formato de imagen de Word 365, ¿cuál de los siguientes elementos NO corresponde a una categoría de ajustes propia de dicho panel?",
+   "opciones": [
+    "Efectos.",
+    "Imagen.",
+    "Diseño y propiedades.",
+    "Diseño de gráfico."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-02-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 10,
+   "enunciado": "En Word 365, una vez seleccionado el texto al que queremos asociar una observación, ¿qué procedimiento permite iniciar un comentario?",
+   "opciones": [
+    "Seleccionar Comentario en la ficha Insertar y redactar el comentario, que posteriormente puede publicarse.",
+    "Seleccionar en la ficha Revisar Control de cambios y después Aceptar todas las revisiones.",
+    "Seleccionar Mostrar marcado y elegir Marcas de formato.",
+    "Seleccionar Comentario En la ficha Revisar y redactar el comentario, que posteriormente puede publicarse."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 1,
+   "enunciado": "En Microsoft Word 365, ¿cuál es la diferencia habitual entre una nota al pie y una nota al final?",
+   "opciones": [
+    "La nota al pie se sitúa en el encabezado y la nota al final, al pie de la página.",
+    "Las dos se muestran al final del documento, pero utilizan símbolos diferentes.",
+    "La nota al pie se muestra normalmente al pie de la página y la nota al final al final del documento o de la sección.",
+    "La nota al pie debe insertarse manualmente, mientras que la nota al final se crea automáticamente."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 2,
+   "enunciado": "Respecto a las líneas de cuadrícula de Microsoft Word 365, indique la afirmación correcta.",
+   "opciones": [
+    "Son líneas de referencia que facilitan la alineación de objetos y pueden mostrarse desde Vista.",
+    "Son bordes de página que se imprimen automáticamente con el documento.",
+    "Son líneas que aparecen al insertar imágenes y no pueden ocultarse.",
+    "Constituyen guías situadas únicamente en los márgenes superior e inferior."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 3,
+   "enunciado": "En la combinación de correspondencia de Word 365, ¿para qué sirve el comando Asignar campos?",
+   "opciones": [
+    "Para indicar cuáles de los campos de la lista de destinatarios se mostrarán u ocultarán en todas las tablas.",
+    "Para establecer los campos utilizados obligatoriamente para filtrar y ordenar los destinatarios.",
+    "Para crear automáticamente un origen de datos nuevo a partir del texto del documento.",
+    "Para relacionar campos de la lista de destinatarios con los campos que Word espera utilizar, como Nombre o Apellidos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-03-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 4,
+   "enunciado": "En relación con la herramienta Control de cambios de Microsoft Word 365, señale la afirmación INCORRECTA.",
+   "opciones": [
+    "Permite registrar modificaciones realizadas durante la revisión de un documento.",
+    "En el modo Revisión simple se muestran todas las inserciones en el margen del documento, pero no las eliminaciones.",
+    "Las eliminaciones pueden mostrarse tachadas y las inserciones subrayadas.",
+    "La pestaña Revisar permite configurar cómo se muestran las modificaciones registradas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-03-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 5,
+   "enunciado": "En Microsoft Word 365, ¿cuál de las siguientes opciones describe una tabla de ilustraciones?",
+   "opciones": [
+    "Una tabla formada exclusivamente por imágenes insertadas dentro de sus celdas.",
+    "Un diseño de tabla predeterminado que puede recuperarse desde la galería Tablas rápidas.",
+    "Una lista generada a partir de los títulos de ilustraciones, imágenes o tablas, que puede mostrar sus números de página.",
+    "Una tabla de contenido creada a partir de los estilos Título 1 y Título 2."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 6,
+   "enunciado": "¿En qué pestaña de Word 365 se encuentra el comando Comparar, que permite hace una comparación entre dos documentos de Word?",
+   "opciones": [
+    "Ayuda.",
+    "Revisar.",
+    "Vista.",
+    "Insertar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-03-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 7,
+   "enunciado": "En Word 365, ¿en qué pestaña de la cinta de opciones se encuentran los comandos para ver y grabar macros, además de la pestaña Programador?",
+   "opciones": [
+    "Vista.",
+    "Disposición.",
+    "Referencias.",
+    "Insertar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 8,
+   "enunciado": "Se desea traducir a otro idioma un fragmento de texto seleccionado en Word 365. ¿Qué recorrido permite acceder a esta función?",
+   "opciones": [
+    "Insertar > Vínculos > Traducir selección.",
+    "Vista > Idioma > Traducir documento.",
+    "Referencias > Idioma > Traductor.",
+    "Revisar > Idioma > Traducir."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-03-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 9,
+   "enunciado": "Para generar en Word 365 una relación alfabética de términos y las páginas donde aparecen, ¿qué herramienta debemos utilizar?",
+   "opciones": [
+    "Referencias > Tabla de contenido, aplicando previamente el estilo Título 1.",
+    "Insertar > Elementos rápidos > Autotexto.",
+    "Referencias > Índice, marcando previamente las entradas que deban incluirse.",
+    "Insertar > Vínculos > Marcador, sin necesidad de identificar entradas."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 10,
+   "enunciado": "En Word 365 queremos utilizar los títulos de los apartados para generar posteriormente una tabla de contenido automática. ¿Qué recurso resulta más adecuado?",
+   "opciones": [
+    "Aplicar estilos de título, como Título 1 y Título 2, a los apartados correspondientes.",
+    "Modificar únicamente el tamaño de fuente para distinguir los apartados.",
+    "Insertar manualmente tabulaciones y números de página junto a cada título.",
+    "Aplicar negrita y subrayado sin utilizar estilos ni niveles de esquema."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 1,
+   "enunciado": "En Word 365, ¿cómo podemos modificar la propiedad “Escala” del texto?",
+   "opciones": [
+    "Configurando el espaciado entre caracteres desde el grupo “Párrafo” de la ficha “Disposición”.",
+    "Desde la pestaña “Inicio”, en el grupo “Fuente”, comando “Escala”.",
+    "Accediendo al cuadro de diálogo “Fuente” y modificando la opción “Escala” en la pestaña Avanzado.",
+    "No es posible modificar la escala de los caracteres en Word 365."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 2,
+   "enunciado": "¿Qué utilidad tiene la opción “Orientación” que se encuentra en la pestaña “Disposición > Configurar página”?",
+   "opciones": [
+    "Permite cambiar la orientación de la página entre vertical y horizontal.",
+    "Permite cambiar la orientación del texto dentro de los párrafos.",
+    "Permite girar imágenes insertadas en el documento.",
+    "Permite ajustar la alineación del texto en la página."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 3,
+   "enunciado": "En Word 365, ¿qué característica presenta la vista Modo de lectura?",
+   "opciones": [
+    "Permite visualizar los símbolos de formato como espacios y saltos de página.",
+    "Permite estructurar el contenido del documento mediante niveles jerárquicos.",
+    "Optimiza la visualización del documento para su lectura en pantalla, ocultando herramientas de edición",
+    "Por defecto, muestra el documento con todas las marcas de revisión en el panel de comentarios."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 4,
+   "enunciado": "En Word 365, si queremos abrir la herramienta Editor mediante un método abreviado de teclado, ¿qué combinación debemos utilizar?",
+   "opciones": [
+    "F5",
+    "F7",
+    "Ctrl + E",
+    "Alt + F7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 5,
+   "enunciado": "Dentro de los formatos de archivo compatibles con Word 365, ¿qué indica la extensión .rtf?",
+   "opciones": [
+    "Un formato de texto enriquecido que permite compatibilidad entre diferentes procesadores de texto manteniendo parte del formato.",
+    "Un archivo de plantilla avanzada que incluye macros y automatizaciones complejas propias de Word.",
+    "Un formato exclusivo de Word para documentos protegidos mediante cifrado interno.",
+    "Un archivo de solo lectura que impide cualquier tipo de modificación del contenido."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 6,
+   "enunciado": "En un documento de Word 365, hemos insertado una tabla. ¿Qué fichas auxiliares se activan en la cinta de opciones?",
+   "opciones": [
+    "Diseño de tabla y Disposición de tabla.",
+    "Formato de tabla y Disposición de tabla.",
+    "Referencias de tabla y Vista de tabla.",
+    "Formato de tabla y Vista de tabla."
+   ],
+   "correcta": 0
+  }
+ ]
+}

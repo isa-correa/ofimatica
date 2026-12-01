@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "w-of-07-001",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 1,
+   "enunciado": "¿Qué es necesario seleccionar en Word 365 que permita tomar una instantánea rápida de parte de la pantalla y agregarla al documento?",
+   "opciones": [
+    "Insertar vínculo.",
+    "Recorte de pantalla.",
+    "Insertar un gráfico.",
+    "Marcar entrada."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-002",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 2,
+   "enunciado": "En Word 365 después de insertar un modelo 3D, ¿cuál de las siguientes opciones NO se puede aplicar al modelo?",
+   "opciones": [
+    "Cambiar la saturación y el tono del color del modelo.",
+    "Rellenar el fondo del modelo.",
+    "Girar el modelo.",
+    "Cambiar el tamaño del modelo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-003",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 3,
+   "enunciado": "¿Cuál de las siguientes opciones permite introducir un nuevo comentario en Word 365?: (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Diseño, Nuevo comentario.",
+    "Insertar, comentario.",
+    "Inicio, Nuevo comentario.",
+    "Vista, Nuevo comentario."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-004",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 4,
+   "enunciado": "Si en Word 365 se desea cambiar de encabezado de la primera página solamente, ¿cómo debemos proceder? (Aux Estabilización 2022)",
+   "opciones": [
+    "Haciendo doble click en el encabezado y marcar un check “Primera página diferente”.",
+    "Sólo es posible insertando una portada.",
+    "Esta opción no es posible en Word 365.",
+    "Insertar, fórmula, e insertar una fórmula para la variable “encabezado” en página 1 distinta al resto."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-005",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 5,
+   "enunciado": "Queremos insertar en un documento Word una ilustración que muestre un gráfico de superficie y poder editar los datos que alimentan el gráfico. ¿Cuál de los siguientes tipos de ilustración de la pestaña Insertar deberemos utilizar? (Aux AGE Extraordinario 2019)",
+   "opciones": [
+    "Iconos.",
+    "Gráfico.",
+    "Formas.",
+    "SmartArt."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-006",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 6,
+   "enunciado": "¿Cuál de las siguientes funciones de Word NO está basada en el uso de hipervínculos? (Aux Est AGE Extraordinario 2019)",
+   "opciones": [
+    "Dividir.",
+    "Referencia cruzada.",
+    "Marcador.",
+    "Vínculo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-007",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 7,
+   "enunciado": "En Word, por defecto, ¿qué combinación de teclas abre la ventana para insertar un hipervínculo? (Aux AGE 2018)",
+   "opciones": [
+    "Cntrl + May+ K",
+    "Alt + K",
+    "Alt + Q",
+    "Cntrl + Alt + K"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-07-008",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 8,
+   "enunciado": "Para introducir un carácter especial en el texto, como los de Copyright o Registrado, en la pestaña Insertar, ¿cuál de las siguientes herramientas se emplea en Word? (Aux AGE 2018)",
+   "opciones": [
+    "Elementos rápidos.",
+    "Marcador.",
+    "Símbolo.",
+    "WordArt."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-07-009",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 9,
+   "enunciado": "¿Qué opción de Word permite agregar un texto o una imagen como fondo de un documento? (Aux AGE 2009)",
+   "opciones": [
+    "Marca de agua.",
+    "Cuadro de texto.",
+    "Smart Art.",
+    "Imagen prediseñada."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-010",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 10,
+   "enunciado": "Señale la opción correcta para las referencias cruzadas en Word 365: (Aux AGE 2015)",
+   "opciones": [
+    "Se aplican a tablas.",
+    "Son correctas todas las anteriores.",
+    "Se aplican a textos.",
+    "Se aplican a ilustraciones."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-011",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 11,
+   "enunciado": "¿En qué ficha de la cinta de opciones de Word 365 se encuentra la opción Marcas de Agua? (Aux AGE 2015)",
+   "opciones": [
+    "Insertar.",
+    "Inicio.",
+    "Diseño.",
+    "Vista."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-07-012",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 12,
+   "enunciado": "¿Cuál de las siguientes acciones mejora la accesibilidad en Microsoft Word 365?",
+   "opciones": [
+    "Utilizar colores sin contraste en el texto.",
+    "Agregar texto alternativo a las imágenes y objetos visuales.",
+    "Escribir la URL completa de una página web en el documento.",
+    "Utilizar tablas para organizar el contenido."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-001",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 1,
+   "enunciado": "Cuando abrimos un documento Word y aparece en un formato especial (tachado y color rojo de la fuente). ¿Qué nos indica este formato? (Aux AGE 2007)",
+   "opciones": [
+    "Que se ha utilizado la herramienta de control de cambios.",
+    "Que es una referencia cruzada.",
+    "Que se ha insertado un comentario.",
+    "Que es un hipervínculo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-002",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 2,
+   "enunciado": "En Word 365 si quieres aplicar formatos preestablecidos a algunos textos y que esta acción te sirva también para después crear una tabla de contenido. ¿Qué tipo de función debes aplicar?",
+   "opciones": [
+    "Estilos.",
+    "Tamaño de letra.",
+    "Espaciado.",
+    "Tipo de fuente."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-003",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 3,
+   "enunciado": "En un párrafo seleccionado de Word 365 queremos reducir el tamaño de la fuente empleando el teclado para ello. ¿Qué combinación de teclas emplearemos de entre las propuestas?",
+   "opciones": [
+    "Alt + símbolo “<”",
+    "Alt + símbolo “-“",
+    "Ctrl + símbolo “-“",
+    "Ctrl + símbolo “<”"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-004",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 4,
+   "enunciado": "Vamos a escribir e imprimir un sobre con Word 365. ¿Cuál de las siguientes afirmaciones es correcta con respecto al remite?",
+   "opciones": [
+    "Es necesario escribir el remite cada vez que escribimos el sobre.",
+    "No hay ninguna funcionalidad específica de remite en un documento.",
+    "Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.",
+    "Solo es posible reutilizar el remite si lo hemos guardado en Access."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-005",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 5,
+   "enunciado": "En Word 365 queremos aplicar formatos preestablecidos a algunos textos y que esta acción nos sirva también para después crear una tabla de contenido. ¿Qué tipo de herramienta de la cinta de opciones aplicaremos?",
+   "opciones": [
+    "Espaciado.",
+    "Estilos.",
+    "Tamaño de letra.",
+    "Tipo de fuente."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-006",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 6,
+   "enunciado": "¿Cuál de las características de Word 365 será la adecuada para enumerar los términos y los temas que se tratan en un documento, así como las páginas en las que aparecen?",
+   "opciones": [
+    "Referencia indexada.",
+    "Insertar índice.",
+    "Insertar nota al final.",
+    "Elementos rápidos."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-007",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 7,
+   "enunciado": "De las opciones propuestas, ¿cuál de las siguientes descripciones es adecuada para la función Editor de Word 365?",
+   "opciones": [
+    "Utiliza la voz para crear contenido en un documento.",
+    "Ofrece una lista de antónimos de la palabra seleccionada.",
+    "Comprueba la ortografía, la gramática y las sugerencias de escritura.",
+    "Cambia la vista del documento para ver únicamente el texto."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-008",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 8,
+   "enunciado": "¿Cuál de las siguientes características se encuentra en Microsoft Word 365?: (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Monitor de la batería",
+    "Grabador de vídeo",
+    "Leer en voz alta",
+    "Línea de comandos"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-009",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 9,
+   "enunciado": "En la barra superior de Word 365, ¿dónde se encuentra una opción para traducir texto? (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Ayuda, Traducir",
+    "Referencias, Traducir",
+    "Correspondencia, Traducir",
+    "Revisar, Traducir"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-010",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 10,
+   "enunciado": "En Microsoft Word 365, si teniendo seleccionado un texto en minúsculas queremos alternar entre las opciones de poner todas las palabras con la primera letra en mayúsculas, poner todas las palabras en mayúsculas y poner todas las palabras en minúsculas. ¿Qué atajo podemos usar? (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Shift + F3",
+    "Shift + F1",
+    "Shift + F2",
+    "Shift + F4"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-011",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 11,
+   "enunciado": "En Word 365 la opción \"Revisar > Control de cambios\", ¿qué funcionalidad aporta? (Aux Libre 2022)",
+   "opciones": [
+    "Permite estar al tanto de los cambios realizados en el documento.",
+    "Evita que otras personas activen el antivirus.",
+    "Muestra todos los cambios del documento en una lista.",
+    "Permite elegir qué tipo de revisión se muestra en el documento."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-012",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 12,
+   "enunciado": "En Word 365, ¿qué combinación de teclas se debe pulsar para insertar una nota al pie? (Aux Libre 2022)",
+   "opciones": [
+    "Alt + Ctrl + C",
+    "Alt + Ctrl + A",
+    "Alt + Ctrl + O",
+    "Alt + Ctrl + W"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-013",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 13,
+   "enunciado": "En un documento de Word 365, ¿cómo podemos seleccionar un párrafo? (Aux Estabilización 2022)",
+   "opciones": [
+    "Pulsando F12 se selecciona el párrafo actual.",
+    "Haciendo doble clic en el lado izquierdo del párrafo.",
+    "Pulsando Ctrl + Mayus + Ñ se selecciona el párrafo actual.",
+    "Eligiendo la opción Revisar de la barra superior y luego el botón párrafo."
+   ],
+   "correcta": 1
+  }
+ ]
+}

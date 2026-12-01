@@ -1,0 +1,281 @@
+{
+ "x-ex-05-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 27)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El dígito obligatorio es el **0**.",
+   "No. # no se escribe tal cual: es un marcador.",
+   "Es esta. **#** muestra el dígito si lo hay y nada si no.",
+   "No. Las fechas usan d, m y a."
+  ]
+ },
+ "x-vo-02-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Son **absolutas, relativas y mixtas**.",
+   "No. Filas, columnas y celdas son elementos de la hoja.",
+   "No. Eso son tipos de datos.",
+   "No. No existen esas referencias."
+  ]
+ },
+ "x-vo-02-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La absoluta sería $A$1.",
+   "No. La relativa sería A1.",
+   "No. La externa nombra otro libro.",
+   "Es esta. **$A1** fija la columna y no la fila: **mixta**."
+  ]
+ },
+ "x-vo-02-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.1 Referencia a otra hoja (pág. 16)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los corchetes son para el nombre del **libro**.",
+   "Es esta. Nombre de la hoja, **!** y celda: **Hoja3!C2**.",
+   "No. El orden está invertido.",
+   "No. Falta indicar la celda."
+  ]
+ },
+ "x-vo-02-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso lo indica el símbolo **#####**.",
+   "No. Eso lo indica el error **#¡NUM!**.",
+   "Es esta. **#¿NOMBRE?** indica que Excel no reconoce el nombre de la función o del rango.",
+   "No. Eso lo indica el error **#¡REF!**."
+  ]
+ },
+ "x-vo-02-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **#¿NOMBRE?** es un nombre no reconocido.",
+   "Es esta. Argumento u operando incorrecto: **#¡VALOR!**.",
+   "No. **#¡REF!** es una referencia no válida.",
+   "No. **#¡NUM!** es un número no válido."
+  ]
+ },
+ "x-vo-02-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Dividir por cero da **#¡DIV/0!**.",
+   "No. Un texto donde se espera número da **#¡VALOR!**.",
+   "Es esta. **#¡REF!** aparece al **eliminar** una celda referenciada.",
+   "No. Sin el signo = se trata como texto."
+  ]
+ },
+ "x-vo-02-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **#¡REF!** es una referencia no válida.",
+   "No. **#N/D** es un valor no disponible.",
+   "No. **#¡VALOR!** es un argumento incorrecto.",
+   "Es esta. Intersección sin celdas comunes: **#¡NULO!**."
+  ]
+ },
+ "x-vo-02-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **#¡REF!** es una referencia no válida.",
+   "No. **#¡VALOR!** es un operando incorrecto.",
+   "No. **#¡NULO!** es una intersección vacía.",
+   "Es esta. Un número no válido en una función da **#¡NUM!**."
+  ]
+ },
+ "x-vo-02-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.2 Operadores (pág. 14)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El operador de **referencia** sí es un tipo (: ; espacio).",
+   "Es esta. No existe el **operador de función**.",
+   "No. El de **comparación** sí es un tipo.",
+   "No. El de **texto** (&) sí es un tipo."
+  ],
+  "ojo": "Los cuatro son: aritméticos, de comparación, de texto y de referencia."
+ },
+ "x-vo-03-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5. Formato de celda (pág. 20)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **CTRL + F1** muestra u oculta la cinta.",
+   "No. **F1** abre la ayuda.",
+   "Es esta. **CTRL + 1** abre **Formato de celdas**.",
+   "No. **F4** cambia el tipo de referencia."
+  ]
+ },
+ "x-vo-03-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación (pág. 22)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Rellenar** es una alineación **horizontal**.",
+   "No. **Superior** sí es vertical.",
+   "No. **Inferior** sí es vertical.",
+   "No. **Distribuida** existe también en vertical."
+  ]
+ },
+ "x-vo-03-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Ajustar texto (pág. 23)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es **Orientación**.",
+   "No. Eso es **Reducir hasta ajustar**.",
+   "Es esta. El texto se queda en su celda, en varias líneas, y se **ajusta el alto**.",
+   "No. Eso es **Combinar celdas**."
+  ]
+ },
+ "x-vo-03-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Número (pág. 25)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El formato Número sí muestra decimales.",
+   "Es esta. Por defecto muestra **2** decimales.",
+   "No. Por defecto no son tres.",
+   "No. Por defecto no es uno."
+  ]
+ },
+ "x-vo-03-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 General (pág. 25)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El formato predeterminado es **General**.",
+   "No. **Número** hay que elegirlo.",
+   "No. **Texto** hay que elegirlo.",
+   "No. **Contabilidad** hay que elegirlo."
+  ]
+ },
+ "x-vo-03-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Especial (pág. 26)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Especial** incluye el formato de la **Seguridad Social**.",
+   "No. **Texto** no tiene ese formato.",
+   "No. **Número** es para cantidades.",
+   "No. **Personalizado** serviría creando el código a mano, pero ya existe Especial."
+  ]
+ },
+ "x-vo-03-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Fracción (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La fracción se **simplifica**.",
+   "Es esta. **2/4** se muestra como **1/2**.",
+   "No. Con formato Fracción no se ve en decimal.",
+   "No. Tampoco se convierte en porcentaje."
+  ]
+ },
+ "x-vo-04-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 27)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **0** es el dígito obligatorio.",
+   "No. **$** se muestra tal cual como símbolo.",
+   "No. El asterisco no marca un dígito.",
+   "Es esta. **#** es el dígito **no obligatorio**."
+  ]
+ },
+ "x-vo-04-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Se pueden usar más de dos.",
+   "Es esta. Hasta **cuatro**: positivos, negativos, cero y texto.",
+   "No. El formato no se limita a una sección.",
+   "No. El formato personalizado sí existe."
+  ]
+ },
+ "x-vo-04-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 a 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No hay error: son dos secciones separadas por punto y coma.",
+   "No. Excel **redondea**, no corta.",
+   "No. No es un formato condicional ni resta nada.",
+   "Es esta. Dos decimales redondeados, símbolo € y **rojo** para los negativos."
+  ]
+ },
+ "x-vo-04-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. El código no incluye el día.",
+   "No. 44197 es el número de serie, que se vería en formato General.",
+   "No. El formato personalizado cambia cómo se ve.",
+   "Es esta. **mmm** = ene y **aa** = 21: **ene-21**."
+  ]
+ },
+ "x-vo-04-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El código no tiene decimales.",
+   "Es esta. Con separador de miles y redondeado: **123.457**.",
+   "No. El formato sí cambia lo que se ve.",
+   "No. El punto del código añade el separador de miles."
+  ]
+ },
+ "x-vo-04-006": {
+  "bloque": "excel-general",
+  "precepto": "Función COCIENTE de Excel 365",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **COCIENTE** da la parte entera de 9 entre 4: **2**.",
+   "No. 36 sería multiplicar.",
+   "No. 44 no es el resultado.",
+   "No. COCIENTE no devuelve decimales."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan esta función."
+ },
+ "x-vo-04-007": {
+  "bloque": "excel-general",
+  "precepto": "Funciones matemáticas de Excel 365",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **TRUNCAR** corta decimales: con negativos no baja al entero inferior.",
+   "Es esta. **ENTERO** redondea al entero **inferior** más próximo.",
+   "No. **REDONDEAR** va al más cercano, que puede ser superior.",
+   "No. **REDINF** no es un nombre de función válido tal como aparece."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan estas funciones."
+ },
+ "x-vo-04-008": {
+  "bloque": "excel-general",
+  "precepto": "Función TRUNCAR de Excel 365",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No convierte el número en texto.",
+   "Es esta. **TRUNCAR** elimina decimales dejando los indicados, **sin redondear**.",
+   "No. Solo quita todos si pides 0 decimales.",
+   "No. Redondear es otra función."
+  ],
+  "revisar": "Los apuntes disponibles (parte 1 del tema 5) no tratan esta función."
+ }
+}

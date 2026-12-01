@@ -1,0 +1,378 @@
+{
+ "preguntas": [
+  {
+   "id": "x-au-05-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 5,
+   "enunciado": "Encontramos la fórmula =C7+H3 en la celda B14. Copiamos el contenido de la misma en B17. ¿Qué se mostrará en la misma?",
+   "opciones": [
+    "=C7+H7",
+    "=C10+H6",
+    "=C10+H14",
+    "=C7+H10"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 6,
+   "enunciado": "En la celda C1 tenemos la fórmula =C3*E2; si la copiamos en C2, ¿qué obtenemos?",
+   "opciones": [
+    "=C4*E3",
+    "=C2*E2",
+    "=C3*E4",
+    "=C3*E2"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 7,
+   "enunciado": "En el formato número, ¿cuántos decimales se muestran por defecto?",
+   "opciones": [
+    "4",
+    "0",
+    "2",
+    "1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-05-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 8,
+   "enunciado": "En Excel 365 queremos que el contenido de una celda aparezca inclinado dentro de ella, sin modificar el valor almacenado. ¿Qué opción del grupo Alineación permite realizar esta acción?",
+   "opciones": [
+    "Orientación.",
+    "Ajustar texto.",
+    "Aumentar sangría.",
+    "Combinar y centrar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 9,
+   "enunciado": "Una celda de Excel 365 contiene un texto cuya longitud supera el ancho de la columna. Activamos la opción «Ajustar texto». ¿Qué efecto tendrá sobre el contenido?",
+   "opciones": [
+    "Reducirá automáticamente el tamaño de la fuente hasta que todo el texto pueda mostrarse en una sola línea.",
+    "Distribuirá el contenido en varias líneas dentro de la misma celda, adaptando su visualización al ancho disponible.",
+    "Ampliará automáticamente el ancho de la columna hasta mostrar todo el contenido en una única línea.",
+    "Dividirá el contenido entre varias celdas consecutivas de la misma columna."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 10,
+   "enunciado": "En una celda de Excel 365 se introduce el valor 0,758 con formato General. Posteriormente se aplica el formato Porcentaje y se configura la visualización sin decimales. ¿Qué valor se mostrará en la celda?",
+   "opciones": [
+    "0,76 %.",
+    "75 %.",
+    "76 %.",
+    "758 %."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-06-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 1,
+   "enunciado": "La orientación del texto puede modificarse desde el cuadro formato celdas. ¿En qué pestaña de dicho cuadro se encuentra esta opción?",
+   "opciones": [
+    "Relleno",
+    "Fuente",
+    "Alineación",
+    "Número"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-06-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 2,
+   "enunciado": "¿Cuál de los siguientes formatos de número no deja configurar el aspecto de los números negativos?",
+   "opciones": [
+    "Moneda",
+    "Contabilidad",
+    "Número",
+    "Ningún formato de número permite configurar el aspecto de los números negativos"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-06-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 3,
+   "enunciado": "¿Desde qué grupo de la ficha inicio podemos configurar algunos aspectos del formato número?",
+   "opciones": [
+    "Alineación",
+    "Fuente",
+    "Estilos",
+    "Número"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 4,
+   "enunciado": "¿Cuántas posiciones decimales muestra por defecto el formato porcentaje?",
+   "opciones": [
+    "1",
+    "2",
+    "3"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-06-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 5,
+   "enunciado": "¿Qué herramienta de control de texto, disminuye el tamaño del mismo para que quepa en su totalidad en una celda?",
+   "opciones": [
+    "Reducir hasta ajustar",
+    "Ajustar texto",
+    "Contexto",
+    "Combinar"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-06-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 6,
+   "enunciado": "¿Cuál de los siguientes formatos de número utilizaríamos si queremos introducir un número de teléfono?",
+   "opciones": [
+    "Especial",
+    "General",
+    "Personalizado",
+    "Número"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-06-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 7,
+   "enunciado": "En Excel 365, si queremos que el contenido de una celda se muestre en vertical, lo configuramos desde:",
+   "opciones": [
+    "Ficha “Disposición de página”, botón “Orientación”",
+    "Ficha “Inicio”, botón “Orientación”",
+    "Cuadro “Formato Celdas”, pestaña “Alineación”",
+    "B y C son correctas"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 8,
+   "enunciado": "El formato de número “General”…",
+   "opciones": [
+    "Contienen números que representan fechas y horas como valores de fecha",
+    "Hacen un seguimiento de valores de listas y de bases de datos",
+    "Tratan como texto el valor introducido, incluso cuando se encuentre un número en una celda",
+    "No tiene un formato de específico de número"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 9,
+   "enunciado": "En el formato de celdas de Excel, ¿cuántas posiciones decimales por defecto muestra el formato “Hora”?",
+   "opciones": [
+    "Uno.",
+    "Dos.",
+    "Cuatro.",
+    "Ninguno."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 10,
+   "enunciado": "Indica la afirmación incorrecta acerca del formato alineación de celdas de Excel 365:",
+   "opciones": [
+    "La alineación horizontal de una celda, alinea el contenido respecto a los bordes izquierdo y derecho de la misma. Hay 8 tipos de alineación horizontal.",
+    "El comando “Orientación” permite cambiar la orientación del texto, de forma manual o introduciendo el grado de inclinación en el cuadro de texto habilitado para ello.",
+    "Los subrayados “Simple” y “Doble” subrayan el contenido de la celda. Los subrayados “Simple contabilidad” y “Doble contabilidad”, subrayan la celda completa.",
+    "Si activamos el comando “Ajustar texto”, en el caso de que el texto introducido no quepa en la celda, ajusta el tamaño de la fuente, reduciéndola hasta que pueda mostrarse en la misma."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 1,
+   "enunciado": "Señala cuál de las siguientes funciones pertenece a la categoría MATEMÁTICAS Y TRIGONOMÉTRICAS:",
+   "opciones": [
+    "a) =SUMAR.SI",
+    "b) =MAX",
+    "c) =VALOR",
+    "d) =PROMEDIO"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 2,
+   "enunciado": "¿A qué categoría de funciones pertenece la función =POTENCIA?",
+   "opciones": [
+    "a) Financieras",
+    "b) Lógicas",
+    "c) Estadísticas",
+    "d) Matemáticas y trigonométricas"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 3,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"30/05/2026\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"aa-m-dd\". ¿Qué se visualizará en la celda?",
+   "opciones": [
+    "a) 2026-mayo-30",
+    "b) 2026-5-30",
+    "c) 26-5-30",
+    "d) 30-may-26"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 4,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #.000,## ¿qué mostrará si introducimos el valor 85,789 en la misma?",
+   "opciones": [
+    "a) 0.085,789",
+    "b) 0.085,79",
+    "c) 085,79",
+    "d) 85,79"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 5,
+   "enunciado": "Señala qué sintaxis de las funciones enumeradas a continuación es INCORRECTA:",
+   "opciones": [
+    "a) =RESIDUO(numerador; denominador)",
+    "b) =POTENCIA(número; potencia)",
+    "c) =COCIENTE(denominador ; numerador)",
+    "d) =ENTERO(número)"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 6,
+   "enunciado": "En una celda de Excel hemos introducido el valor \"0,797\" (excluidas comillas). Indica qué se mostrará en el caso de haber configurado el formato personalizado ###,#",
+   "opciones": [
+    "a) 0,8",
+    "b) 000,8",
+    "c) ,8",
+    "d) 0,79"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 7,
+   "enunciado": "En una celda de Excel, tenemos configurado el siguiente formato personalizado: #.### Hemos introducido el valor \"525,87\" (excluidas comillas). ¿Qué se mostrará en la celda?",
+   "opciones": [
+    "a) 525",
+    "b) 0.526",
+    "c) 526",
+    "d) 525,9"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 9,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 0.000,0 ¿qué mostrará si introducimos el valor 508,25 en la misma?",
+   "opciones": [
+    "a) 508,25",
+    "b) 0.508,3",
+    "c) 508,2",
+    "d) 0.508,25"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-07-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 10,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/04/2026\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"aaaa-mmmm\". ¿Qué se visualizará en la celda?",
+   "opciones": [
+    "a) 2026-abril",
+    "b) 01/04/2026",
+    "c) 2026-01- abril",
+    "d) 01-abr-26"
+   ],
+   "correcta": 0
+  }
+ ]
+}

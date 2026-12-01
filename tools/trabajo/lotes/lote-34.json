@@ -1,0 +1,378 @@
+{
+ "preguntas": [
+  {
+   "id": "x-of-02-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 6,
+   "enunciado": "Para modificar parcialmente el contenido de una celda activa y situar el punto de inserción al final de dicha celda, sin borrar el contenido previo ni utilizar el ratón, ¿quécombinación de teclas se deben utilizar?: (Aux AGE 2006)",
+   "opciones": [
+    "F2.",
+    "Intro.",
+    "F5.",
+    "Control + R."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes referencias a un rango es correcto? (Aux AGE 2006)",
+   "opciones": [
+    "A1;D6",
+    "A1:D6",
+    "A1&D6",
+    "A1.D6"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-008",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 8,
+   "enunciado": "En Excel 365, cual es el significado del error #####: (Aux AGE 2015)",
+   "opciones": [
+    "La fórmula utilizada tiene un error de sintaxis.",
+    "La anchura de la celda es demasiado pequeña para el contenido a mostrar.",
+    "La altura de la fila es demasiado pequeña para el contenido a mostrar.",
+    "La anchura de la celda es demasiado grande para el contenido a mostrar"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-009",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 9,
+   "enunciado": "En Excel 365, si tenemos en una celda la operación =A1+B2, siendo el contenido de la celda A1=5 y el de la celda B2=”hola”, que nos mostrará esa celda a modo de error?( Aux AGE 2015)",
+   "opciones": [
+    "#N/A",
+    "#¡NUM!",
+    "#¡VALOR!",
+    "#ERROR!!!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-010",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 10,
+   "enunciado": "En Excel 365, las referencias a las celdas son de 3 tipos: (Aux AGE 2015)",
+   "opciones": [
+    "Absolutas, relativas y mixtas.",
+    "Filas, columnas y celdas.",
+    "Textos, fechas y números",
+    "Totales, parciales y relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-011",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 11,
+   "enunciado": "En Excel 365, ¿qué tipo de referencia as D$2? (Aux AGE 2016)",
+   "opciones": [
+    "Mixta.",
+    "Absoluta.",
+    "Relativa.",
+    "Abreviada."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-012",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 12,
+   "enunciado": "En Excel 365, ¿cuál es la función del signo &? (Aux AGE 2016)",
+   "opciones": [
+    "Unir.",
+    "Separar.",
+    "Fjar.",
+    "Comparar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-013",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 13,
+   "enunciado": "En una hoja Excel queremos rellenar la columna E con los valores de la columna D, que contiene valores numéricos, sumándoles a cada uno el valor de la celda B1, también numérica. ¿Qué formula hay que escribir en la celda E1 para que la referencia a la celda B1 sea absoluta y no cambie al copiar la fórmula en toda la columna E? (Aux AGE 2019)",
+   "opciones": [
+    "=D1+$B$1",
+    "=D1+(B1)",
+    "=D1+$B1",
+    "=D1+\"B1\""
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-014",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 14,
+   "enunciado": "¿En qué situación de las propuestas, Microsoft Excel 365 mostraría el símbolo ##### en una celda?",
+   "opciones": [
+    "Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.",
+    "Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos no puede encontrar esas referencias.",
+    "Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.",
+    "Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen información no numérica."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 1,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?",
+   "opciones": [
+    "01/01/1900",
+    "01/01/1990",
+    "01/01/0001",
+    "1 de enero de 2026"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 3,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 0,758 con formato general, se aplica el formato porcentaje y se reducen los decimales a cero, ¿qué contenido se mostrará visualmente en la celda?",
+   "opciones": [
+    "75 %",
+    "0,76 %",
+    "76 %",
+    "1 %"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 4,
+   "enunciado": "En Excel ¿en qué ficha se encuentran los botones que nos permiten manipular la alineación de números y caracteres de una celda? (Aux AGE 2002)",
+   "opciones": [
+    "En ficha “Inicio”, grupo Párrafo.",
+    "En ficha “Inicio”, grupo Alineación.",
+    "En ficha \"Disposición de página\", grupo Configurar página.",
+    "En ficha \"Vista\"."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 5,
+   "enunciado": "En el formato número, ¿cuántos decimales se muestran por defecto? (Aux AGE 2009)",
+   "opciones": [
+    "4",
+    "2",
+    "1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 6,
+   "enunciado": "En Excel 365, ¿cuál de los siguientes formatos de celda NO habilita para el uso de decimales? (Aux AGE 2016)",
+   "opciones": [
+    "Científica.",
+    "Número.",
+    "Fracción.",
+    "Moneda."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 7,
+   "enunciado": "En Excel 365, si seleccionamos tres celdas con datos numéricos, y las combinamos y centramos, ¿qué ocurrirá? (Aux AGE 2017)",
+   "opciones": [
+    "Se conservan solo los datos del extremo superior izquierdo.",
+    "Se borrarán los datos de las celdas.",
+    "Se conservará el valor de la suma de los datos.",
+    "Se conservará el valor promedio."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-008",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 8,
+   "enunciado": "En Excel 365, en un campo de tipo Fracción introducimos el valor 2/4. ¿Qué valor mostrará en la hoja tras sacar el foco de la celda? (Aux AGE 2017)",
+   "opciones": [
+    "2/4",
+    "1/2",
+    "0.5",
+    "0.5"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-009",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 9,
+   "enunciado": "Queremos Introducir códigos postales en una columna. ¿Qué formato de celda será el mis adecuado en Excel 365? (Aux AGE 2018)",
+   "opciones": [
+    "Texto.",
+    "Especial.",
+    "Número.",
+    "General."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-010",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 10,
+   "enunciado": "En una celda de una hoja Excel tenemos un texto especialmente largo. Queremos que la celda se expanda verticalmente hasta mostrar todo el texto. ¿Qué opción de Alineación tendrá ese resultado al aplicarlo en la celda? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "Reducir hasta ajustar.",
+    "Ajustar texto.",
+    "Combinar celdas.",
+    "Alineación horizontal: Rellenar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-011",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 11,
+   "enunciado": "En una hoja Excel existe una celda que contiene la siguiente fórmula (sin comillas): \"=Presupuesto_1!A2- Presupuesto_2!C3\". ¿Cuál es el resultado de la fórmula si las celdas referenciadas son numéricas? (ADVO EXTRAORDINARIO 2022)",
+   "opciones": [
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Las hojas están en libros diferentes",
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Es necesario que la fórmula se encuentre en una de las dos hojas referenciadas",
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Ambas hojas están el mismo libro donde se encuentra la fórmula",
+    "#¡VALOR!, pues no es posible hacer cálculos con valores situados en celdas que están en hojas diferentes"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-012",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 12,
+   "enunciado": "En Excel 365, si en la celda A1 de la Hoja1 queremos copiar el valor de la celda A2 de la Hoja2 deberemos: (AUX LIBRE 2022)",
+   "opciones": [
+    "Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 1.",
+    "Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 2.",
+    "Introducir la fórmula =Hoja2!A1 en la celda A1 de la Hoja 1.",
+    "Introducir la fórmula =Hoja2!A2 en la celda A1 de la Hoja 1."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-03-013",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 13,
+   "enunciado": "El menú de formato de celdas, pestaña \"Número\" en Excel 365 nos muestra, entre otras, las siguientes categorías: (AUX LIBRE 2022)",
+   "opciones": [
+    "Personalizada, Número, Fecha, Texto, Vínculo.",
+    "General, Número, Fecha, Texto, Personalizada.",
+    "Número, Fecha, Texto, Externa, Personalizada.",
+    "Vínculo, Número, Fecha, Texto, Personalizada."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-014",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 14,
+   "enunciado": "Una celda de Excel 365 aparece con un valor predeterminado de formato General y posteriormente lo modificaremos al formato Porcentaje. Indique cuál de los siguientes valores hay que introducir primero con el formato General, para que una vez convertido muestre el valor 21,00 %.(AUX ADVO LIBRE 2024)",
+   "opciones": [
+    "21",
+    "0,21",
+    "21,00",
+    "0,0021"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-015",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 15,
+   "enunciado": "Entre los principales formatos de celdas en Excel 365 se encuentran: (AUX ADVO Extraordinario LIBRE 2024)",
+   "opciones": [
+    "Personalizada, Número, Fecha, Texto, Vínculo.",
+    "Número, Fecha, Texto, Externa, Personalizada.",
+    "Vínculo, Número Fecha, Texto, Personalizada.",
+    "General, Número, Fecha, Texto, Personalizada."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-04-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 1,
+   "enunciado": "¿Cuál de las siguientes es una función matemática y trigonométrica? (Aux AGE 2006)",
+   "opciones": [
+    "=RESIDUO",
+    "=PROMEDIO",
+    "=TASA",
+    "=MEDIANA"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-002",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 2,
+   "enunciado": "En Excel 365, ¿cuál es el resultado de la siguiente operación: =COCIENTE(8;3)? (Aux AGE 2016)",
+   "opciones": [
+    "24",
+    "2",
+    "66",
+    "2.66"
+   ],
+   "correcta": 1
+  }
+ ]
+}

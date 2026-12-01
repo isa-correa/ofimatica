@@ -1,0 +1,279 @@
+{
+ "x-au-07-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El punto del código pone el separador de miles y **00** redondea a dos decimales: **1.597,68**.",
+   "No. El formato sí cambia lo que se ve.",
+   "No. Se **redondea**, no se corta.",
+   "No. Solo hay dos posiciones decimales."
+  ]
+ },
+ "x-au-07-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 29)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El valor no se convierte en 1.",
+   "No. Con **#** delante de la coma no sale el cero.",
+   "Es esta. # no muestra ceros que no aportan: se ve **,1**.",
+   "No. El segundo # no añade un cero al final."
+  ]
+ },
+ "x-au-07-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 a 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los colores están al revés: la primera sección es para los **positivos**.",
+   "No. El símbolo **€** está en el código, así que se muestra.",
+   "Es esta. Dos decimales, símbolo €, **positivos en azul** (1.ª sección) y **negativos en rojo** (2.ª).",
+   "No. Ni se oculta el € ni van los colores así."
+  ],
+  "revisar": "El código de la sección de negativos no lleva el signo menos, así que Excel los mostraría en rojo sin el signo."
+ },
+ "x-au-07-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Con **##** no se añade el cero final y falta la coma española.",
+   "No. El segundo decimal es opcional (#), así que no se pone el 0.",
+   "No. El decimal 5 se muestra.",
+   "Es esta. Miles separados y **##** solo enseña los decimales que hay: **1.525,5**."
+  ]
+ },
+ "x-au-07-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 26)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los **negativos** van en segundo lugar, antes que el cero.",
+   "No. La primera sección es la de los **positivos**.",
+   "Es esta. El orden es **positivos; negativos; cero; texto**.",
+   "No. El **cero** va antes que el texto."
+  ],
+  "ojo": "Regla: positivo, negativo, cero, texto."
+ },
+ "x-au-08-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado, marcador 0 (pág. 27)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Los ceros del código son posiciones **enteras**, no decimales.",
+   "No. Los ceros se añaden **delante**, no detrás.",
+   "No. El formato obliga a mostrar cinco cifras.",
+   "Es esta. Cada **0** es un dígito obligatorio: 48 se ve **00048**."
+  ]
+ },
+ "x-au-08-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 27)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **#** es un dígito opcional y **0** es obligatorio, rellenando con ceros.",
+   "No. Se comportan de forma distinta con cualquier número, no solo con negativos.",
+   "No. Está justo al revés: se han cambiado.",
+   "No. Los dos valen para la parte entera y para la decimal."
+  ]
+ },
+ "x-au-08-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo hay **una** posición decimal.",
+   "Es esta. Se redondea a un decimal: **325,7**.",
+   "No. No se muestran dos decimales ni se trunca.",
+   "No. El código sí tiene un decimal."
+  ]
+ },
+ "x-au-08-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 a 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La sección de negativos incluye el **signo -**, así que se ve.",
+   "No. Solo hay dos decimales.",
+   "Es esta. Segunda sección: **rojo**, con signo menos y redondeado: **-12,75**.",
+   "No. Se redondea (12,746 da 12,75) y el color es rojo."
+  ]
+ },
+ "x-au-08-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 y 27)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El cero usa la **tercera** sección cuando existe.",
+   "Es esta. La tercera sección es para el **cero**: se ve **Sin saldo**.",
+   "No. El cero no usa la sección de negativos.",
+   "No. No se queda vacía: hay una sección definida para el cero."
+  ]
+ },
+ "x-au-08-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **dd** y **mm** llevan cero delante y **aaaa** son cuatro cifras.",
+   "No. El nombre del mes sería con **mmmm**.",
+   "No. **dd** obliga a escribir 05.",
+   "Es esta. **dd/mm/aaaa** da **05/04/2026**."
+  ]
+ },
+ "x-au-08-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 29)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Con **#** a la izquierda no sale el cero inicial.",
+   "No. El código solo tiene un decimal.",
+   "Es esta. Se redondea a un decimal y no se muestra el cero: **,6**.",
+   "No. Ni cero inicial ni dos decimales."
+  ]
+ },
+ "x-au-08-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Excel **no recorta** cifras de la parte entera.",
+   "No. Tampoco se queda con las tres primeras.",
+   "No. No da ningún error de formato.",
+   "Es esta. Si hay más dígitos enteros que marcadores, se muestran **todos**: 12345."
+  ]
+ },
+ "x-au-08-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (pág. 27)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Cuatro cifras enteras, dos decimales y el texto entre comillas: **0007,50 kg**.",
+   "No. Los ceros obligan a rellenar la parte entera.",
+   "No. **,00** obliga a mostrar dos decimales.",
+   "No. Solo hay dos decimales."
+  ]
+ },
+ "x-au-08-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 29)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **#** no añade el cero decimal.",
+   "No. La coma del código se muestra aunque no haya decimales.",
+   "No. Los # no añaden ceros de millar.",
+   "Es esta. No hay decimales que enseñar, pero la coma aparece: **25,**."
+  ]
+ },
+ "x-au-08-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Solo hay dos posiciones decimales.",
+   "Es esta. Separador de miles y redondeo a dos decimales: **1.265,68**.",
+   "No. Se redondea, no se trunca.",
+   "No. Faltaría el punto de los miles y el segundo decimal."
+  ]
+ },
+ "x-au-08-012": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 y 27)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Al haber sección de negativos, el signo solo aparece si está escrito en ella.",
+   "No. La tercera sección es para el **cero**.",
+   "Es esta. Se usa la sección de negativos, que no lleva signo: **Deuda: 23,40**.",
+   "No. La sección no incluye el signo menos."
+  ]
+ },
+ "x-au-08-013": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **mmmm** es el mes completo y **aaaa** el año con cuatro cifras.",
+   "Es esta. **dd** = 09, **mmmm** = enero, **aaaa** = 2026: **09 de enero de 2026**.",
+   "No. “ene” sería con **mmm**.",
+   "No. **dd** obliga a poner 09."
+  ]
+ },
+ "x-au-08-014": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Personalizado (págs. 26 a 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La sección de negativos usa **paréntesis** y no lleva el signo menos.",
+   "No. Solo hay dos decimales.",
+   "Es esta. Segunda sección: rojo, entre paréntesis y redondeado: **(0,13)**.",
+   "No. Es un negativo, no un cero: usa la segunda sección."
+  ]
+ },
+ "x-au-08-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **0,00** mostraría 12,50.",
+   "No. **000,00** mostraría 012,50.",
+   "No. **0,000** mostraría 12,500.",
+   "Es esta. **0,##** enseña hasta dos decimales sin añadir ceros: **12,5**."
+  ]
+ },
+ "x-of-02-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 1. Qué es Excel (pág. 1)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un **procesador de textos** sirve para redactar documentos.",
+   "No. Una **base de datos** sirve para almacenar y consultar grandes conjuntos de registros.",
+   "Es esta. La **hoja de cálculo** organiza cantidades y hace cálculos, justo lo que necesita una contabilidad personal.",
+   "No. Un **editor de textos** solo maneja texto plano."
+  ]
+ },
+ "x-of-02-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.1 Fórmulas (pág. 12)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se empieza con el símbolo de la operación.",
+   "No. El paréntesis no indica que sea una fórmula.",
+   "No. Las referencias van después.",
+   "Es esta. Las fórmulas empiezan con el signo **igual (=)**. También admite el +."
+  ]
+ },
+ "x-of-02-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Área de trabajo, rango (pág. 6)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un rango no exige que las celdas sean numéricas.",
+   "No. Dos celdas cualesquiera no bastan para la definición de la plantilla: el rango básico son celdas contiguas.",
+   "Es esta. Un **rango** es un grupo de celdas **contiguas** (también puede haber rangos discontinuos).",
+   "No. No tiene nada que ver con la complejidad de una fórmula."
+  ]
+ },
+ "x-of-02-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Formatos de archivo (pág. 5)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **.xltx** es una plantilla.",
+   "Es esta. El libro de Excel se guarda por defecto como **.xlsx**.",
+   "No. **.xps** es otro formato de documento.",
+   "No. Sí hay una extensión por defecto."
+  ]
+ },
+ "x-of-02-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Dividir por 0 da **#¡DIV/0!**.",
+   "No. Un nombre no reconocido da **#¿NOMBRE?**.",
+   "No. Eso correspondería a otros errores como #CALC!.",
+   "Es esta. **#####** indica que la **columna es estrecha** para el contenido."
+  ]
+ }
+}

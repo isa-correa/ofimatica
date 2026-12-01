@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "x-au-07-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 11,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #.000,00 ¿qué mostrará si introducimos el valor 1597,678 en la misma?",
+   "opciones": [
+    "a) 1.597,68",
+    "b) 1597,678",
+    "c) 1597,67",
+    "d) 1.597,678"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-012",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 12,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #,## ¿qué mostrará si introducimos el valor 0,1 en la misma?",
+   "opciones": [
+    "a) 1",
+    "b) 0,1",
+    "c) ,1",
+    "d) 0,10"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-013",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 13,
+   "enunciado": "En Excel 365, el tipo de formato personalizado “[Azul] #.##0,00 €; [Rojo] #.##0,00 €” (sin considerar las comillas), aplicado a una celda ¿qué representación tendría?",
+   "opciones": [
+    "a) Muestra dos decimales, coloca el símbolo del euro y muestra los números negativos en azul y los positivos en rojo.",
+    "b) Muestra dos decimales, oculta el símbolo del euro y muestra los números positivos en azul y los negativos en rojo.",
+    "c) Muestra dos decimales, coloca el símbolo del euro y muestra los números positivos en azul y los negativos en rojo.",
+    "d) Muestra dos decimales, oculta el símbolo del euro y muestra los números negativos en azul y los positivos en rojo."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-014",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 14,
+   "enunciado": "La celda C1 de una hoja de cálculo tiene el formato 0.000,##, ¿qué mostrará si insertamos 1525,5?",
+   "opciones": [
+    "a) 1525.50",
+    "b) 1.525,50",
+    "c) 1.525",
+    "d) 1.525,5"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-015",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 15,
+   "enunciado": "Al configurar un formato de número personalizado en Excel 365, es posible establecer hasta cuatro secciones separadas por punto y coma. ¿Cuál de las siguientes opciones recoge el orden en el que se aplican dichas secciones?",
+   "opciones": [
+    "a) Números positivos, valores cero, números negativos y texto.",
+    "b) Números negativos, números positivos, texto y valores cero.",
+    "c) Números positivos, números negativos, valores cero y texto.",
+    "d) Números positivos, números negativos, texto y valores cero."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 1,
+   "enunciado": "Una celda de Excel contiene el valor numérico 48. Si se le aplica el formato personalizado 00000, ¿qué resultado se visualizará en la hoja de cálculo?",
+   "opciones": [
+    "a) 48,00000",
+    "b) 48000",
+    "c) 48",
+    "d) 00048"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 2,
+   "enunciado": "En relación con los marcadores de posición utilizados en los formatos de número personalizados de Excel 365, señale la afirmación correcta:",
+   "opciones": [
+    "a) El marcador # representa un dígito no obligatorio, mientras que el marcador 0 obliga a mostrar el dígito, completando con ceros cuando sea necesario",
+    "b) Los marcadores # y 0 tienen el mismo comportamiento, diferenciándose únicamente en el tratamiento de los números negativos",
+    "c) El marcador # completa automáticamente con ceros las posiciones vacías, mientras que 0 las deja en blanco",
+    "d) El marcador 0 se utiliza exclusivamente para representar las posiciones decimales, mientras que # se reserva para la parte entera"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-08-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 3,
+   "enunciado": "En una celda de Excel se introduce el valor numérico 325,689. Posteriormente, se aplica el formato personalizado #.###,#. ¿Qué valor se mostrará en la celda?",
+   "opciones": [
+    "a) 325,689",
+    "b) 325,7",
+    "c) 325,68",
+    "d) 326"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 4,
+   "enunciado": "Se ha establecido el siguiente formato personalizado para un rango de celdas de Excel: 0,00;[Rojo]-0,00. Si una de las celdas contiene el valor numérico -12,746, ¿cómo se visualizará su contenido?",
+   "opciones": [
+    "a) 12,75, en color rojo y sin signo negativo",
+    "b) -12,746, en color rojo, conservando los tres decimales",
+    "c) -12,75, en color rojo",
+    "d) -12,74, en color negro"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 5,
+   "enunciado": "En Excel 365 se aplica a un conjunto de celdas el siguiente formato personalizado: 0,00;[Rojo]-0,00;\"Sin saldo\". Si una de las celdas contiene el valor numérico 0, ¿qué mostrará Excel?",
+   "opciones": [
+    "a) 0,00, en color negro, porque los valores cero se rigen por la primera sección",
+    "b) Sin saldo, como una cadena de texto visible en la celda",
+    "c) -0,00, en color rojo, porque el valor cero se interpreta como un número no positivo",
+    "d) Una celda aparentemente vacía, ya que no se ha definido una cuarta sección"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 6,
+   "enunciado": "Una celda de Excel contiene una fecha válida correspondiente al 5 de abril de 2026. Si se aplica el formato personalizado dd/mm/aaaa, ¿cuál será el resultado mostrado?",
+   "opciones": [
+    "a) 5/4/26",
+    "b) 05/abril/2026",
+    "c) 5/04/2026",
+    "d) 05/04/2026"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 7,
+   "enunciado": "Una celda contiene el valor numérico 0,597. Se aplica el formato personalizado #.###,#. ¿Qué resultado se mostrará en Excel?",
+   "opciones": [
+    "a) 0,6",
+    "b) 0,597",
+    "c) ,6",
+    "d) 0,60"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 8,
+   "enunciado": "En una hoja de Excel se introduce el número 12345 y posteriormente se aplica a la celda el formato personalizado 000. ¿Cuál de las siguientes afirmaciones describe correctamente el resultado?",
+   "opciones": [
+    "a) Excel mostrará 345, ya que el formato solo reserva tres posiciones numéricas",
+    "b) Excel mostrará 012, porque el formato limita el valor a los tres primeros dígitos",
+    "c) Excel mostrará un error de formato al exceder el número de dígitos establecidos",
+    "d) Excel mostrará 12345, ya que los dígitos que exceden las posiciones establecidas a la izquierda de la coma decimal también se visualizan"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 9,
+   "enunciado": "Una celda contiene el valor numérico 7,5. Se aplica el siguiente formato personalizado: 0000,00 \"kg\". ¿Cuál de los siguientes resultados se mostrará?",
+   "opciones": [
+    "a) 0007,50 kg",
+    "b) 7,50 kg",
+    "c) 0007,5 kg",
+    "d) 7,5000 kg"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-08-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 10,
+   "enunciado": "En una celda de Excel se introduce el número 25 y posteriormente se aplica el formato personalizado #.###,#. ¿Qué resultado se mostrará en la hoja de cálculo?",
+   "opciones": [
+    "a) 25,0",
+    "b) 25",
+    "c) 0.025,0",
+    "d) 25,"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 11,
+   "enunciado": "Una celda de Excel contiene el número 1265,678. Se le aplica el siguiente formato personalizado: #.##0,00. Señale la opción que representa correctamente el contenido mostrado en la celda.",
+   "opciones": [
+    "a) 1.265,678",
+    "b) 1.265,68",
+    "c) 1.265,67",
+    "d) 1265,7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-012",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 12,
+   "enunciado": "Se aplica a una celda de Excel el siguiente código de formato personalizado: 0,00;\"Deuda: \"0,00;\"Sin movimientos\". Si el valor numérico introducido en la celda es -23,4, ¿qué resultado se visualizará?",
+   "opciones": [
+    "a) -23,40, puesto que Excel conserva siempre el signo negativo de los números",
+    "b) Sin movimientos, porque el formato contiene una sección de texto",
+    "c) Deuda: 23,40",
+    "d) Deuda: -23,40"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-013",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 13,
+   "enunciado": "Una celda de Excel almacena una fecha válida correspondiente al 9 de enero de 2026. Se aplica el siguiente formato personalizado: dd \"de\" mmmm \"de\" aaaa. ¿Qué contenido se visualizará en la celda?",
+   "opciones": [
+    "a) 9 de ene de 26",
+    "b) 09 de enero de 2026",
+    "c) 09 de ene de 2026",
+    "d) 9 de enero de 2026"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-014",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 14,
+   "enunciado": "En Excel 365 se ha definido el siguiente formato personalizado: [Azul]0,00;[Rojo](0,00);\"Cero\". Si una celda contiene el número -0,125, ¿cuál será el resultado que se visualizará?",
+   "opciones": [
+    "a) -0,13, en color rojo",
+    "b) (0,125), en color rojo",
+    "c) (0,13), en color rojo",
+    "d) Cero, puesto que el número se redondea a cero"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-015",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 15,
+   "enunciado": "Una celda contiene el valor numérico 12,5. Se desea aplicar un formato personalizado que permita mostrar hasta dos posiciones decimales, pero sin añadir ceros cuando no existan más cifras decimales significativas. ¿Cuál de los siguientes códigos permite obtener el resultado 12,5, sin mostrar un segundo decimal innecesario?",
+   "opciones": [
+    "a) 0,00",
+    "b) 000,00",
+    "c) 0,000",
+    "d) 0,##"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-02-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 1,
+   "enunciado": "¿Qué tipo de herramienta software sería la más adecuada para llevar la contabilidad personal? (Aux AGE 2000)",
+   "opciones": [
+    "Procesador de textos",
+    "Base de datos",
+    "Hoja de cálculo",
+    "Editor de textos"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-002",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 2,
+   "enunciado": "En una hoja de cálculo Excel ¿qué debemos emplear al inicio de una fórmula matemática que queramos incluir en una celda? (Aux AGE 2001)",
+   "opciones": [
+    "El símbolo matemático de la operación de que se trate.",
+    "El signo de apertura de paréntesis: (.",
+    "La identificación de las celdas donde se contengan los valores a los que aplicamos la fórmula.",
+    "El signo igual: =."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-02-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 3,
+   "enunciado": "En una hoja de cálculo Excel, por el concepto de rango se entiende el: (Aux AGE 2005)",
+   "opciones": [
+    "Grupo de celdas que contienen valores numéricos, referenciados por la dirección de cada una de las celdas.",
+    "Dos o más celdas de una hoja.",
+    "Grupo de celdas contiguas.",
+    "Grado de complejidad asociado a una fórmula matricial."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 4,
+   "enunciado": "La extensión por defecto que asocia Excel al almacenar una hoja de cálculo en un archivo es: (Aux AGE 2005)",
+   "opciones": [
+    ".xltx",
+    ".xlsx",
+    ".xps.",
+    "Excel no tiene asociada extensión por defecto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 5,
+   "enunciado": "La aparición del símbolo ##### en una celda Excel significa: (Aux AGE 2005)",
+   "opciones": [
+    "Una fórmula intenta dividir por 0.",
+    "Se utiliza un nombre que Excel no reconoce.",
+    "Excel no puede calcular los valores introducidos.",
+    "El ancho de la columna no es suficiente para mostrar el contenido."
+   ],
+   "correcta": 3
+  }
+ ]
+}

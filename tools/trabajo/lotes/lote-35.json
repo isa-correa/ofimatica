@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "x-of-04-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 3,
+   "enunciado": "En Excel, si una celda tiene el siguiente tipo de formato personalizado #.### y el valor que introduzco es 123456,98 ¿cuál de las siguientes visualizaciones es la correcta? (Aux AGE 2018)",
+   "opciones": [
+    "123456,98",
+    "123.456,98",
+    "123.457",
+    "123457"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-04-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 4,
+   "enunciado": "En Excel, en una celda tenemos el valor \"539\", y en la siguiente a la derecha el valor \"Medida\". Si selecciona las dos celdas y pulsa \"Combinar y centrar'', ¿cuál de los siguientes será el resultado? (Aux AGE 2018)",
+   "opciones": [
+    "Borrará \"Medida\" y dejará el valor \"539\" centrado en la nueva celda.",
+    "Escribirá los dos valores, sin separación \"Medida539\", centrados en la nueva celda.",
+    "Borrará \"539\" y dejará el valor \"Medida\" centrado en la nueva celda.",
+    "Borrará los valores de ambas celdas, y creará una nueva celda vacía."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 5,
+   "enunciado": "En una hoja de Excel la celda A1 tiene el valor \"Azul\" y la celda A2 tiene el valor \"Verde\" (ambos sin las comillas). Seleccionamos ambas celdas y pulsamos \"Combinar y centrar\". ¿Cuál será el valor en la celda resultante después de pulsar \"Aceptar\"? (Adm. AGE 365)",
+   "opciones": [
+    "Los valores Azul y Verde separados por un espacio y centrados.",
+    "El valor Verde centrado.",
+    "Se eliminan los valores previos a la combinación de las celdas.",
+    "El valor Azul centrado."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-04-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 6,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/01/2021\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"mmm-aa\". ¿Qué se visualizará en la celda? (Adm. AGE Extraordinario 2019)",
+   "opciones": [
+    "ene-21",
+    "01/01/2021",
+    "44197",
+    "01-ene-21"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 7,
+   "enunciado": "En una hoja de Excel, en la columna A, de la fila 1 a la 5 hay valores numéricos. ¿Cuál de las siguientes fórmulas dará como resultado la suma de los cinco valores? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "=+A1:+A5",
+    "=SUMA(A1,A5)",
+    "=SUMA(A1:A5)",
+    "=A1+A5"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 1,
+   "enunciado": "¿En qué formato debemos guardar un libro de Excel que necesitamos que sea compatible con OpenDocument?",
+   "opciones": [
+    "a) .xls",
+    "b) .ods",
+    "c) .lbo",
+    "d) .oxl"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-02-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 2,
+   "enunciado": "¿En qué pestaña del menú de opciones de Excel podemos cambiar al estilo de referencia F1C1?",
+   "opciones": [
+    "a) Fórmulas",
+    "b) General",
+    "c) Datos",
+    "d) Avanzadas"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-02-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 3,
+   "enunciado": "Señala qué elemento se relaciona con la siguiente definición: “selección de dos o más celdas contiguas”.",
+   "opciones": [
+    "a) Hoja",
+    "b) Rango",
+    "c) Selector",
+    "d) Libro"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-02-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 4,
+   "enunciado": "¿En qué lugar de la interfaz de Excel podemos visualizar el contenido real de una celda?",
+   "opciones": [
+    "a) Cuadro de nombres",
+    "b) Barra de estado",
+    "c) Barra de fórmulas",
+    "d) Asistente de funciones"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 5,
+   "enunciado": "¿Cuál de las siguientes NO es una función del cuadro de nombres?",
+   "opciones": [
+    "a) Seleccionar un conjunto de celdas",
+    "b) Nombrar un rango",
+    "c) Cambiar el nombre al libro activo",
+    "d) Mostrar el nombre de la celda activa"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 6,
+   "enunciado": "¿Cuál de las siguientes opciones NO está disponible en el menú contextual de la etiqueta de hoja?",
+   "opciones": [
+    "a) Cambiar nombre",
+    "b) Proteger hoja",
+    "c) Seleccionar todas las hojas",
+    "d) Color del fondo"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-02-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes vistas está disponible en la barra de estado de Excel?",
+   "opciones": [
+    "a) Diseño de impresión",
+    "b) Diseño web",
+    "c) Vista previa salto de página",
+    "d) Modo lectura"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 8,
+   "enunciado": "¿Qué método abreviado de teclado usaremos si necesitamos abrir el cuadro “Ir a” en Excel?",
+   "opciones": [
+    "a) CTRL + A",
+    "b) CTRL + J",
+    "c) CTRL + I",
+    "d) CTRL + B"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 9,
+   "enunciado": "¿Podemos desplazarnos por las celdas de un rango seleccionado?",
+   "opciones": [
+    "a) Sí, con el ratón y las flechas de dirección",
+    "b) No, dentro de un rango seleccionado no hay forma de desplazarse por las celdas",
+    "c) Sí, con las flechas de dirección",
+    "d) Sí, con la tecla intro y tabulador"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-02-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 10,
+   "enunciado": "En una hoja de Excel, queremos seleccionar una fila completa, ¿qué acción debemos realizar?",
+   "opciones": [
+    "a) Doble clic en la primera celda de la fila, y pulsar el atajo CTRL + E",
+    "b) Hacer clic en la cabecera de fila",
+    "c) Nos situamos en la primera celda de la fila, y escribimos “F” en la barra de fórmulas",
+    "d) Hacemos doble clic en la primera celda de la fila, y pulsamos el atajo CTRL + May + Intro"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-03-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 1,
+   "enunciado": "En la celda A3, hemos introducido la fórmula =B4+C$5. ¿Qué contendría la D4 si hemos copiado en esta dicha fórmula?",
+   "opciones": [
+    "a) =E5+F$5",
+    "b) =A3+C$5",
+    "c) =B3+C$5",
+    "d) =B5+F$5"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-03-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 2,
+   "enunciado": "En la celda C4 se ha introducido la fórmula =$A2+B3. Si se copia el contenido de la celda C4 y se pega en la celda E7 ¿Qué fórmula dará como resultado?",
+   "opciones": [
+    "a)=$A2+B3",
+    "b)=$A5+D6",
+    "c)=$A4+D7",
+    "d)=$C4+E7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-03-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 3,
+   "enunciado": "La celda B2 de una hoja de Excel contiene la siguiente fórmula: =C2+D2+E7. Si copiamos el contenido en la celda E5, ¿qué fórmula contendrá?",
+   "opciones": [
+    "a) =C2+D2+E7",
+    "b) =C5+D5+E7",
+    "c) =F5+G5+E5",
+    "d) =F5+G5+H10"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-03-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 4,
+   "enunciado": "¿Qué tipo de referencias se están utilizando en la fórmula =$A$2+[Libro3]Hoja2!F7",
+   "opciones": [
+    "a) Referencias absoluta y externa",
+    "b) Referencias mixta y externa",
+    "c) Referencias absoluta y 3D",
+    "d) Referencias absoluta y mixta"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-03-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 5,
+   "enunciado": "En Excel 365, en la celda A1 de la Hoja1 queremos obtener el valor de la celda A1 de la Hoja2. Elige la opción adecuada:",
+   "opciones": [
+    "a) Introducir la fórmula \"=Hoja1!A1\" en la celda A1 de la Hoja 1.",
+    "b) Introducir la fórmula \"=Hoja1!A1\" en la celda A1 de la Hoja 2.",
+    "c) Introducir la fórmula \"=Hoja2!A1\" en la celda A1 de la Hoja 1.",
+    "d) Introducir la fórmula \"=Hoja2!A1\" en la celda A1 de la Hoja 2."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-03-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 6,
+   "enunciado": "En la celda C4 se ha introducido la fórmula =$A2+B3. Si se corta el contenido de la celda C4 y se pega en la celda E7 ¿Qué fórmula dará como resultado?",
+   "opciones": [
+    "c)=$A4+D7",
+    "d)=$C4+E7",
+    "b)=$A5+D6",
+    "a)=$A2+B3"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 1,
+   "enunciado": "En una celda de una hoja Excel aparece el siguiente resultado: #¡NULO!; indica a qué puede ser debido:",
+   "opciones": [
+    "Excel nos lo muestra en el caso de que dividamos un valor entre cero.",
+    "Hemos escrito el nombre de una función de forma incorrecta.",
+    "Hemos especificado un operador de intersección entre rangos que no se cruzan.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 2,
+   "enunciado": "¿Qué valor de ERROR nos devuelve Excel cuando en una función introducimos un operando que no reconoce?",
+   "opciones": [
+    "#¡NUM!",
+    "#N/D",
+    "#¡VALOR!",
+    "#¡REF!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 3,
+   "enunciado": "En una celda de una hoja Excel introducimos un texto especialmente largo. Queremos que todo el contenido se muestre en la celda, aunque este deba mostrarse en varias líneas, modificando el alto de la misma. ¿Qué opción de Alineación tendrá ese resultado al aplicarlo?",
+   "opciones": [
+    "Reducir hasta ajustar.",
+    "Ajustar texto.",
+    "Combinar celdas.",
+    "Alineación horizontal: Justificar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 4,
+   "enunciado": "En un libro en blanco de Excel, introducimos la siguiente referencia en la celda A1 \"=Hoja3!A10\" (excluídas comillas). ¿Qué resultado nos devolverá?",
+   "opciones": [
+    "Nos devolverá el contenido de la celda A10 de la Hoja 3 de este libro.",
+    "Mostrará en la celda A10 de la Hoja 3 el contenido de la celda A1 de la Hoja 1.",
+    "Devolverá el valor de error #¡REF!",
+    "Este tipo de referencias no existen en Excel."
+   ],
+   "correcta": 2
+  }
+ ]
+}

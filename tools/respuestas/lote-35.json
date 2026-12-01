@@ -1,0 +1,280 @@
+{
+ "x-of-04-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.1 Posiciones decimales (pág. 28)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El código no tiene decimales, así que no se ven.",
+   "No. No hay posiciones decimales en el código.",
+   "Es esta. Separador de miles y redondeo al entero: **123.457**.",
+   "No. El punto del código añade el separador de miles."
+  ]
+ },
+ "x-of-04-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Combinar celdas (pág. 23)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se conserva solo la celda **superior izquierda**: queda **539** centrado y se pierde “Medida”.",
+   "No. Combinar no une los textos.",
+   "No. Se conserva el de la izquierda, no el de la derecha.",
+   "No. No se vacía la celda: queda el primer valor."
+  ]
+ },
+ "x-of-04-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Combinar celdas (pág. 23)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. No se juntan los dos textos.",
+   "No. Se conserva la celda de arriba, no la de abajo.",
+   "No. No se eliminan los dos valores.",
+   "Es esta. Queda el valor de la celda superior, **Azul**, centrado."
+  ]
+ },
+ "x-of-04-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5.2 Representar fechas (pág. 29)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **mmm** = ene y **aa** = 21: **ene-21**.",
+   "No. El formato personalizado cambia cómo se ve.",
+   "No. 44197 es el número de serie de esa fecha, que se vería en formato General.",
+   "No. El código no incluye el día."
+  ]
+ },
+ "x-of-04-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.1 Fórmulas y funciones (págs. 13 y 14)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Así no se suman las cinco celdas.",
+   "No. En Excel en español el argumento no se separa con coma, y además solo serían A1 y A5.",
+   "Es esta. **=SUMA(A1:A5)** suma todo el rango.",
+   "No. Esa fórmula solo suma A1 y A5."
+  ]
+ },
+ "x-ex-02-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Formatos de archivo (pág. 5)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **.xls** es el formato de Excel 97-2003.",
+   "Es esta. **.ods** es la hoja de cálculo de **OpenDocument**.",
+   "No. **.lbo** no es un formato de Excel.",
+   "No. **.oxl** no es un formato de Excel."
+  ]
+ },
+ "x-ex-02-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Referencias F1C1 (pág. 6)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Se cambia en **Opciones de Excel > Fórmulas**.",
+   "No. En **General** están los ajustes de interfaz.",
+   "No. En **Datos** se configuran las importaciones y análisis.",
+   "No. En **Avanzadas** hay ajustes de edición y presentación, no el estilo F1C1."
+  ]
+ },
+ "x-ex-02-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Área de trabajo (pág. 6)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Una **hoja** es toda la cuadrícula.",
+   "Es esta. Un **rango** es la selección de dos o más celdas contiguas.",
+   "No. **Selector** no es el nombre de esa selección.",
+   "No. El **libro** es el archivo, formado por hojas."
+  ]
+ },
+ "x-ex-02-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (pág. 25) y barra de fórmulas (pág. 8)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El **cuadro de nombres** muestra la referencia de la celda.",
+   "No. La **barra de estado** muestra el modo y cálculos rápidos.",
+   "Es esta. La **barra de fórmulas** enseña el contenido real, aunque la celda lo muestre con formato.",
+   "No. El asistente de funciones ayuda a construirlas."
+  ]
+ },
+ "x-ex-02-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Cuadro de nombres (págs. 7 y 8)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sí es una función: puede **seleccionar** celdas.",
+   "No. Sí es una función: permite **nombrar** rangos.",
+   "Es esta. El cuadro de nombres **no cambia el nombre del libro**.",
+   "No. Sí es una función: muestra la celda activa."
+  ]
+ },
+ "x-ex-02-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Etiquetas de hoja (pág. 7)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Cambiar nombre** sí está.",
+   "No. **Proteger la hoja** sí está.",
+   "No. **Seleccionar todas las hojas** sí está.",
+   "Es esta. Lo que hay es **Color de pestaña**, no color del fondo."
+  ]
+ },
+ "x-ex-02-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 2. Barra de estado (pág. 9)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En Excel se llama **Diseño de página**, no Diseño de impresión.",
+   "No. **Diseño web** es una vista de Word.",
+   "Es esta. Las vistas son Normal, Diseño de página y **Vista previa de salto de página**.",
+   "No. **Modo lectura** es de Word."
+  ]
+ },
+ "x-ex-02-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 3. Desplazamiento (pág. 10)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **CTRL + A** no abre Ir a.",
+   "No. **CTRL + J** no abre Ir a.",
+   "Es esta. **CTRL + I** (o F5) abre **Ir a**.",
+   "No. **CTRL + B** es para buscar."
+  ]
+ },
+ "x-ex-02-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 3. Selección de celdas (pág. 11)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Al hacer clic con el ratón o usar las flechas se **pierde la selección**.",
+   "No. Sí se puede, con Intro y Tab.",
+   "No. Las flechas deshacen la selección del rango.",
+   "Es esta. Con **Intro** y **TAB** (y con MAYÚS para volver) te mueves sin perder la selección."
+  ]
+ },
+ "x-ex-02-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 3. Selección de celdas (pág. 12)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Doble clic edita la celda, no selecciona la fila.",
+   "Es esta. Basta un clic en la **cabecera de la fila** (el número).",
+   "No. La “F” se escribe en el cuadro de nombres, no en la barra de fórmulas.",
+   "No. Esa combinación no selecciona la fila."
+  ]
+ },
+ "x-ex-03-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. De A3 a D4 son 3 columnas y 1 fila: B4 pasa a **E5** y C$5 a **F$5**.",
+   "No. Las referencias no pasan a la celda de origen.",
+   "No. Las columnas se desplazan tres, no cero ni menos.",
+   "No. La columna de B4 también se mueve."
+  ]
+ },
+ "x-ex-03-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Las partes sin $ cambian al copiar.",
+   "Es esta. Dos columnas y tres filas: $A2 pasa a **$A5** y B3 a **D6**.",
+   "No. La fila de $A2 baja 3, hasta 5.",
+   "No. La columna A está fija con $."
+  ]
+ },
+ "x-ex-03-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Son referencias relativas y cambian.",
+   "No. También se desplazan las columnas.",
+   "No. E7 pasa a H10, no a E5.",
+   "Es esta. Tres columnas y tres filas: **F5+G5+H10**."
+  ]
+ },
+ "x-ex-03-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 y 4.3.2 Referencias (págs. 15 y 16)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **$A$2** es **absoluta** y **[Libro3]Hoja2!F7** es **externa** (otro libro).",
+   "No. $A$2 no es mixta: tiene los dos $.",
+   "No. 3D sería un grupo de hojas, como Hoja1:Hoja3.",
+   "No. No hay ninguna referencia mixta."
+  ]
+ },
+ "x-ex-03-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.1 Referencia a otra hoja (pág. 16)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Sería una referencia a la propia celda.",
+   "No. Hay que escribirlo en la Hoja1, no en la Hoja2.",
+   "Es esta. En A1 de la Hoja1 se escribe **=Hoja2!A1**.",
+   "No. La fórmula en la propia Hoja2 apuntaría a sí misma."
+  ]
+ },
+ "x-ex-03-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias, nota sobre Cortar (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Esto sería el resultado de mover referencias, y al cortar no cambian.",
+   "No. Al cortar las referencias no cambian.",
+   "No. Ese resultado sería al **copiar**, no al cortar.",
+   "Es esta. Al **cortar y pegar**, la fórmula se mueve **sin cambiar**: =$A2+B3."
+  ],
+  "ojo": "Copiar adapta las referencias. Cortar las deja igual."
+ },
+ "x-ex-04-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Dividir entre cero da **#¡DIV/0!**.",
+   "No. Un nombre mal escrito da **#¿NOMBRE?**.",
+   "Es esta. **#¡NULO!** es la intersección de rangos que **no se cruzan**.",
+   "No. Una celda eliminada da **#¡REF!**."
+  ]
+ },
+ "x-ex-04-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **#¡NUM!** es un número no válido.",
+   "No. **#N/D** es un valor no disponible.",
+   "Es esta. Un operando incorrecto produce **#¡VALOR!**.",
+   "No. **#¡REF!** es una referencia no válida."
+  ]
+ },
+ "x-ex-04-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Ajustar texto (pág. 23)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Reducir hasta ajustar** cambia el tamaño de letra, no las líneas.",
+   "Es esta. **Ajustar texto** muestra varias líneas y aumenta el alto.",
+   "No. **Combinar** une celdas.",
+   "No. **Justificar** es una alineación horizontal. La opción pensada para esto es Ajustar texto."
+  ]
+ },
+ "x-ex-04-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Un libro en blanco tiene **una sola hoja**, así que no existe Hoja3.",
+   "No. Una fórmula solo escribe en su propia celda.",
+   "Es esta. La hoja referenciada no existe: da **#¡REF!**.",
+   "No. Las referencias a otras hojas existen, con la forma Hoja!Celda."
+  ],
+  "ojo": "Por defecto el libro nuevo trae solo una hoja.",
+  "revisar": "En Excel de escritorio puede abrirse antes un cuadro para localizar el origen. La plantilla da #¡REF!."
+ }
+}

@@ -10,5 +10,29 @@
    "No. Pondría el día del mes en número, y el formato pide **ddd**, que es el día de la semana."
   ],
   "revisar": "El 17/05/2026 cae en domingo, así que Excel mostraría “do-05-2026”, que no está entre las opciones. “sá-05-2026” correspondería al 16/05/2026. La opción a) es la única con el diseño correcto."
+ },
+ "x-of-03-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencia relativa (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Una referencia **relativa** se **ajusta al copiar**: al bajar una fila, A1 pasa a ser **A2**.",
+   "No. Excel no convierte nada en **absoluta** por su cuenta: para eso hay que poner el **$**.",
+   "No. Quedarse fija como A1 es lo que haría la referencia **$A$1**, no la relativa.",
+   "No. Copiar una fila hacia abajo no rompe la referencia, así que no hay **error**."
+  ],
+  "ojo": "Para que no cambie, se fija con $ (por ejemplo $A$1). Se alterna con F4."
+ },
+ "x-of-02-015": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencia relativa (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Una referencia **relativa** se **ajusta al copiar**: al bajar una fila, A1 pasa a ser **A2**.",
+   "No. Excel no convierte nada en **absoluta** por su cuenta: para eso hay que poner el **$**.",
+   "No. Quedarse fija como A1 es lo que haría la referencia **$A$1**, no la relativa.",
+   "No. Copiar una fila hacia abajo no rompe la referencia, así que no hay **error**."
+  ],
+  "ojo": "Para que no cambie, se fija con $ (por ejemplo $A$1). Se alterna con F4."
  }
 }

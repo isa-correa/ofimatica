@@ -1,0 +1,263 @@
+{
+ "w-re-04-007": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4 grupo Estilos (pág. 40)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los estilos no **agrupan** párrafos según su formato.",
+   "No. Para ordenar existe el botón **Ordenar**, que ordena por texto, número o fecha.",
+   "Es esta. Un **estilo** es un conjunto de formatos que aplicas de golpe.",
+   "No. Para eso está **Borrar todo el formato**."
+  ]
+ },
+ "w-re-04-008": {
+  "bloque": "word-diseno",
+  "precepto": "Tema 4 · 4.4.1 Formato del documento (pág. 66)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Espaciado entre párrafos** está en **Diseño > Formato del documento** y afecta a todo el documento.",
+   "No. En **Disposición** cambias el espaciado antes y después del párrafo seleccionado.",
+   "No. En **Inicio** el botón de interlineado actúa sobre los párrafos seleccionados.",
+   "No. **Revisar** es para ortografía, comentarios y cambios."
+  ],
+  "ojo": "Si afecta a todo el documento, piensa en Diseño. Si afecta a lo seleccionado, en Inicio o Disposición."
+ },
+ "w-re-04-009": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 3. Opciones de Word, mini barra de herramientas (pág. 5)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No existe una pestaña auxiliar “Formato de párrafo”.",
+   "Es esta. Al seleccionar aparece la **mini barra de herramientas**, con las opciones de formato más usadas.",
+   "No. El **panel de navegación** se abre con su casilla o con CTRL + B.",
+   "No. El **panel de estilos** se abre con el iniciador del grupo Estilos."
+  ]
+ },
+ "w-re-04-010": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4 grupo Estilos (pág. 40)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Título 1** es para encabezados y hay que aplicarlo.",
+   "Es esta. Un documento nuevo usa el estilo **Normal**.",
+   "No. **Párrafo** no es el estilo por defecto: es un tipo de estilo.",
+   "No. Los estilos de **subtítulo** solo se usan si los aplicas."
+  ]
+ },
+ "w-re-04-011": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.5 Búsqueda avanzada (pág. 46)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. En Búsqueda avanzada las coincidencias se muestran **de una en una**.",
+   "Es esta. En el cuadro Buscar pulsas **Resaltado de lectura > Resaltar todo**.",
+   "No. El botón que resalta no se llama “Buscar todo”.",
+   "No. Sí es posible, con Resaltado de lectura."
+  ]
+ },
+ "w-re-04-012": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Encabezado y pie de página (pág. 62)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El doble clic hay que darlo **arriba o abajo**, no en los márgenes laterales.",
+   "No. El comando está en la ficha **Insertar**, no en Inicio.",
+   "Es esta. Vale **doble clic** o **botón secundario** en la zona del encabezado o del pie.",
+   "No. En Opciones de Word no hay un comando para editar el encabezado."
+  ]
+ },
+ "w-re-04-013": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7 Ficha Correspondencia (pág. 85)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Cartas** sí es un tipo de documento disponible.",
+   "Es esta. Un **libro de Excel** no es un tipo de documento a generar: Excel sirve como origen de datos.",
+   "No. **Mensajes de correo** sí están disponibles.",
+   "No. **Etiquetas** sí están disponibles."
+  ],
+  "ojo": "Pide el que NO está."
+ },
+ "w-re-04-014": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Comentarios (pág. 61)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. Para resaltar está el **Color de resaltado de texto**.",
+   "No. Identificar una posición es lo que hace un **marcador**.",
+   "No. Enlazar a una web es un **hipervínculo**.",
+   "Es esta. Un **comentario** añade una anotación sobre una parte del documento sin modificarla."
+  ]
+ },
+ "w-re-04-015": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2 Ficha Inicio (págs. 24 a 49)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **Fuente** es un grupo de Inicio.",
+   "No. **Portapapeles** es un grupo de Inicio.",
+   "Es esta. **Referencias** es una **ficha**, no un grupo de Inicio.",
+   "No. **Estilos** es un grupo de Inicio."
+  ]
+ },
+ "w-re-04-016": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 Proteger documento (págs. 12 y 13)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Cifrar con contraseña** sí está.",
+   "No. **Restringir edición** sí está.",
+   "No. **Marcar como final** sí está.",
+   "Es esta. **Convertir a PDF** no es una opción de protección: se hace desde Exportar o Guardar como."
+  ],
+  "ojo": "Pide la que NO está en Proteger documento."
+ },
+ "w-re-04-017": {
+  "bloque": "word-disposicion",
+  "precepto": "Tema 4 · 4.5.1 Saltos de sección (pág. 76)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es **Página impar**.",
+   "No. Eso es **Página siguiente**.",
+   "Es esta. El salto **Continua** crea la sección nueva **en la misma página**.",
+   "No. Eso es **Página par**."
+  ]
+ },
+ "w-re-04-018": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7 Ficha Correspondencia (pág. 85)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Une un **documento principal** con un **origen de datos** para crear cartas, etiquetas o sobres personalizados.",
+   "No. No tiene nada que ver con combinar imágenes.",
+   "No. Eso es protección y firma del documento.",
+   "No. No convierte documentos en PDF."
+  ]
+ },
+ "w-re-04-019": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 1)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. En Word en español, **CTRL + L** abre Buscar y reemplazar en la pestaña **Reemplazar**.",
+   "No. Alinear a la izquierda es **CTRL + Q**.",
+   "No. El panel de navegación se abre con **CTRL + B**.",
+   "No. Seleccionar todo es **CTRL + E**."
+  ]
+ },
+ "w-re-04-020": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 1)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **CTRL + J** justifica.",
+   "No. **CTRL + E** selecciona todo el documento.",
+   "Es esta. **CTRL + Q** alinea a la izquierda.",
+   "No. **CTRL + T** aplica la alineación centrada."
+  ],
+  "ojo": "Q izquierda, T centrar, D derecha, J justificar."
+ },
+ "w-vf-01-001": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 3. Personalizar cinta de opciones (pág. 7)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Es verdad: no puedes colorear solo la cinta. Se cambia el **tema de Office**, que afecta a todo el programa.",
+   "No. La afirmación es cierta: no hay ninguna opción para cambiar solo el color de la cinta o sus iconos."
+  ]
+ },
+ "w-vf-01-002": {
+  "bloque": "word-entorno",
+  "precepto": "Tema 4 · 4. Barra de herramientas de acceso rápido (pág. 10)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La última frase falla: la barra **sí se puede mover** (debajo de la cinta) **y ocultar**.",
+   "Es esta. Es falsa porque dice que no se puede cambiar de posición ni ocultar, y sí se puede."
+  ]
+ },
+ "w-vf-01-003": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1 Proteger documento (pág. 13)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Agregar una firma digital** añade la firma del autor y garantiza **autenticidad e integridad**.",
+   "No. La afirmación es correcta: está dentro de Archivo > Información > Proteger documento."
+  ]
+ },
+ "w-vf-01-004": {
+  "bloque": "word-archivo",
+  "precepto": "Tema 4 · 4.1.1 Autoguardado (pág. 21)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **Autoguardado** viene activado con archivos en **OneDrive** y desactivado en el disco local.",
+   "No. La afirmación es correcta: en un archivo local el Autoguardado aparece desactivado."
+  ]
+ },
+ "w-vf-01-005": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.2 grupo Fuente (pág. 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La fuente por defecto es **Aptos** (no Times New Roman) y la lista va de **8 a 72** (no desde 1).",
+   "Es esta. Es falsa: la fuente es **Aptos 12** y la lista desplegable empieza en 8."
+  ],
+  "ojo": "El rango que admite Word va de 1 a 1638 puntos, pero la lista solo ofrece de 8 a 72."
+ },
+ "w-vf-01-006": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Tablas, Dividir tabla (pág. 52)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La fila seleccionada no se queda en la primera tabla.",
+   "Es esta. Es falsa: la fila seleccionada pasa a ser la **primera de la nueva tabla**."
+  ]
+ },
+ "w-vf-01-007": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Vínculos, marcador (pág. 61)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El nombre de un marcador **empieza por letra**, admite números y **no admite espacios**.",
+   "No. La afirmación es correcta: así lo exigen los marcadores."
+  ]
+ },
+ "w-vf-01-008": {
+  "bloque": "word-diseno",
+  "precepto": "Tema 4 · 4.4.1 Temas (pág. 66)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Un **tema** es un conjunto de **colores, fuentes y efectos**, y el predeterminado es **Office**.",
+   "No. La afirmación es correcta."
+  ],
+  "revisar": "La afirmación incluye “conjuntos de estilos” entre los elementos afectados. Los apuntes dicen que cada conjunto de estilos va asociado a un tema."
+ },
+ "w-vf-01-009": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4.6 Inspector de estilo (pág. 45)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El inspector no lista todos los estilos disponibles.",
+   "Es esta. Es falsa: el **Inspector de estilo** muestra qué estilos y formatos están **aplicados** en cada parte del documento, y permite borrarlos."
+  ],
+  "ojo": "La lista de estilos predefinidos y propios está en el Panel de estilos."
+ },
+ "w-vf-01-010": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.3 Interlineado (pág. 35)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. No existe el interlineado **máximo**.",
+   "Es esta. Es falsa: los 6 son **sencillo, 1,5 líneas, doble, mínimo, exacto y múltiple**."
+  ],
+  "ojo": "Te cambian “exacto” por “máximo”."
+ },
+ "w-vf-02-001": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9.3 Panel de navegación (págs. 96 y 97)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El panel tiene las pestañas **Títulos, Páginas y Resultados**.",
+   "No. La afirmación es correcta: esas son sus tres formas de moverte."
+  ]
+ }
+}

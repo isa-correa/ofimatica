@@ -1,0 +1,285 @@
+{
+ "w-of-07-001": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 Ficha Insertar, grupo Ilustraciones (pág. 56)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Insertar vínculo** crea un enlace a una web, un archivo o un lugar del documento. No hace ninguna foto de la pantalla.",
+   "Es esta. En **Insertar > Ilustraciones > Captura de pantalla** tienes **Recorte de pantalla**, que te deja marcar un trozo de la pantalla y lo pega en el documento.",
+   "No. Un **gráfico** representa datos numéricos que se editan en una hoja asociada, no captura lo que ves en pantalla.",
+   "No. **Marcar entrada** sirve para señalar los términos que luego saldrán en un índice (ficha Referencias)."
+  ]
+ },
+ "w-of-07-002": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 Ficha Insertar, Modelos 3D (pág. 56)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. A un modelo 3D no le puedes cambiar la **saturación ni el tono**: esos ajustes de color son propios de las imágenes.",
+   "No. Sí se puede: desde las opciones de formato del objeto puedes poner un **relleno** de fondo al modelo.",
+   "No. Sí se puede: **girar** el modelo en cualquier dirección es justo lo característico de un 3D.",
+   "No. Sí se puede: como cualquier objeto, puedes **cambiar su tamaño**."
+  ],
+  "ojo": "Pide lo que NO se puede hacer."
+ },
+ "w-of-07-003": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Comentarios (pág. 61) y 4.8 (pág. 90)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. La ficha **Diseño** tiene temas, formato del documento y fondo de página. No hay comentarios.",
+   "Es esta. Se puede insertar desde **Insertar > Comentario** (y también desde Revisar > Nuevo comentario).",
+   "No. En **Inicio** no está el comando para crear un comentario nuevo: está en Insertar y en Revisar.",
+   "No. La ficha **Vista** sirve para cambiar cómo ves el documento, no para comentar."
+  ]
+ },
+ "w-of-07-004": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Encabezado y pie de página (pág. 62)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Haces **doble clic en el encabezado** y en la ficha auxiliar marcas **Primera página diferente**: así la primera lleva su propio encabezado.",
+   "No. No hace falta ninguna portada: basta con la casilla **Primera página diferente**.",
+   "No. Sí es posible, con la opción **Primera página diferente**.",
+   "No. Las **fórmulas** y ecuaciones no sirven para controlar encabezados. Esta opción no tiene sentido."
+  ]
+ },
+ "w-of-07-005": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Ilustraciones, gráficos (pág. 57)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Los **iconos** son dibujos sencillos organizados por categorías, sin datos detrás.",
+   "Es esta. **Gráfico** incluye el tipo de superficie y trae una **hoja de cálculo asociada** donde editas los datos.",
+   "No. Las **formas** son rectángulos, flechas o círculos: no representan datos.",
+   "No. **SmartArt** representa procesos, jerarquías o relaciones con texto, no series de datos numéricos."
+  ],
+  "ojo": "No confundas gráfico (datos numéricos) con gráfico SmartArt (ideas y esquemas)."
+ },
+ "w-of-07-006": {
+  "bloque": "word-vista",
+  "precepto": "Tema 4 · 4.9 Ficha Vista, grupo Ventana (pág. 97) y 4.3 grupo Vínculos (págs. 60 y 61)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **Dividir** (Vista > Ventana) parte la ventana en dos zonas para ver dos partes del documento. No usa hipervínculos.",
+   "No. La **referencia cruzada** puede insertarse como enlace que te lleva al elemento citado.",
+   "No. Un **marcador** pone nombre a un lugar al que se puede enlazar con un vínculo.",
+   "No. El **vínculo** es el propio hipervínculo."
+  ],
+  "ojo": "Pide la que NO usa hipervínculos."
+ },
+ "w-of-07-007": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 2)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **CTRL + MAYÚS + K** no es el atajo del hipervínculo.",
+   "No. **ALT + K** abre la ficha Referencias.",
+   "No. **ALT + Q** lleva al cuadro de búsqueda de ayuda y herramientas.",
+   "Es esta. **CTRL + ALT + K** abre la ventana para insertar un hipervínculo."
+  ],
+  "ojo": "CTRL + K a secas es cursiva en Word en español."
+ },
+ "w-of-07-008": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupos Texto y Símbolos (págs. 63 a 65)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Los **elementos rápidos** guardan contenido reutilizable que tú creas o eliges (autotexto, campos).",
+   "No. El **marcador** da nombre a una posición del documento.",
+   "Es esta. **Insertar > Símbolos > Símbolo** permite meter caracteres que no están en el teclado, como © o ®.",
+   "No. **WordArt** convierte texto en un objeto con efectos llamativos."
+  ]
+ },
+ "w-of-07-009": {
+  "bloque": "word-diseno",
+  "precepto": "Tema 4 · 4.4 Ficha Diseño, grupo Fondo de página (pág. 67)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La **marca de agua** es un texto o una imagen que se coloca **detrás del contenido**, normalmente atenuada.",
+   "No. Un **cuadro de texto** coloca texto en una zona concreta, no funciona como fondo del documento.",
+   "No. **SmartArt** sirve para esquemas de procesos o jerarquías.",
+   "No. Una **imagen prediseñada** es un dibujo que se inserta en el contenido, no el fondo."
+  ]
+ },
+ "w-of-07-010": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Vínculos, referencia cruzada (pág. 61)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Es verdad que se aplican a **tablas**, pero no solo a ellas, así que falta información.",
+   "Es esta. Una referencia cruzada puede apuntar a **tablas, textos** (títulos, marcadores) e **ilustraciones**, entre otros.",
+   "No. Es verdad que valen para **textos**, pero no solo.",
+   "No. Es verdad que valen para **ilustraciones**, pero no solo."
+  ],
+  "ojo": "Cuando varias opciones son ciertas, marca la que las reúne."
+ },
+ "w-of-07-011": {
+  "bloque": "word-diseno",
+  "precepto": "Tema 4 · 4.4.2 grupo Fondo de página (pág. 67)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. En **Insertar** están las imágenes, las formas o el encabezado, pero no la marca de agua.",
+   "No. **Inicio** tiene portapapeles, fuente, párrafo, estilos y edición.",
+   "Es esta. Está en **Diseño > Fondo de página**, junto a Color de página y Bordes de página.",
+   "No. **Vista** controla cómo se ve el documento en pantalla."
+  ]
+ },
+ "w-of-07-012": {
+  "bloque": "word-insertar",
+  "precepto": "Tema 4 · 4.3 grupo Ilustraciones, texto alternativo (pág. 56)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Usar colores **sin contraste** empeora la lectura: es lo contrario de la accesibilidad.",
+   "Es esta. El **texto alternativo** describe la imagen y permite que los lectores de pantalla la expliquen.",
+   "No. Una **URL completa** se lee mal con lector de pantalla. Es mejor un texto de enlace descriptivo.",
+   "No. Las tablas usadas solo para **maquetar** dificultan la lectura. Se usan para datos."
+  ]
+ },
+ "w-of-08-001": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.5 grupo Seguimiento (pág. 92)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Con **Control de cambios**, lo eliminado no desaparece: queda **tachado en rojo**.",
+   "No. Una **referencia cruzada** se ve como texto normal o como enlace, no tachada.",
+   "No. Un **comentario** aparece en un globo lateral o en el panel, sin tachar el texto.",
+   "No. Un **hipervínculo** se ve azul y subrayado (morado si ya se ha visitado)."
+  ]
+ },
+ "w-of-08-002": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4 grupo Estilos (pág. 40) y 4.6.1 (pág. 81)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Los **estilos** aplican formatos preestablecidos y los estilos de título son los que Word usa para crear la **tabla de contenido**.",
+   "No. Cambiar el **tamaño de letra** solo cambia el aspecto: Word no lo reconoce como título.",
+   "No. El **espaciado** separa líneas o párrafos, no crea niveles.",
+   "No. El **tipo de fuente** cambia la letra, pero no sirve para generar la tabla de contenido."
+  ]
+ },
+ "w-of-08-003": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 2)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **ALT + <** no es el atajo para reducir la fuente.",
+   "No. **ALT + guion** no reduce el tamaño de la fuente.",
+   "No. **CTRL + guion** no reduce la letra. El signo menos con CTRL y MAYÚS sirve para el subíndice.",
+   "Es esta. **CTRL + <** disminuye el tamaño de la fuente (y CTRL + > lo aumenta)."
+  ]
+ },
+ "w-of-08-004": {
+  "bloque": "word-correspondencia",
+  "precepto": "Tema 4 · 4.7 Ficha Correspondencia (págs. 85 a 87)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No hay que escribirlo cada vez: Word puede **guardar tu dirección** y ponerla sola como remite.",
+   "No. Sí hay una función: al crear un sobre existe un apartado específico para el **remite**.",
+   "Es esta. Se guarda en **Archivo > Opciones > Avanzadas**, en el apartado de dirección postal, y Word la reutiliza en los sobres.",
+   "No. No hace falta **Access**: la dirección se guarda en las propias opciones de Word."
+  ],
+  "revisar": "Los apuntes no tratan el remite. Explicación basada en el funcionamiento de Word 365."
+ },
+ "w-of-08-005": {
+  "bloque": "word-inicio",
+  "precepto": "Tema 4 · 4.2.4 grupo Estilos (pág. 40) y 4.6.1 (pág. 81)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. El **espaciado** solo separa texto: no genera niveles para la tabla de contenido.",
+   "Es esta. Con los **estilos** das formato de golpe y los estilos Título 1, Título 2 alimentan la **tabla de contenido**.",
+   "No. El **tamaño de letra** cambia el aspecto, pero Word no lo trata como un título.",
+   "No. El **tipo de fuente** tampoco crea estructura en el documento."
+  ]
+ },
+ "w-of-08-006": {
+  "bloque": "word-referencias",
+  "precepto": "Tema 4 · 4.6.4 Índice (págs. 84 y 85)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Referencia indexada** no es el nombre de ningún comando de Word.",
+   "Es esta. El **índice** reúne términos y temas con las **páginas** donde aparecen (Referencias > Insertar índice).",
+   "No. La **nota al final** añade una aclaración al final del documento, no lista términos.",
+   "No. Los **elementos rápidos** son contenido reutilizable que insertas a mano."
+  ],
+  "ojo": "La tabla de contenido recoge títulos. El índice recoge términos concretos."
+ },
+ "w-of-08-007": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.1 grupo Revisión, Editor (pág. 88)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Crear contenido con la voz es **Dictar** (Inicio > Voz).",
+   "No. Los antónimos y sinónimos salen en **Sinónimos**, no es la función principal de Editor.",
+   "Es esta. **Editor** revisa ortografía y gramática y da sugerencias de estilo y claridad (F7).",
+   "No. Dejar ver solo el texto es cosa de las **vistas**, como Concentración o Borrador."
+  ]
+ },
+ "w-of-08-008": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.2 Leer en voz alta (pág. 90)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Word no tiene **monitor de batería**: eso es del sistema operativo.",
+   "No. Word no incluye un **grabador de vídeo**.",
+   "Es esta. **Leer en voz alta** reproduce el texto con voz y lo va resaltando.",
+   "No. La **línea de comandos** es una herramienta de Windows, no de Word."
+  ]
+ },
+ "w-of-08-009": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8 Ficha Revisar (pág. 88)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Ayuda** sirve para soporte y formación sobre Word.",
+   "No. **Referencias** trata tablas de contenido, notas, citas e índices.",
+   "No. **Correspondencia** es para combinar correspondencia, sobres y etiquetas.",
+   "Es esta. Está en **Revisar > Idioma > Traducir**."
+  ]
+ },
+ "w-of-08-010": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 1)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **MAYÚS + F3** alterna entre primera en mayúscula, todo mayúsculas y todo minúsculas.",
+   "No. **MAYÚS + F1** abre el panel “Mostrar formato”.",
+   "No. **MAYÚS + F2** no cambia mayúsculas y minúsculas.",
+   "No. **MAYÚS + F4** no es el atajo de las mayúsculas."
+  ]
+ },
+ "w-of-08-011": {
+  "bloque": "word-revisar",
+  "precepto": "Tema 4 · 4.8.5 grupo Seguimiento (pág. 92)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. El **control de cambios** registra lo que se modifica para que puedas verlo y decidir si lo aceptas.",
+   "No. No tiene nada que ver con el **antivirus**.",
+   "No. La lista de cambios es el **Panel de revisiones**, una opción aparte.",
+   "No. Elegir qué tipo de revisión se ve es **Mostrar marcado**."
+  ]
+ },
+ "w-of-08-012": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word (pág. 2)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **CTRL + ALT + C** copia el formato.",
+   "No. **CTRL + ALT + A** no inserta una nota al pie.",
+   "Es esta. **CTRL + ALT + O** inserta una **nota al pie** (la de nota al final es CTRL + ALT + L).",
+   "No. **CTRL + ALT + W** no es el atajo de las notas."
+  ]
+ },
+ "w-of-08-013": {
+  "bloque": "word-atajos",
+  "precepto": "Atajos de teclado Word, selección con ratón (pág. 3)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **F12** abre la ventana Guardar como.",
+   "Es esta. **Doble clic en el margen izquierdo**, a la altura del párrafo, lo selecciona entero (también vale un triple clic dentro).",
+   "No. Esa combinación no es el atajo para seleccionar un párrafo.",
+   "No. En **Revisar** no hay ningún botón para seleccionar párrafos."
+  ],
+  "ojo": "En el margen izquierdo: un clic selecciona la línea y dos clics el párrafo."
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "x-au-03-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.3 Referencia 3D (pág. 17)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. La referencia **3D** apunta a la misma celda o rango en **varias hojas** del libro, como Hoja1:Hoja3!G5.",
+   "No. La **relativa** cambia al copiar la fórmula, no abarca varias hojas.",
+   "No. La **absoluta** ($A$1) queda fija al copiar.",
+   "No. La **mixta** fija solo la fila o solo la columna."
+  ]
+ },
+ "x-au-03-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La columna de B$3 **sí cambia**, porque solo la fila lleva el $.",
+   "No. De A2 a F5 se avanzan **5 columnas**, no una.",
+   "No. Eso sería dejar la fórmula igual, y las partes sin $ cambian.",
+   "Es esta. Te mueves 5 columnas y 3 filas: B$3 pasa a **G$3** (fila fija) y F7 a **K10**."
+  ],
+  "ojo": "Cuenta primero cuánto te has movido (columnas y filas) y aplica eso solo a lo que no tenga $."
+ },
+ "x-au-03-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. **#¡NUM!** aparece cuando una función recibe un **valor numérico no válido**, como la raíz de un número negativo.",
+   "No. Dividir entre cero da **#¡DIV/0!**.",
+   "No. Un nombre mal escrito da **#¿NOMBRE?**.",
+   "No. Un valor que no se encuentra da **#N/D**."
+  ]
+ },
+ "x-au-03-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Al eliminar la columna D, la referencia D9 deja de existir y sale **#¡REF!**.",
+   "No. **#N/D** es para valores no disponibles o no encontrados.",
+   "No. **#¡NUM!** es para números no válidos en una función.",
+   "No. **#¿NOMBRE?** es para nombres que Excel no reconoce."
+  ]
+ },
+ "x-au-03-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El formato de la celda no produce **#CALC!**.",
+   "No. No reconocer una función es **#¿NOMBRE?**.",
+   "Es esta. **#CALC!** sale cuando el **motor de cálculo** no puede dar un resultado y no hay un error más preciso. Suele darse con matrices dinámicas.",
+   "No. Buscar un dato que no existe da **#N/D**."
+  ]
+ },
+ "x-au-03-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. $A$1 es **absoluta**, B1 **relativa** y C$1 **mixta** (fila fija).",
+   "No. C$1 no es absoluta: le falta el $ delante de la C.",
+   "No. El orden de las dos primeras está al revés.",
+   "No. Hay símbolos $, así que no son todas relativas."
+  ]
+ },
+ "x-au-03-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencia absoluta (pág. 15)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Eso es una referencia **relativa**.",
+   "No. Fijar solo la fila es una referencia **mixta**.",
+   "Es esta. La **absoluta** ($A$1) no cambia al copiar ni al arrastrar.",
+   "No. Se usa en cualquier fórmula, no solo en las lógicas."
+  ]
+ },
+ "x-au-03-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. Dividir entre cero da **#¡DIV/0!**.",
+   "No. Un texto donde se espera un número da **#¡VALOR!**.",
+   "Es esta. **#¡REF!** significa que la referencia ya no es válida, por ejemplo porque **se ha eliminado** la celda.",
+   "No. Sin el signo =, Excel lo trata como texto y no muestra error."
+  ]
+ },
+ "x-au-03-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencia mixta (pág. 15)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **$A$1** es absoluta: fija columna y fila.",
+   "No. **A$1** fija la fila.",
+   "Es esta. **$A1** tiene el $ delante de la letra: la **columna** queda fija.",
+   "No. **A1** es relativa: no tiene ningún $."
+  ],
+  "ojo": "El $ fija lo que tiene justo detrás."
+ },
+ "x-au-03-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.3 Referencia 3D (pág. 17)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. La **relativa** describe cómo cambia al copiar.",
+   "No. La **externa** apunta a **otro libro**.",
+   "Es esta. La **3D** opera sobre la misma celda o rango en **varias hojas** del libro.",
+   "No. La **mixta** fija fila o columna."
+  ]
+ },
+ "x-au-03-011": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **#¡REF!** es una referencia no válida.",
+   "No. **#¡NULO!** es una intersección de rangos sin celdas en común.",
+   "Es esta. Dividir entre cero o entre una celda vacía da **#¡DIV/0!**.",
+   "No. **#¡NUM!** es un número no válido en una función."
+  ]
+ },
+ "x-au-04-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. **A1** es una referencia relativa.",
+   "No. **$A$1** es absoluta.",
+   "Es esta. **A$1** es mixta con la **fila** fija.",
+   "No. **$A1** es mixta con la columna fija."
+  ]
+ },
+ "x-au-04-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **A1** es una referencia relativa.",
+   "Es esta. **$A$1** lleva $ en columna y en fila: es **absoluta**.",
+   "No. **A$1** es mixta (fija la fila).",
+   "No. **$A1** es mixta (fija la columna)."
+  ]
+ },
+ "x-au-04-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3.3 Referencia 3D (pág. 17)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. **Hoja1!** es el comienzo de una referencia a una sola hoja, sin celda.",
+   "No. **[Libro1]Hoja2!** apunta a otro libro: es externa.",
+   "No. **Hoja1!A1** es una referencia a otra hoja, solo una.",
+   "Es esta. **Hoja1:Hoja2!A1** abarca la celda A1 de **un grupo de hojas**."
+  ],
+  "ojo": "Los dos puntos entre nombres de hojas delatan la referencia 3D."
+ },
+ "x-au-04-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.1 Fórmulas y funciones (pág. 13)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. El límite de anidamiento no es 9.",
+   "No. El límite de anidamiento no es 32.",
+   "Es esta. Excel permite hasta **64 niveles** de funciones anidadas.",
+   "No. Hay un límite fijo: no depende de la memoria."
+  ]
+ },
+ "x-au-04-005": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Te mueves 2 columnas y 3 filas: $E$8 no cambia y F8 pasa a **H11**.",
+   "No. $E$8 es absoluta: **no se mueve**.",
+   "No. F8 es relativa y tiene que cambiar.",
+   "No. La referencia absoluta no se convierte en la celda de destino."
+  ]
+ },
+ "x-au-04-006": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **######** indica columna estrecha o fecha negativa.",
+   "Es esta. Un argumento u operando incorrecto da **#¡VALOR!**.",
+   "No. **#¡NULO!** es una intersección vacía.",
+   "No. **#¡NUM!** es un número no válido."
+  ]
+ },
+ "x-au-04-007": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. Eso es el error **#¡DIV/0!**.",
+   "Es esta. **#¡VALOR!** indica un **argumento u operando incorrecto**, como sumar un texto.",
+   "No. Los problemas con valores numéricos dan **#¡NUM!**.",
+   "No. Un fallo del motor sin causa clara es **#CALC!**."
+  ]
+ },
+ "x-au-04-008": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Una **intersección** (espacio) de rangos sin celdas en común da **#¡NULO!**.",
+   "No. **#¡REF!** es una referencia no válida.",
+   "No. **#¡VALOR!** es un argumento incorrecto.",
+   "No. **#¡DIV/0!** es la división entre cero."
+  ]
+ },
+ "x-au-04-009": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 3,
+  "justificaciones": [
+   "No. La relativa no lleva ningún $.",
+   "No. La mixta lleva un solo $.",
+   "No. La externa nombra otro libro entre corchetes.",
+   "Es esta. **=$H$10** lleva $ en columna y fila: **absoluta**."
+  ]
+ },
+ "x-au-04-010": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 y 4.3.1 (págs. 15 y 16)",
+  "correcta": 2,
+  "justificaciones": [
+   "No. No es **externa**: no aparece otro libro entre corchetes.",
+   "No. No es relativa: lleva los dos $.",
+   "Es esta. **Hoja2!** apunta a otra hoja y **$A$7** es absoluta.",
+   "No. Ni es externa ni relativa."
+  ]
+ },
+ "x-au-05-001": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.5 Formato número (págs. 25 y 26)",
+  "correcta": 1,
+  "justificaciones": [
+   "No. **Externa** es un tipo de referencia, no un formato.",
+   "Es esta. **General, Número, Fecha, Texto y Personalizada** son categorías de formato de número.",
+   "No. **3D** es un tipo de referencia.",
+   "No. **Número romano** no es una categoría de formato."
+  ]
+ },
+ "x-au-05-002": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.4 Errores (pág. 19)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. B1 vale 0 y no se puede dividir entre cero: **#¡DIV/0!**.",
+   "No. **#¡NUM!** es otro tipo de error numérico.",
+   "No. El resultado no es el dividendo.",
+   "No. Excel no devuelve 0, muestra el error."
+  ]
+ },
+ "x-au-05-003": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 5.2 Alineación, combinar celdas (pág. 23)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. Las cuatro opciones son **Combinar y centrar, Combinar horizontalmente, Combinar celdas y Separar celdas**.",
+   "No. No hay una opción llamada solo “Combinar”, y falta Combinar y centrar.",
+   "No. Falta **Separar celdas**.",
+   "No. Falta **Combinar celdas**."
+  ]
+ },
+ "x-au-05-004": {
+  "bloque": "excel-general",
+  "precepto": "Tema 5 · 4.3 Referencias (pág. 15)",
+  "correcta": 0,
+  "justificaciones": [
+   "Es esta. De B7 a C10 hay 1 columna y 3 filas: E1 pasa a **F4** y D2 a **E5**.",
+   "No. Los desplazamientos están mal calculados.",
+   "No. Las referencias son relativas y cambian al copiar.",
+   "No. Las nuevas referencias no salen de la celda de destino sino del desplazamiento."
+  ]
+ }
+}

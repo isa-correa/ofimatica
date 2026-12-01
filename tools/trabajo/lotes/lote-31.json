@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "x-au-03-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 1,
+   "enunciado": "En Excel, una referencia que hace referencia a la misma celda en varias hojas del mismo libro se denomina:",
+   "opciones": [
+    "3D",
+    "Relativas",
+    "Absolutas",
+    "Mixtas"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 2,
+   "enunciado": "En la celda A2 tenemos la fórmula =B$3+F7. Si copiamos esta fórmula en F5, ¿qué fórmula nos mostrará?",
+   "opciones": [
+    "=B$3+G10",
+    "=C$3+G10",
+    "=B$3+F7",
+    "=G$3+K10"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-03-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 3,
+   "enunciado": "En una celda de Excel, hemos realizado un cálculo, y como resultado hemos obtenido el valor #¡NUM!. ¿Qué implica el mismo?",
+   "opciones": [
+    "Se ha se introducido un valor numérico no válido en una función.",
+    "Se ha dividido entre cero el contenido de una celda.",
+    "El nombre de la función no se ha escrito correctamente.",
+    "Excel no encuentra un valor especificado."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 4,
+   "enunciado": "Hemos introducido la siguiente fórmula en la celda A1 de una hoja Excel \"=F4+A7+D9\" (sin incluir las comillas). Si eliminamos la columna D, ¿qué se mostrará en la celda A1?",
+   "opciones": [
+    "#¡REF!",
+    "#¡N/D",
+    "#¡NUM!",
+    "#¿NOMBRE?"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 5,
+   "enunciado": "¿Qué indica el error #CALC! en Excel 365?",
+   "opciones": [
+    "Error por formato de celda numérico incorrecto",
+    "Error por no reconocer una función o nombre",
+    "Error del motor de cálculo sin causa específica clara",
+    "Error al buscar un dato inexistente"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 6,
+   "enunciado": "La siguiente formula hace referencia a tres celdas $A$1+B1+C$1, en el mismo orden señale que tipo de referencia a celdas son:",
+   "opciones": [
+    "La primera absoluta, la segunda relativa y la tercera mixta.",
+    "La primera absoluta, la segunda relativa y la tercera absoluta.",
+    "La primera relativa, la segunda absoluta y la tercera mixta.",
+    "Todas relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 7,
+   "enunciado": "¿Cuál es la característica principal de una referencia absoluta en Excel?",
+   "opciones": [
+    "Cambia al copiarse o arrastrarse a otra celda",
+    "Solo mantiene fija la fila",
+    "La celda referenciada permanece fija siempre",
+    "Solo se usa para fórmulas lógicas"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 8,
+   "enunciado": "En una celda de una libro de Excel, se ha introducido una fórmula y aparece el siguiente resultado: #REF!, ¿Por qué cree que ha pasado?:",
+   "opciones": [
+    "Es el resultado de una fórmula que divide por cero.",
+    "Tenemos en una celda del rango un argumento de texto donde espera uno numérico.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula.",
+    "Olvidamos añadir el signo = al comienzo de la formula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 9,
+   "enunciado": "¿Cuál de las siguientes referencias representa una referencia mixta con columna fija?",
+   "opciones": [
+    "$A$1",
+    "A$1",
+    "$A1",
+    "A1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 10,
+   "enunciado": "¿Qué tipo de referencia se utiliza para hacer cálculos en la misma celda o rango, pero en varias hojas del libro?",
+   "opciones": [
+    "Relativa",
+    "Externa",
+    "3D",
+    "Mixta"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 11,
+   "enunciado": "¿Cuál de los siguientes errores aparece cuando se intenta dividir un número entre cero?",
+   "opciones": [
+    "#¡REF!",
+    "#¡NULO!",
+    "#¡DIV/0!",
+    "#¡NUM!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 1,
+   "enunciado": "Señale cual de las siguientes opciones es un tipo de referencia Mixta de fila",
+   "opciones": [
+    "A1",
+    "$A$1",
+    "A$1",
+    "$A1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 2,
+   "enunciado": "Señale cuál de las siguientes es un tipo de referencia Absoluta",
+   "opciones": [
+    "A1",
+    "$A$1",
+    "A$1",
+    "$A1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 3,
+   "enunciado": "¿Cuál de las siguientes es una referencia 3D?",
+   "opciones": [
+    "Hoja1!",
+    "[Libro1]Hoja2!",
+    "Hoja1!A1",
+    "Hoja1:Hoja2!A1"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-04-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 4,
+   "enunciado": "Indica cuántas funciones se pueden anidar, como máximo, en Excel:",
+   "opciones": [
+    "9",
+    "32",
+    "64",
+    "Tantas como permita la memoria del sistema."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 5,
+   "enunciado": "El contenido de la celda B7 es: \"=$E$8+F8\" (excluidas comillas). Si copiamos el contenido de la celda B7 en D10, ¿cuál sería la fórmula resultante?",
+   "opciones": [
+    "=$E$8+H11",
+    "=$G$11+H11",
+    "=$E$8+F8",
+    "=$D$10+H11"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-04-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 6,
+   "enunciado": "¿Qué tipo de error muestra Excel 365 si hemos introducido en una función un argumento incorrecto?",
+   "opciones": [
+    "######",
+    "#¡VALOR!",
+    "#¡NULO!",
+    "#¡NUM!"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 7,
+   "enunciado": "En Excel 365, si una función devuelve el error #¡VALOR!, ¿qué significa?",
+   "opciones": [
+    "Se produce cuando dividimos un número entre cero.",
+    "Se produce cuando se introduce un argumento y operando incorrecto.",
+    "Se produce cuando el resultado es un número demasiado grande para que Excel lo calcule.",
+    "Se produce cuando la función no es capaz de devolver un resultado correcto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 8,
+   "enunciado": "Indica qué error mostraría Excel si en una función definimos un operador de intersección, pero los rangos especificados no tienen celdas en común:",
+   "opciones": [
+    "#¡NULO!",
+    "#¡REF!",
+    "#¡VALOR!",
+    "#DIV/0"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-04-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 9,
+   "enunciado": "La celda A1 de una hoja Excel contiene la siguiente referencia =$H$10. Indica qué tipo de referencia es la utilizada.",
+   "opciones": [
+    "Relativa.",
+    "Mixta.",
+    "Externa.",
+    "Absoluta."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-04-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 10,
+   "enunciado": "¿Qué tipo de referencias hay usadas en la expresión =Hoja2!$A$7?",
+   "opciones": [
+    "Externa y absoluta.",
+    "A otra hoja y relativa.",
+    "A otra hoja y absoluta.",
+    "Externa y relativa."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-05-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 1,
+   "enunciado": "En Excel, ¿cuáles de los siguientes son formatos de número?",
+   "opciones": [
+    "General, Número, Fecha, Texto, Externa",
+    "General, Número, Fecha, Texto, Personalizada",
+    "General, Número, Fecha, Texto, 3D",
+    "Número, Fecha, Texto, Personalizada, Numero romano"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 2,
+   "enunciado": "Dada una hoja Excel, cuyo contenido en A1 es 20 y su contenido en B1 es 0, ¿qué resultado obtendríamos en C1 si usamos la fórmula =A1/B1?",
+   "opciones": [
+    "#¡DIV/0!",
+    "#¡NUM!",
+    "20",
+    "0"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 3,
+   "enunciado": "Si desplegamos en botón “Combinar y centrar” de la cinta de opciones de Excel, ¿cuáles son las opciones disponibles?",
+   "opciones": [
+    "Combinar y centrar, combinar celdas, combinar horizontalmente, separar celdas.",
+    "Combinar, combinar celdas, combinar horizontalmente, separar celdas.",
+    "Combinar y centrar, combinar celdas, combinar horizontalmente.",
+    "Combinar y centrar, combinar horizontalmente, separar celdas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 4,
+   "enunciado": "En la celda B7 de una hoja de Excel, tenemos la fórmula =E1+D2. Si copiamos esta misma en la celda C10, ¿qué contendrá la misma?",
+   "opciones": [
+    "=F4+E5",
+    "=F5+E10",
+    "=E1+D2",
+    "=F10+C5"
+   ],
+   "correcta": 0
+  }
+ ]
+}

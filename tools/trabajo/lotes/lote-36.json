@@ -1,0 +1,379 @@
+{
+ "preguntas": [
+  {
+   "id": "x-ex-04-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 5,
+   "enunciado": "Señala cuál de los siguientes NO es un formato de número en Excel 365:",
+   "opciones": [
+    "Decimal",
+    "Número",
+    "Fracción",
+    "Científica"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 6,
+   "enunciado": "¿Cuántos decimales por defecto muestra el formato de número “Fracción” en Excel 365?",
+   "opciones": [
+    "2",
+    "3",
+    "4",
+    "Ninguno"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 7,
+   "enunciado": "En Excel, ¿cuál de las siguientes opciones NO está disponible entre las categorías de número en Excel?",
+   "opciones": [
+    "Contabilidad",
+    "General",
+    "Texto corto",
+    "Especial"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 8,
+   "enunciado": "Señala cuál de las siguientes extensiones de archivo NO es compatible con Excel 365:",
+   "opciones": [
+    ".PPTX",
+    ".CSV",
+    ".PDF",
+    ".ODS"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 9,
+   "enunciado": "En la celda C4 de una hoja Excel, hemos introducido la siguiente fórmula \"=D4+$F$7\" (excluidas comillas). En caso de copiar el contenido de C4 en G6 ¿qué resultado obtendremos?",
+   "opciones": [
+    "=H6+$F$7",
+    "=D4+$F$7",
+    "=G6+H$7$",
+    "=D6+$F$7"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 10,
+   "enunciado": "¿Cuál de las siguientes herramientas, combina las celdas seleccionadas y conserva el contenido de la celda superior izquierda del rango combinado?",
+   "opciones": [
+    "Combinar y centrar.",
+    "Combinar celdas.",
+    "Ajustar texto.",
+    "Separar celdas"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-011",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 11,
+   "enunciado": "Señala qué tecla de función permite intercambiar entre los distintos tipos de referencias en Excel.",
+   "opciones": [
+    "F1",
+    "F2",
+    "F12",
+    "F4"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-012",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 12,
+   "enunciado": "En la celda A3 de una hoja de Excel, encontramos la fórmula \"=D3+E7\" (excluidas comillas). Si cortamos el contenido y lo pegamos en la celda B4 ¿qué resultado obtenemos?",
+   "opciones": [
+    "=D3+E7",
+    "=E4+F8",
+    "#¡REF!",
+    "=E4 + B8"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-013",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 13,
+   "enunciado": "En una hoja de Excel 365, ¿cuántas filas hay disponibles?",
+   "opciones": [
+    "1048576",
+    "16384",
+    "1163384",
+    "Depende de la capacidad del equipo"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-014",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 14,
+   "enunciado": "Hemos introducido en la celda D4 de una hoja Excel la función =POTENCIA(200;48740). Como resultado, nos devuelve el mensaje #¡NUM!. ¿Qué significado tiene?",
+   "opciones": [
+    "La referencia introducida no es válida.",
+    "El número resultante no es válido.",
+    "Se ha utilizado un operador de intersección, sin haber celdas en común.",
+    "Se ha introducido un argumento u operando incorrecto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-015",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 15,
+   "enunciado": "En la celda B4 de una hoja Excel, hemos introducido la siguiente fórmula \"=C7+$D10\" (excluidas comillas). En caso de copiar el contenido de B4 en F10 ¿qué resultado obtendremos?",
+   "opciones": [
+    "=C7+$D10",
+    "=G13+$D16",
+    "=G10+$D7",
+    "=G13+$F16"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 1,
+   "enunciado": "En una hoja de Excel, necesitamos unir varias celdas, y que el contenido se muestre centrado en el área de la misma. ¿Qué herramienta podemos usar?",
+   "opciones": [
+    "a) Unir celdas.",
+    "b) Combinar y centrar.",
+    "c) Combinar celdas.",
+    "d) Unir y centrar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 2,
+   "enunciado": "Si estamos trabajando con Excel 365, ¿qué resultado se obtendrá con la siguiente función “=SUMA(4,7,8,90)”?",
+   "opciones": [
+    "a) 77",
+    "b)Error",
+    "c) 109",
+    "d) 90"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 3,
+   "enunciado": "Si configuramos una celda con formato de número porcentaje, y aparece 7,50%, ¿qué valor hemos introducido con anterioridad?",
+   "opciones": [
+    "a) 0,75",
+    "b) 7,5",
+    "c) 75",
+    "d) 0,075"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 4,
+   "enunciado": "Queremos Introducir números de teléfono en una columna. ¿Qué formato de celda será el más adecuado en Excel 365?",
+   "opciones": [
+    "a) Texto.",
+    "b) Especial.",
+    "c) Número.",
+    "d) General."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 5,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 00,## ¿qué mostrará si introducimos el valor 7,589 en la misma?",
+   "opciones": [
+    "a) 07,580",
+    "b) 7,589",
+    "c) 07,59",
+    "d) 08"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 6,
+   "enunciado": "¿Qué valor devuelve la función =ENTERO(-12,6) en Excel?",
+   "opciones": [
+    "a) 12",
+    "b) -13",
+    "c) -12",
+    "d) 13"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 7,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 0,## ¿qué mostrará si introducimos el valor 0,7 en la misma?",
+   "opciones": [
+    "a) 7",
+    "b) 0,7",
+    "c) 0,70",
+    "d) ,7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 8,
+   "enunciado": "Si hemos configurado el formato personalizado 000.000,00 en una celda de Excel, ¿qué se mostrará si introducimos el valor 65897,689?",
+   "opciones": [
+    "a) 65897,689",
+    "b) 65899",
+    "c) 065.897,69",
+    "d) 065897,69"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 9,
+   "enunciado": "¿Qué valor especificaremos en la tercera sección de un formato personalizado en Excel?",
+   "opciones": [
+    "a) Valores negativos",
+    "b) Valores cero",
+    "c) Valores positivos",
+    "d) Valores de texto"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 10,
+   "enunciado": "La celda F8 de una hoja Excel, contiene el número 7,678554. ¿Qué resultado nos devolverá la función =TRUNCAR(F8;2)?",
+   "opciones": [
+    "a) 7",
+    "b) 7,67",
+    "c) 8",
+    "d) 7,68"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-011",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 11,
+   "enunciado": "En la celda A1 hemos introducido el número 5,29; dicha celda tiene el formato 00,0 ¿Qué mostrará?",
+   "opciones": [
+    "a) 5,29",
+    "b) 5,30",
+    "c) 05,29",
+    "d) 05,3"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-012",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 12,
+   "enunciado": "¿Qué resultado nos devolverá la función =COCIENTE(5;0)?",
+   "opciones": [
+    "a)#¡REF!",
+    "b)0",
+    "c)5",
+    "d)#¡DIV/0!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-013",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 13,
+   "enunciado": "En una celda de Excel hemos configurado el formato personalizado ##.000,00. Señala qué se mostrará en la celda si introducimos el valor 275.",
+   "opciones": [
+    "a) 275",
+    "b) 00.275.00",
+    "c) 275,00",
+    "d) 275,0"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-014",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 14,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: ##,00 ¿qué mostrará si introducimos el valor 2,5 en la misma?",
+   "opciones": [
+    "a) 02,50",
+    "b) 2,5",
+    "c) 2,50",
+    "d) 02,5"
+   ],
+   "correcta": 2
+  }
+ ]
+}
