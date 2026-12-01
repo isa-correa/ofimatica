@@ -1,0 +1,14 @@
+{
+ "x-au-07-008": {
+  "bloque": "excel-general",
+  "precepto": "Excel · Formato de número personalizado, códigos de fecha",
+  "correcta": 0,
+  "justificaciones": [
+   "Es la que da la plantilla. **ddd** muestra el día de la semana abreviado, **mm** el mes con dos cifras y **aaaa** el año completo, así que el diseño “xx-05-2026” es el correcto.",
+   "No. Es la fecha corta, sin aplicar el formato personalizado que pide el enunciado.",
+   "No. Para el día completo harían falta cuatro letras (**dddd**) y para el mes en letra, tres (**mmm**).",
+   "No. Pondría el día del mes en número, y el formato pide **ddd**, que es el día de la semana."
+  ],
+  "revisar": "El 17/05/2026 cae en domingo, así que Excel mostraría “do-05-2026”, que no está entre las opciones. “sá-05-2026” correspondería al 16/05/2026. La opción a) es la única con el diseño correcto."
+ }
+}

@@ -3496,6 +3496,1070 @@
    "correcta": 3
   },
   {
+   "id": "x-au-03-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 1,
+   "enunciado": "En Excel, una referencia que hace referencia a la misma celda en varias hojas del mismo libro se denomina:",
+   "opciones": [
+    "3D",
+    "Relativas",
+    "Absolutas",
+    "Mixtas"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 2,
+   "enunciado": "En la celda A2 tenemos la fórmula =B$3+F7. Si copiamos esta fórmula en F5, ¿qué fórmula nos mostrará?",
+   "opciones": [
+    "=B$3+G10",
+    "=C$3+G10",
+    "=B$3+F7",
+    "=G$3+K10"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-03-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 3,
+   "enunciado": "En una celda de Excel, hemos realizado un cálculo, y como resultado hemos obtenido el valor #¡NUM!. ¿Qué implica el mismo?",
+   "opciones": [
+    "Se ha se introducido un valor numérico no válido en una función.",
+    "Se ha dividido entre cero el contenido de una celda.",
+    "El nombre de la función no se ha escrito correctamente.",
+    "Excel no encuentra un valor especificado."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 4,
+   "enunciado": "Hemos introducido la siguiente fórmula en la celda A1 de una hoja Excel \"=F4+A7+D9\" (sin incluir las comillas). Si eliminamos la columna D, ¿qué se mostrará en la celda A1?",
+   "opciones": [
+    "#¡REF!",
+    "#¡N/D",
+    "#¡NUM!",
+    "#¿NOMBRE?"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 5,
+   "enunciado": "¿Qué indica el error #CALC! en Excel 365?",
+   "opciones": [
+    "Error por formato de celda numérico incorrecto",
+    "Error por no reconocer una función o nombre",
+    "Error del motor de cálculo sin causa específica clara",
+    "Error al buscar un dato inexistente"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 6,
+   "enunciado": "La siguiente formula hace referencia a tres celdas $A$1+B1+C$1, en el mismo orden señale que tipo de referencia a celdas son:",
+   "opciones": [
+    "La primera absoluta, la segunda relativa y la tercera mixta.",
+    "La primera absoluta, la segunda relativa y la tercera absoluta.",
+    "La primera relativa, la segunda absoluta y la tercera mixta.",
+    "Todas relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-03-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 7,
+   "enunciado": "¿Cuál es la característica principal de una referencia absoluta en Excel?",
+   "opciones": [
+    "Cambia al copiarse o arrastrarse a otra celda",
+    "Solo mantiene fija la fila",
+    "La celda referenciada permanece fija siempre",
+    "Solo se usa para fórmulas lógicas"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 8,
+   "enunciado": "En una celda de una libro de Excel, se ha introducido una fórmula y aparece el siguiente resultado: #REF!, ¿Por qué cree que ha pasado?:",
+   "opciones": [
+    "Es el resultado de una fórmula que divide por cero.",
+    "Tenemos en una celda del rango un argumento de texto donde espera uno numérico.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula.",
+    "Olvidamos añadir el signo = al comienzo de la formula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 9,
+   "enunciado": "¿Cuál de las siguientes referencias representa una referencia mixta con columna fija?",
+   "opciones": [
+    "$A$1",
+    "A$1",
+    "$A1",
+    "A1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 10,
+   "enunciado": "¿Qué tipo de referencia se utiliza para hacer cálculos en la misma celda o rango, pero en varias hojas del libro?",
+   "opciones": [
+    "Relativa",
+    "Externa",
+    "3D",
+    "Mixta"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-03-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 3",
+   "n": 11,
+   "enunciado": "¿Cuál de los siguientes errores aparece cuando se intenta dividir un número entre cero?",
+   "opciones": [
+    "#¡REF!",
+    "#¡NULO!",
+    "#¡DIV/0!",
+    "#¡NUM!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 1,
+   "enunciado": "Señale cual de las siguientes opciones es un tipo de referencia Mixta de fila",
+   "opciones": [
+    "A1",
+    "$A$1",
+    "A$1",
+    "$A1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 2,
+   "enunciado": "Señale cuál de las siguientes es un tipo de referencia Absoluta",
+   "opciones": [
+    "A1",
+    "$A$1",
+    "A$1",
+    "$A1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 3,
+   "enunciado": "¿Cuál de las siguientes es una referencia 3D?",
+   "opciones": [
+    "Hoja1!",
+    "[Libro1]Hoja2!",
+    "Hoja1!A1",
+    "Hoja1:Hoja2!A1"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-04-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 4,
+   "enunciado": "Indica cuántas funciones se pueden anidar, como máximo, en Excel:",
+   "opciones": [
+    "9",
+    "32",
+    "64",
+    "Tantas como permita la memoria del sistema."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-04-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 5,
+   "enunciado": "El contenido de la celda B7 es: \"=$E$8+F8\" (excluidas comillas). Si copiamos el contenido de la celda B7 en D10, ¿cuál sería la fórmula resultante?",
+   "opciones": [
+    "=$E$8+H11",
+    "=$G$11+H11",
+    "=$E$8+F8",
+    "=$D$10+H11"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-04-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 6,
+   "enunciado": "¿Qué tipo de error muestra Excel 365 si hemos introducido en una función un argumento incorrecto?",
+   "opciones": [
+    "######",
+    "#¡VALOR!",
+    "#¡NULO!",
+    "#¡NUM!"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 7,
+   "enunciado": "En Excel 365, si una función devuelve el error #¡VALOR!, ¿qué significa?",
+   "opciones": [
+    "Se produce cuando dividimos un número entre cero.",
+    "Se produce cuando se introduce un argumento y operando incorrecto.",
+    "Se produce cuando el resultado es un número demasiado grande para que Excel lo calcule.",
+    "Se produce cuando la función no es capaz de devolver un resultado correcto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-04-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 8,
+   "enunciado": "Indica qué error mostraría Excel si en una función definimos un operador de intersección, pero los rangos especificados no tienen celdas en común:",
+   "opciones": [
+    "#¡NULO!",
+    "#¡REF!",
+    "#¡VALOR!",
+    "#DIV/0"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-04-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 9,
+   "enunciado": "La celda A1 de una hoja Excel contiene la siguiente referencia =$H$10. Indica qué tipo de referencia es la utilizada.",
+   "opciones": [
+    "Relativa.",
+    "Mixta.",
+    "Externa.",
+    "Absoluta."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-04-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 4",
+   "n": 10,
+   "enunciado": "¿Qué tipo de referencias hay usadas en la expresión =Hoja2!$A$7?",
+   "opciones": [
+    "Externa y absoluta.",
+    "A otra hoja y relativa.",
+    "A otra hoja y absoluta.",
+    "Externa y relativa."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-05-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 1,
+   "enunciado": "En Excel, ¿cuáles de los siguientes son formatos de número?",
+   "opciones": [
+    "General, Número, Fecha, Texto, Externa",
+    "General, Número, Fecha, Texto, Personalizada",
+    "General, Número, Fecha, Texto, 3D",
+    "Número, Fecha, Texto, Personalizada, Numero romano"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 2,
+   "enunciado": "Dada una hoja Excel, cuyo contenido en A1 es 20 y su contenido en B1 es 0, ¿qué resultado obtendríamos en C1 si usamos la fórmula =A1/B1?",
+   "opciones": [
+    "#¡DIV/0!",
+    "#¡NUM!",
+    "20",
+    "0"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 3,
+   "enunciado": "Si desplegamos en botón “Combinar y centrar” de la cinta de opciones de Excel, ¿cuáles son las opciones disponibles?",
+   "opciones": [
+    "Combinar y centrar, combinar celdas, combinar horizontalmente, separar celdas.",
+    "Combinar, combinar celdas, combinar horizontalmente, separar celdas.",
+    "Combinar y centrar, combinar celdas, combinar horizontalmente.",
+    "Combinar y centrar, combinar horizontalmente, separar celdas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 4,
+   "enunciado": "En la celda B7 de una hoja de Excel, tenemos la fórmula =E1+D2. Si copiamos esta misma en la celda C10, ¿qué contendrá la misma?",
+   "opciones": [
+    "=F4+E5",
+    "=F5+E10",
+    "=E1+D2",
+    "=F10+C5"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 5,
+   "enunciado": "Encontramos la fórmula =C7+H3 en la celda B14. Copiamos el contenido de la misma en B17. ¿Qué se mostrará en la misma?",
+   "opciones": [
+    "=C7+H7",
+    "=C10+H6",
+    "=C10+H14",
+    "=C7+H10"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 6,
+   "enunciado": "En la celda C1 tenemos la fórmula =C3*E2; si la copiamos en C2, ¿qué obtenemos?",
+   "opciones": [
+    "=C4*E3",
+    "=C2*E2",
+    "=C3*E4",
+    "=C3*E2"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 7,
+   "enunciado": "En el formato número, ¿cuántos decimales se muestran por defecto?",
+   "opciones": [
+    "4",
+    "0",
+    "2",
+    "1"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-05-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 8,
+   "enunciado": "En Excel 365 queremos que el contenido de una celda aparezca inclinado dentro de ella, sin modificar el valor almacenado. ¿Qué opción del grupo Alineación permite realizar esta acción?",
+   "opciones": [
+    "Orientación.",
+    "Ajustar texto.",
+    "Aumentar sangría.",
+    "Combinar y centrar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-05-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 9,
+   "enunciado": "Una celda de Excel 365 contiene un texto cuya longitud supera el ancho de la columna. Activamos la opción «Ajustar texto». ¿Qué efecto tendrá sobre el contenido?",
+   "opciones": [
+    "Reducirá automáticamente el tamaño de la fuente hasta que todo el texto pueda mostrarse en una sola línea.",
+    "Distribuirá el contenido en varias líneas dentro de la misma celda, adaptando su visualización al ancho disponible.",
+    "Ampliará automáticamente el ancho de la columna hasta mostrar todo el contenido en una única línea.",
+    "Dividirá el contenido entre varias celdas consecutivas de la misma columna."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-05-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 5",
+   "n": 10,
+   "enunciado": "En una celda de Excel 365 se introduce el valor 0,758 con formato General. Posteriormente se aplica el formato Porcentaje y se configura la visualización sin decimales. ¿Qué valor se mostrará en la celda?",
+   "opciones": [
+    "0,76 %.",
+    "75 %.",
+    "76 %.",
+    "758 %."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-06-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 1,
+   "enunciado": "La orientación del texto puede modificarse desde el cuadro formato celdas. ¿En qué pestaña de dicho cuadro se encuentra esta opción?",
+   "opciones": [
+    "Relleno",
+    "Fuente",
+    "Alineación",
+    "Número"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-06-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 2,
+   "enunciado": "¿Cuál de los siguientes formatos de número no deja configurar el aspecto de los números negativos?",
+   "opciones": [
+    "Moneda",
+    "Contabilidad",
+    "Número",
+    "Ningún formato de número permite configurar el aspecto de los números negativos"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-06-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 3,
+   "enunciado": "¿Desde qué grupo de la ficha inicio podemos configurar algunos aspectos del formato número?",
+   "opciones": [
+    "Alineación",
+    "Fuente",
+    "Estilos",
+    "Número"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 4,
+   "enunciado": "¿Cuántas posiciones decimales muestra por defecto el formato porcentaje?",
+   "opciones": [
+    "1",
+    "2",
+    "3"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-06-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 5,
+   "enunciado": "¿Qué herramienta de control de texto, disminuye el tamaño del mismo para que quepa en su totalidad en una celda?",
+   "opciones": [
+    "Reducir hasta ajustar",
+    "Ajustar texto",
+    "Contexto",
+    "Combinar"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-06-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 6,
+   "enunciado": "¿Cuál de los siguientes formatos de número utilizaríamos si queremos introducir un número de teléfono?",
+   "opciones": [
+    "Especial",
+    "General",
+    "Personalizado",
+    "Número"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-06-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 7,
+   "enunciado": "En Excel 365, si queremos que el contenido de una celda se muestre en vertical, lo configuramos desde:",
+   "opciones": [
+    "Ficha “Disposición de página”, botón “Orientación”",
+    "Ficha “Inicio”, botón “Orientación”",
+    "Cuadro “Formato Celdas”, pestaña “Alineación”",
+    "B y C son correctas"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 8,
+   "enunciado": "El formato de número “General”…",
+   "opciones": [
+    "Contienen números que representan fechas y horas como valores de fecha",
+    "Hacen un seguimiento de valores de listas y de bases de datos",
+    "Tratan como texto el valor introducido, incluso cuando se encuentre un número en una celda",
+    "No tiene un formato de específico de número"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 9,
+   "enunciado": "En el formato de celdas de Excel, ¿cuántas posiciones decimales por defecto muestra el formato “Hora”?",
+   "opciones": [
+    "Uno.",
+    "Dos.",
+    "Cuatro.",
+    "Ninguno."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-06-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 6",
+   "n": 10,
+   "enunciado": "Indica la afirmación incorrecta acerca del formato alineación de celdas de Excel 365:",
+   "opciones": [
+    "La alineación horizontal de una celda, alinea el contenido respecto a los bordes izquierdo y derecho de la misma. Hay 8 tipos de alineación horizontal.",
+    "El comando “Orientación” permite cambiar la orientación del texto, de forma manual o introduciendo el grado de inclinación en el cuadro de texto habilitado para ello.",
+    "Los subrayados “Simple” y “Doble” subrayan el contenido de la celda. Los subrayados “Simple contabilidad” y “Doble contabilidad”, subrayan la celda completa.",
+    "Si activamos el comando “Ajustar texto”, en el caso de que el texto introducido no quepa en la celda, ajusta el tamaño de la fuente, reduciéndola hasta que pueda mostrarse en la misma."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 1,
+   "enunciado": "Señala cuál de las siguientes funciones pertenece a la categoría MATEMÁTICAS Y TRIGONOMÉTRICAS:",
+   "opciones": [
+    "a) =SUMAR.SI",
+    "b) =MAX",
+    "c) =VALOR",
+    "d) =PROMEDIO"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 2,
+   "enunciado": "¿A qué categoría de funciones pertenece la función =POTENCIA?",
+   "opciones": [
+    "a) Financieras",
+    "b) Lógicas",
+    "c) Estadísticas",
+    "d) Matemáticas y trigonométricas"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 3,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"30/05/2026\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"aa-m-dd\". ¿Qué se visualizará en la celda?",
+   "opciones": [
+    "a) 2026-mayo-30",
+    "b) 2026-5-30",
+    "c) 26-5-30",
+    "d) 30-may-26"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 4,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #.000,## ¿qué mostrará si introducimos el valor 85,789 en la misma?",
+   "opciones": [
+    "a) 0.085,789",
+    "b) 0.085,79",
+    "c) 085,79",
+    "d) 85,79"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 5,
+   "enunciado": "Señala qué sintaxis de las funciones enumeradas a continuación es INCORRECTA:",
+   "opciones": [
+    "a) =RESIDUO(numerador; denominador)",
+    "b) =POTENCIA(número; potencia)",
+    "c) =COCIENTE(denominador ; numerador)",
+    "d) =ENTERO(número)"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 6,
+   "enunciado": "En una celda de Excel hemos introducido el valor \"0,797\" (excluidas comillas). Indica qué se mostrará en el caso de haber configurado el formato personalizado ###,#",
+   "opciones": [
+    "a) 0,8",
+    "b) 000,8",
+    "c) ,8",
+    "d) 0,79"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 7,
+   "enunciado": "En una celda de Excel, tenemos configurado el siguiente formato personalizado: #.### Hemos introducido el valor \"525,87\" (excluidas comillas). ¿Qué se mostrará en la celda?",
+   "opciones": [
+    "a) 525",
+    "b) 0.526",
+    "c) 526",
+    "d) 525,9"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 8,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"17/05/2026\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"ddd-mm-aaaa\". ¿Qué se visualizará en la celda?",
+   "opciones": [
+    "a) sá-05-2026",
+    "b) 17/05/2026",
+    "c) sábado-may-2026",
+    "d) 17-05-26"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 9,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 0.000,0 ¿qué mostrará si introducimos el valor 508,25 en la misma?",
+   "opciones": [
+    "a) 508,25",
+    "b) 0.508,3",
+    "c) 508,2",
+    "d) 0.508,25"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-07-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 10,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/04/2026\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"aaaa-mmmm\". ¿Qué se visualizará en la celda?",
+   "opciones": [
+    "a) 2026-abril",
+    "b) 01/04/2026",
+    "c) 2026-01- abril",
+    "d) 01-abr-26"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 11,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #.000,00 ¿qué mostrará si introducimos el valor 1597,678 en la misma?",
+   "opciones": [
+    "a) 1.597,68",
+    "b) 1597,678",
+    "c) 1597,67",
+    "d) 1.597,678"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-07-012",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 12,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: #,## ¿qué mostrará si introducimos el valor 0,1 en la misma?",
+   "opciones": [
+    "a) 1",
+    "b) 0,1",
+    "c) ,1",
+    "d) 0,10"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-013",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 13,
+   "enunciado": "En Excel 365, el tipo de formato personalizado “[Azul] #.##0,00 €; [Rojo] #.##0,00 €” (sin considerar las comillas), aplicado a una celda ¿qué representación tendría?",
+   "opciones": [
+    "a) Muestra dos decimales, coloca el símbolo del euro y muestra los números negativos en azul y los positivos en rojo.",
+    "b) Muestra dos decimales, oculta el símbolo del euro y muestra los números positivos en azul y los negativos en rojo.",
+    "c) Muestra dos decimales, coloca el símbolo del euro y muestra los números positivos en azul y los negativos en rojo.",
+    "d) Muestra dos decimales, oculta el símbolo del euro y muestra los números negativos en azul y los positivos en rojo."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-07-014",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 14,
+   "enunciado": "La celda C1 de una hoja de cálculo tiene el formato 0.000,##, ¿qué mostrará si insertamos 1525,5?",
+   "opciones": [
+    "a) 1525.50",
+    "b) 1.525,50",
+    "c) 1.525",
+    "d) 1.525,5"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-07-015",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 7",
+   "n": 15,
+   "enunciado": "Al configurar un formato de número personalizado en Excel 365, es posible establecer hasta cuatro secciones separadas por punto y coma. ¿Cuál de las siguientes opciones recoge el orden en el que se aplican dichas secciones?",
+   "opciones": [
+    "a) Números positivos, valores cero, números negativos y texto.",
+    "b) Números negativos, números positivos, texto y valores cero.",
+    "c) Números positivos, números negativos, valores cero y texto.",
+    "d) Números positivos, números negativos, texto y valores cero."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-001",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 1,
+   "enunciado": "Una celda de Excel contiene el valor numérico 48. Si se le aplica el formato personalizado 00000, ¿qué resultado se visualizará en la hoja de cálculo?",
+   "opciones": [
+    "a) 48,00000",
+    "b) 48000",
+    "c) 48",
+    "d) 00048"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-002",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 2,
+   "enunciado": "En relación con los marcadores de posición utilizados en los formatos de número personalizados de Excel 365, señale la afirmación correcta:",
+   "opciones": [
+    "a) El marcador # representa un dígito no obligatorio, mientras que el marcador 0 obliga a mostrar el dígito, completando con ceros cuando sea necesario",
+    "b) Los marcadores # y 0 tienen el mismo comportamiento, diferenciándose únicamente en el tratamiento de los números negativos",
+    "c) El marcador # completa automáticamente con ceros las posiciones vacías, mientras que 0 las deja en blanco",
+    "d) El marcador 0 se utiliza exclusivamente para representar las posiciones decimales, mientras que # se reserva para la parte entera"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-08-003",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 3,
+   "enunciado": "En una celda de Excel se introduce el valor numérico 325,689. Posteriormente, se aplica el formato personalizado #.###,#. ¿Qué valor se mostrará en la celda?",
+   "opciones": [
+    "a) 325,689",
+    "b) 325,7",
+    "c) 325,68",
+    "d) 326"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-004",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 4,
+   "enunciado": "Se ha establecido el siguiente formato personalizado para un rango de celdas de Excel: 0,00;[Rojo]-0,00. Si una de las celdas contiene el valor numérico -12,746, ¿cómo se visualizará su contenido?",
+   "opciones": [
+    "a) 12,75, en color rojo y sin signo negativo",
+    "b) -12,746, en color rojo, conservando los tres decimales",
+    "c) -12,75, en color rojo",
+    "d) -12,74, en color negro"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-005",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 5,
+   "enunciado": "En Excel 365 se aplica a un conjunto de celdas el siguiente formato personalizado: 0,00;[Rojo]-0,00;\"Sin saldo\". Si una de las celdas contiene el valor numérico 0, ¿qué mostrará Excel?",
+   "opciones": [
+    "a) 0,00, en color negro, porque los valores cero se rigen por la primera sección",
+    "b) Sin saldo, como una cadena de texto visible en la celda",
+    "c) -0,00, en color rojo, porque el valor cero se interpreta como un número no positivo",
+    "d) Una celda aparentemente vacía, ya que no se ha definido una cuarta sección"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-006",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 6,
+   "enunciado": "Una celda de Excel contiene una fecha válida correspondiente al 5 de abril de 2026. Si se aplica el formato personalizado dd/mm/aaaa, ¿cuál será el resultado mostrado?",
+   "opciones": [
+    "a) 5/4/26",
+    "b) 05/abril/2026",
+    "c) 5/04/2026",
+    "d) 05/04/2026"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-007",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 7,
+   "enunciado": "Una celda contiene el valor numérico 0,597. Se aplica el formato personalizado #.###,#. ¿Qué resultado se mostrará en Excel?",
+   "opciones": [
+    "a) 0,6",
+    "b) 0,597",
+    "c) ,6",
+    "d) 0,60"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-008",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 8,
+   "enunciado": "En una hoja de Excel se introduce el número 12345 y posteriormente se aplica a la celda el formato personalizado 000. ¿Cuál de las siguientes afirmaciones describe correctamente el resultado?",
+   "opciones": [
+    "a) Excel mostrará 345, ya que el formato solo reserva tres posiciones numéricas",
+    "b) Excel mostrará 012, porque el formato limita el valor a los tres primeros dígitos",
+    "c) Excel mostrará un error de formato al exceder el número de dígitos establecidos",
+    "d) Excel mostrará 12345, ya que los dígitos que exceden las posiciones establecidas a la izquierda de la coma decimal también se visualizan"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-009",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 9,
+   "enunciado": "Una celda contiene el valor numérico 7,5. Se aplica el siguiente formato personalizado: 0000,00 \"kg\". ¿Cuál de los siguientes resultados se mostrará?",
+   "opciones": [
+    "a) 0007,50 kg",
+    "b) 7,50 kg",
+    "c) 0007,5 kg",
+    "d) 7,5000 kg"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-au-08-010",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 10,
+   "enunciado": "En una celda de Excel se introduce el número 25 y posteriormente se aplica el formato personalizado #.###,#. ¿Qué resultado se mostrará en la hoja de cálculo?",
+   "opciones": [
+    "a) 25,0",
+    "b) 25",
+    "c) 0.025,0",
+    "d) 25,"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-au-08-011",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 11,
+   "enunciado": "Una celda de Excel contiene el número 1265,678. Se le aplica el siguiente formato personalizado: #.##0,00. Señale la opción que representa correctamente el contenido mostrado en la celda.",
+   "opciones": [
+    "a) 1.265,678",
+    "b) 1.265,68",
+    "c) 1.265,67",
+    "d) 1265,7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-012",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 12,
+   "enunciado": "Se aplica a una celda de Excel el siguiente código de formato personalizado: 0,00;\"Deuda: \"0,00;\"Sin movimientos\". Si el valor numérico introducido en la celda es -23,4, ¿qué resultado se visualizará?",
+   "opciones": [
+    "a) -23,40, puesto que Excel conserva siempre el signo negativo de los números",
+    "b) Sin movimientos, porque el formato contiene una sección de texto",
+    "c) Deuda: 23,40",
+    "d) Deuda: -23,40"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-013",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 13,
+   "enunciado": "Una celda de Excel almacena una fecha válida correspondiente al 9 de enero de 2026. Se aplica el siguiente formato personalizado: dd \"de\" mmmm \"de\" aaaa. ¿Qué contenido se visualizará en la celda?",
+   "opciones": [
+    "a) 9 de ene de 26",
+    "b) 09 de enero de 2026",
+    "c) 09 de ene de 2026",
+    "d) 9 de enero de 2026"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-au-08-014",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 14,
+   "enunciado": "En Excel 365 se ha definido el siguiente formato personalizado: [Azul]0,00;[Rojo](0,00);\"Cero\". Si una celda contiene el número -0,125, ¿cuál será el resultado que se visualizará?",
+   "opciones": [
+    "a) -0,13, en color rojo",
+    "b) (0,125), en color rojo",
+    "c) (0,13), en color rojo",
+    "d) Cero, puesto que el número se redondea a cero"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-au-08-015",
+   "tema": "excel",
+   "origen": "autoevaluacion",
+   "test": "Autoevaluación 8",
+   "n": 15,
+   "enunciado": "Una celda contiene el valor numérico 12,5. Se desea aplicar un formato personalizado que permita mostrar hasta dos posiciones decimales, pero sin añadir ceros cuando no existan más cifras decimales significativas. ¿Cuál de los siguientes códigos permite obtener el resultado 12,5, sin mostrar un segundo decimal innecesario?",
+   "opciones": [
+    "a) 0,00",
+    "b) 000,00",
+    "c) 0,000",
+    "d) 0,##"
+   ],
+   "correcta": 3
+  },
+  {
    "id": "w-of-01-001",
    "tema": "word",
    "origen": "oficiales",
@@ -4349,6 +5413,1115 @@
     "No, si no se pulsó el botón \"Guardar\" antes de cerrar, toda la información se pierde sin posibilidad de recuperarla."
    ],
    "correcta": 1
+  },
+  {
+   "id": "w-of-07-001",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 1,
+   "enunciado": "¿Qué es necesario seleccionar en Word 365 que permita tomar una instantánea rápida de parte de la pantalla y agregarla al documento?",
+   "opciones": [
+    "Insertar vínculo.",
+    "Recorte de pantalla.",
+    "Insertar un gráfico.",
+    "Marcar entrada."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-002",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 2,
+   "enunciado": "En Word 365 después de insertar un modelo 3D, ¿cuál de las siguientes opciones NO se puede aplicar al modelo?",
+   "opciones": [
+    "Cambiar la saturación y el tono del color del modelo.",
+    "Rellenar el fondo del modelo.",
+    "Girar el modelo.",
+    "Cambiar el tamaño del modelo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-003",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 3,
+   "enunciado": "¿Cuál de las siguientes opciones permite introducir un nuevo comentario en Word 365?: (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Diseño, Nuevo comentario.",
+    "Insertar, comentario.",
+    "Inicio, Nuevo comentario.",
+    "Vista, Nuevo comentario."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-004",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 4,
+   "enunciado": "Si en Word 365 se desea cambiar de encabezado de la primera página solamente, ¿cómo debemos proceder? (Aux Estabilización 2022)",
+   "opciones": [
+    "Haciendo doble click en el encabezado y marcar un check “Primera página diferente”.",
+    "Sólo es posible insertando una portada.",
+    "Esta opción no es posible en Word 365.",
+    "Insertar, fórmula, e insertar una fórmula para la variable “encabezado” en página 1 distinta al resto."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-005",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 5,
+   "enunciado": "Queremos insertar en un documento Word una ilustración que muestre un gráfico de superficie y poder editar los datos que alimentan el gráfico. ¿Cuál de los siguientes tipos de ilustración de la pestaña Insertar deberemos utilizar? (Aux AGE Extraordinario 2019)",
+   "opciones": [
+    "Iconos.",
+    "Gráfico.",
+    "Formas.",
+    "SmartArt."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-006",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 6,
+   "enunciado": "¿Cuál de las siguientes funciones de Word NO está basada en el uso de hipervínculos? (Aux Est AGE Extraordinario 2019)",
+   "opciones": [
+    "Dividir.",
+    "Referencia cruzada.",
+    "Marcador.",
+    "Vínculo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-007",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 7,
+   "enunciado": "En Word, por defecto, ¿qué combinación de teclas abre la ventana para insertar un hipervínculo? (Aux AGE 2018)",
+   "opciones": [
+    "Cntrl + May+ K",
+    "Alt + K",
+    "Alt + Q",
+    "Cntrl + Alt + K"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-07-008",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 8,
+   "enunciado": "Para introducir un carácter especial en el texto, como los de Copyright o Registrado, en la pestaña Insertar, ¿cuál de las siguientes herramientas se emplea en Word? (Aux AGE 2018)",
+   "opciones": [
+    "Elementos rápidos.",
+    "Marcador.",
+    "Símbolo.",
+    "WordArt."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-07-009",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 9,
+   "enunciado": "¿Qué opción de Word permite agregar un texto o una imagen como fondo de un documento? (Aux AGE 2009)",
+   "opciones": [
+    "Marca de agua.",
+    "Cuadro de texto.",
+    "Smart Art.",
+    "Imagen prediseñada."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-07-010",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 10,
+   "enunciado": "Señale la opción correcta para las referencias cruzadas en Word 365: (Aux AGE 2015)",
+   "opciones": [
+    "Se aplican a tablas.",
+    "Son correctas todas las anteriores.",
+    "Se aplican a textos.",
+    "Se aplican a ilustraciones."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-07-011",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 11,
+   "enunciado": "¿En qué ficha de la cinta de opciones de Word 365 se encuentra la opción Marcas de Agua? (Aux AGE 2015)",
+   "opciones": [
+    "Insertar.",
+    "Inicio.",
+    "Diseño.",
+    "Vista."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-07-012",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 7",
+   "n": 12,
+   "enunciado": "¿Cuál de las siguientes acciones mejora la accesibilidad en Microsoft Word 365?",
+   "opciones": [
+    "Utilizar colores sin contraste en el texto.",
+    "Agregar texto alternativo a las imágenes y objetos visuales.",
+    "Escribir la URL completa de una página web en el documento.",
+    "Utilizar tablas para organizar el contenido."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-001",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 1,
+   "enunciado": "Cuando abrimos un documento Word y aparece en un formato especial (tachado y color rojo de la fuente). ¿Qué nos indica este formato? (Aux AGE 2007)",
+   "opciones": [
+    "Que se ha utilizado la herramienta de control de cambios.",
+    "Que es una referencia cruzada.",
+    "Que se ha insertado un comentario.",
+    "Que es un hipervínculo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-002",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 2,
+   "enunciado": "En Word 365 si quieres aplicar formatos preestablecidos a algunos textos y que esta acción te sirva también para después crear una tabla de contenido. ¿Qué tipo de función debes aplicar?",
+   "opciones": [
+    "Estilos.",
+    "Tamaño de letra.",
+    "Espaciado.",
+    "Tipo de fuente."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-003",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 3,
+   "enunciado": "En un párrafo seleccionado de Word 365 queremos reducir el tamaño de la fuente empleando el teclado para ello. ¿Qué combinación de teclas emplearemos de entre las propuestas?",
+   "opciones": [
+    "Alt + símbolo “<”",
+    "Alt + símbolo “-“",
+    "Ctrl + símbolo “-“",
+    "Ctrl + símbolo “<”"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-004",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 4,
+   "enunciado": "Vamos a escribir e imprimir un sobre con Word 365. ¿Cuál de las siguientes afirmaciones es correcta con respecto al remite?",
+   "opciones": [
+    "Es necesario escribir el remite cada vez que escribimos el sobre.",
+    "No hay ninguna funcionalidad específica de remite en un documento.",
+    "Es posible guardar el remite en Word, para reutilizarlo, en las opciones avanzadas del archivo.",
+    "Solo es posible reutilizar el remite si lo hemos guardado en Access."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-005",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 5,
+   "enunciado": "En Word 365 queremos aplicar formatos preestablecidos a algunos textos y que esta acción nos sirva también para después crear una tabla de contenido. ¿Qué tipo de herramienta de la cinta de opciones aplicaremos?",
+   "opciones": [
+    "Espaciado.",
+    "Estilos.",
+    "Tamaño de letra.",
+    "Tipo de fuente."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-006",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 6,
+   "enunciado": "¿Cuál de las características de Word 365 será la adecuada para enumerar los términos y los temas que se tratan en un documento, así como las páginas en las que aparecen?",
+   "opciones": [
+    "Referencia indexada.",
+    "Insertar índice.",
+    "Insertar nota al final.",
+    "Elementos rápidos."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-007",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 7,
+   "enunciado": "De las opciones propuestas, ¿cuál de las siguientes descripciones es adecuada para la función Editor de Word 365?",
+   "opciones": [
+    "Utiliza la voz para crear contenido en un documento.",
+    "Ofrece una lista de antónimos de la palabra seleccionada.",
+    "Comprueba la ortografía, la gramática y las sugerencias de escritura.",
+    "Cambia la vista del documento para ver únicamente el texto."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-008",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 8,
+   "enunciado": "¿Cuál de las siguientes características se encuentra en Microsoft Word 365?: (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Monitor de la batería",
+    "Grabador de vídeo",
+    "Leer en voz alta",
+    "Línea de comandos"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-009",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 9,
+   "enunciado": "En la barra superior de Word 365, ¿dónde se encuentra una opción para traducir texto? (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Ayuda, Traducir",
+    "Referencias, Traducir",
+    "Correspondencia, Traducir",
+    "Revisar, Traducir"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-010",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 10,
+   "enunciado": "En Microsoft Word 365, si teniendo seleccionado un texto en minúsculas queremos alternar entre las opciones de poner todas las palabras con la primera letra en mayúsculas, poner todas las palabras en mayúsculas y poner todas las palabras en minúsculas. ¿Qué atajo podemos usar? (Admvo Libre Extraordinario 2022)",
+   "opciones": [
+    "Shift + F3",
+    "Shift + F1",
+    "Shift + F2",
+    "Shift + F4"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-011",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 11,
+   "enunciado": "En Word 365 la opción \"Revisar > Control de cambios\", ¿qué funcionalidad aporta? (Aux Libre 2022)",
+   "opciones": [
+    "Permite estar al tanto de los cambios realizados en el documento.",
+    "Evita que otras personas activen el antivirus.",
+    "Muestra todos los cambios del documento en una lista.",
+    "Permite elegir qué tipo de revisión se muestra en el documento."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-012",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 12,
+   "enunciado": "En Word 365, ¿qué combinación de teclas se debe pulsar para insertar una nota al pie? (Aux Libre 2022)",
+   "opciones": [
+    "Alt + Ctrl + C",
+    "Alt + Ctrl + A",
+    "Alt + Ctrl + O",
+    "Alt + Ctrl + W"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-013",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 13,
+   "enunciado": "En un documento de Word 365, ¿cómo podemos seleccionar un párrafo? (Aux Estabilización 2022)",
+   "opciones": [
+    "Pulsando F12 se selecciona el párrafo actual.",
+    "Haciendo doble clic en el lado izquierdo del párrafo.",
+    "Pulsando Ctrl + Mayus + Ñ se selecciona el párrafo actual.",
+    "Eligiendo la opción Revisar de la barra superior y luego el botón párrafo."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-014",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 14,
+   "enunciado": "En la cinta de opciones de Word 365 se encuentra una opción para traducir texto. ¿En qué pestaña se encuentra? (Aux Estabilización 2022)",
+   "opciones": [
+    "Pestaña Vista, Traducir.",
+    "Pestaña Diseño, Traducir.",
+    "Pestaña Ayuda, Traducir.",
+    "Pestaña Revisar, Traducir."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-015",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 15,
+   "enunciado": "¿En cuál de las siguientes pestañas de la cinta de opciones de Word encontramos la opción para crear una \"Tabla de contenido\"? (Aux Est AGE Extraordinario 2019)",
+   "opciones": [
+    "Correspondencia.",
+    "Vista.",
+    "Referencias.",
+    "Disposición."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-of-08-016",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 16,
+   "enunciado": "¿En qué pestaña de la cinta de opciones de Word se encuentra de forma predeterminada la opción \"Leer en voz alta\"? (Adm. AGE 2019)",
+   "opciones": [
+    "Inicio.",
+    "Revisar.",
+    "Diseño.",
+    "Ayuda."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-of-08-017",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 17,
+   "enunciado": "El Panel de navegación en Word presenta tres pestañas diferentes. ¿Cuáles son las pestañas correctas? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "Marcadores – Miniaturas – Resultados.",
+    "Páginas – Miniaturas – Títulos.",
+    "Miniaturas – Resultados – Marcadores.",
+    "Títulos – Páginas – Resultados."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-018",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 18,
+   "enunciado": "La opción \"Columnas\" de Word permite seleccionar el número de columnas en que dispondremos el texto. ¿En cuál de las siguientes pestañas de la cinta de opciones de Word se encuentra de forma predeterminada? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "Correspondencia.",
+    "Vista.",
+    "Insertar.",
+    "Disposición."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-019",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 19,
+   "enunciado": "Al seleccionar destinatarios de una combinación de correspondencia en Word, ¿cuál de las siguientes opciones NO está disponible? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "Usar una lista existente.",
+    "Elegir de los contactos de Outlook.",
+    "Escribir una nueva lista.",
+    "Elegir de los contactos de Excel."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-of-08-020",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 20,
+   "enunciado": "En Word, ¿cuál de las siguientes opciones de Vistas de documento maximiza el espacio disponible para lectura? (Aux AGE 2018)",
+   "opciones": [
+    "Modo de lectura.",
+    "Diseño de impresión.",
+    "Esquema.",
+    "Diseño web."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-021",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 21,
+   "enunciado": "En Word, ¿cuál es la diferencia entre pulsar Intro y pulsar las teclas Mayúscula + lntro? (Aux AGE 2018)",
+   "opciones": [
+    "Intro indica párrafo nuevo, y Mayúscula + Intro indica salto de línea.",
+    "Intro indica salto de línea, y Mayúscula + Intro indica salto de sección.",
+    "Intro indica párrafo nuevo, y Mayúscula + Intro indica salto de sección.",
+    "No hay ninguna diferencia para Word."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-of-08-022",
+   "tema": "word",
+   "origen": "oficiales",
+   "test": "Oficial 8",
+   "n": 22,
+   "enunciado": "En la cinta de opciones de Word, pestaña Correspondencia, grupo \"Iniciar combinación de correspondencia\", ¿qué opción NO aparece al hacer clic en \"Seleccionar destinatarios\"? (Aux AGE 2019)",
+   "opciones": [
+    "Conectar con Access.",
+    "Elegir de los contactos de Outlook.",
+    "Usar una lista existente.",
+    "Escribir una nueva lista."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 1,
+   "enunciado": "¿Qué tipo de herramienta software sería la más adecuada para llevar la contabilidad personal? (Aux AGE 2000)",
+   "opciones": [
+    "Procesador de textos",
+    "Base de datos",
+    "Hoja de cálculo",
+    "Editor de textos"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-002",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 2,
+   "enunciado": "En una hoja de cálculo Excel ¿qué debemos emplear al inicio de una fórmula matemática que queramos incluir en una celda? (Aux AGE 2001)",
+   "opciones": [
+    "El símbolo matemático de la operación de que se trate.",
+    "El signo de apertura de paréntesis: (.",
+    "La identificación de las celdas donde se contengan los valores a los que aplicamos la fórmula.",
+    "El signo igual: =."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-02-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 3,
+   "enunciado": "En una hoja de cálculo Excel, por el concepto de rango se entiende el: (Aux AGE 2005)",
+   "opciones": [
+    "Grupo de celdas que contienen valores numéricos, referenciados por la dirección de cada una de las celdas.",
+    "Dos o más celdas de una hoja.",
+    "Grupo de celdas contiguas.",
+    "Grado de complejidad asociado a una fórmula matricial."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 4,
+   "enunciado": "La extensión por defecto que asocia Excel al almacenar una hoja de cálculo en un archivo es: (Aux AGE 2005)",
+   "opciones": [
+    ".xltx",
+    ".xlsx",
+    ".xps.",
+    "Excel no tiene asociada extensión por defecto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 5,
+   "enunciado": "La aparición del símbolo ##### en una celda Excel significa: (Aux AGE 2005)",
+   "opciones": [
+    "Una fórmula intenta dividir por 0.",
+    "Se utiliza un nombre que Excel no reconoce.",
+    "Excel no puede calcular los valores introducidos.",
+    "El ancho de la columna no es suficiente para mostrar el contenido."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-02-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 6,
+   "enunciado": "Para modificar parcialmente el contenido de una celda activa y situar el punto de inserción al final de dicha celda, sin borrar el contenido previo ni utilizar el ratón, ¿quécombinación de teclas se deben utilizar?: (Aux AGE 2006)",
+   "opciones": [
+    "F2.",
+    "Intro.",
+    "F5.",
+    "Control + R."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes referencias a un rango es correcto? (Aux AGE 2006)",
+   "opciones": [
+    "A1;D6",
+    "A1:D6",
+    "A1&D6",
+    "A1.D6"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-008",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 8,
+   "enunciado": "En Excel 365, cual es el significado del error #####: (Aux AGE 2015)",
+   "opciones": [
+    "La fórmula utilizada tiene un error de sintaxis.",
+    "La anchura de la celda es demasiado pequeña para el contenido a mostrar.",
+    "La altura de la fila es demasiado pequeña para el contenido a mostrar.",
+    "La anchura de la celda es demasiado grande para el contenido a mostrar"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-02-009",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 9,
+   "enunciado": "En Excel 365, si tenemos en una celda la operación =A1+B2, siendo el contenido de la celda A1=5 y el de la celda B2=”hola”, que nos mostrará esa celda a modo de error?( Aux AGE 2015)",
+   "opciones": [
+    "#N/A",
+    "#¡NUM!",
+    "#¡VALOR!",
+    "#ERROR!!!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-02-010",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 10,
+   "enunciado": "En Excel 365, las referencias a las celdas son de 3 tipos: (Aux AGE 2015)",
+   "opciones": [
+    "Absolutas, relativas y mixtas.",
+    "Filas, columnas y celdas.",
+    "Textos, fechas y números",
+    "Totales, parciales y relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-011",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 11,
+   "enunciado": "En Excel 365, ¿qué tipo de referencia as D$2? (Aux AGE 2016)",
+   "opciones": [
+    "Mixta.",
+    "Absoluta.",
+    "Relativa.",
+    "Abreviada."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-012",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 12,
+   "enunciado": "En Excel 365, ¿cuál es la función del signo &? (Aux AGE 2016)",
+   "opciones": [
+    "Unir.",
+    "Separar.",
+    "Fjar.",
+    "Comparar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-013",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 13,
+   "enunciado": "En una hoja Excel queremos rellenar la columna E con los valores de la columna D, que contiene valores numéricos, sumándoles a cada uno el valor de la celda B1, también numérica. ¿Qué formula hay que escribir en la celda E1 para que la referencia a la celda B1 sea absoluta y no cambie al copiar la fórmula en toda la columna E? (Aux AGE 2019)",
+   "opciones": [
+    "=D1+$B$1",
+    "=D1+(B1)",
+    "=D1+$B1",
+    "=D1+\"B1\""
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-014",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 14,
+   "enunciado": "¿En qué situación de las propuestas, Microsoft Excel 365 mostraría el símbolo ##### en una celda?",
+   "opciones": [
+    "Es un error de visualización y ocurre cuando una celda contiene valores de fecha u hora negativos.",
+    "Es un error que ocurre cuando una celda con una fórmula que utiliza datos de otras celdas o rangos no puede encontrar esas referencias.",
+    "Es un error que ocurre al escribir incorrectamente la fórmula que se pretende utilizar.",
+    "Es un error que suele ocurrir al intentar realizar operaciones matemáticas con celdas que contienen información no numérica."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-015",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 15,
+   "enunciado": "Si en Excel 365 copiamos una fórmula que contiene la referencia relativa A1 desde una celda hacia la celda inmediatamente inferior (hacia abajo), ¿qué sucede con dicha referencia en la nueva ubicación?",
+   "opciones": [
+    "La referencia se ajusta automáticamente y cambia en la celda inferior.",
+    "La referencia se convierte automáticamente en absoluta.",
+    "La referencia permanece bloqueada como A1 en la nueva celda.",
+    "La fórmula genera un error de referencia al cambiar de fila."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-02-016",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 2",
+   "n": 16,
+   "enunciado": "En Excel 365, ¿cuál es la causa más probable de que aparezca el error #N/A en una celda?",
+   "opciones": [
+    "División entre cero.",
+    "Valor no disponible en una búsqueda.",
+    "Cuando se utiliza un operador de rango incorrecto.",
+    "Uso incorrecto de paréntesis."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 1,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?",
+   "opciones": [
+    "01/01/1900",
+    "01/01/1990",
+    "01/01/0001",
+    "1 de enero de 2026"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-002",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 2,
+   "enunciado": "Si en Excel 365 copiamos una fórmula que contiene la referencia relativa A1 desde una celda hacia la celda inmediatamente inferior (hacia abajo), ¿qué sucede con dicha referencia en la nueva ubicación?",
+   "opciones": [
+    "La referencia se ajusta automáticamente y cambia en la celda inferior",
+    "La referencia se convierte automáticamente en absoluta",
+    "La referencia permanece bloqueada como A1 en la nueva celda",
+    "La fórmula genera un error de referencia al cambiar de fila"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 3,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 0,758 con formato general, se aplica el formato porcentaje y se reducen los decimales a cero, ¿qué contenido se mostrará visualmente en la celda?",
+   "opciones": [
+    "75 %",
+    "0,76 %",
+    "76 %",
+    "1 %"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 4,
+   "enunciado": "En Excel ¿en qué ficha se encuentran los botones que nos permiten manipular la alineación de números y caracteres de una celda? (Aux AGE 2002)",
+   "opciones": [
+    "En ficha “Inicio”, grupo Párrafo.",
+    "En ficha “Inicio”, grupo Alineación.",
+    "En ficha \"Disposición de página\", grupo Configurar página.",
+    "En ficha \"Vista\"."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 5,
+   "enunciado": "En el formato número, ¿cuántos decimales se muestran por defecto? (Aux AGE 2009)",
+   "opciones": [
+    "4",
+    "2",
+    "1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 6,
+   "enunciado": "En Excel 365, ¿cuál de los siguientes formatos de celda NO habilita para el uso de decimales? (Aux AGE 2016)",
+   "opciones": [
+    "Científica.",
+    "Número.",
+    "Fracción.",
+    "Moneda."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 7,
+   "enunciado": "En Excel 365, si seleccionamos tres celdas con datos numéricos, y las combinamos y centramos, ¿qué ocurrirá? (Aux AGE 2017)",
+   "opciones": [
+    "Se conservan solo los datos del extremo superior izquierdo.",
+    "Se borrarán los datos de las celdas.",
+    "Se conservará el valor de la suma de los datos.",
+    "Se conservará el valor promedio."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-03-008",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 8,
+   "enunciado": "En Excel 365, en un campo de tipo Fracción introducimos el valor 2/4. ¿Qué valor mostrará en la hoja tras sacar el foco de la celda? (Aux AGE 2017)",
+   "opciones": [
+    "2/4",
+    "1/2",
+    "0.5",
+    "0.5"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-009",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 9,
+   "enunciado": "Queremos Introducir códigos postales en una columna. ¿Qué formato de celda será el mis adecuado en Excel 365? (Aux AGE 2018)",
+   "opciones": [
+    "Texto.",
+    "Especial.",
+    "Número.",
+    "General."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-010",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 10,
+   "enunciado": "En una celda de una hoja Excel tenemos un texto especialmente largo. Queremos que la celda se expanda verticalmente hasta mostrar todo el texto. ¿Qué opción de Alineación tendrá ese resultado al aplicarlo en la celda? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "Reducir hasta ajustar.",
+    "Ajustar texto.",
+    "Combinar celdas.",
+    "Alineación horizontal: Rellenar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-011",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 11,
+   "enunciado": "En una hoja Excel existe una celda que contiene la siguiente fórmula (sin comillas): \"=Presupuesto_1!A2- Presupuesto_2!C3\". ¿Cuál es el resultado de la fórmula si las celdas referenciadas son numéricas? (ADVO EXTRAORDINARIO 2022)",
+   "opciones": [
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Las hojas están en libros diferentes",
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Es necesario que la fórmula se encuentre en una de las dos hojas referenciadas",
+    "El valor de la celda A2 de la hoja \"Presupuesto_1\" menos el valor de la celda C3 de la hoja \"Presupuesto_2\". Ambas hojas están el mismo libro donde se encuentra la fórmula",
+    "#¡VALOR!, pues no es posible hacer cálculos con valores situados en celdas que están en hojas diferentes"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-03-012",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 12,
+   "enunciado": "En Excel 365, si en la celda A1 de la Hoja1 queremos copiar el valor de la celda A2 de la Hoja2 deberemos: (AUX LIBRE 2022)",
+   "opciones": [
+    "Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 1.",
+    "Introducir la fórmula =Hoja1!A1 en la celda A1 de la Hoja 2.",
+    "Introducir la fórmula =Hoja2!A1 en la celda A1 de la Hoja 1.",
+    "Introducir la fórmula =Hoja2!A2 en la celda A1 de la Hoja 1."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-03-013",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 13,
+   "enunciado": "El menú de formato de celdas, pestaña \"Número\" en Excel 365 nos muestra, entre otras, las siguientes categorías: (AUX LIBRE 2022)",
+   "opciones": [
+    "Personalizada, Número, Fecha, Texto, Vínculo.",
+    "General, Número, Fecha, Texto, Personalizada.",
+    "Número, Fecha, Texto, Externa, Personalizada.",
+    "Vínculo, Número, Fecha, Texto, Personalizada."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-014",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 14,
+   "enunciado": "Una celda de Excel 365 aparece con un valor predeterminado de formato General y posteriormente lo modificaremos al formato Porcentaje. Indique cuál de los siguientes valores hay que introducir primero con el formato General, para que una vez convertido muestre el valor 21,00 %.(AUX ADVO LIBRE 2024)",
+   "opciones": [
+    "21",
+    "0,21",
+    "21,00",
+    "0,0021"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-03-015",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 3",
+   "n": 15,
+   "enunciado": "Entre los principales formatos de celdas en Excel 365 se encuentran: (AUX ADVO Extraordinario LIBRE 2024)",
+   "opciones": [
+    "Personalizada, Número, Fecha, Texto, Vínculo.",
+    "Número, Fecha, Texto, Externa, Personalizada.",
+    "Vínculo, Número Fecha, Texto, Personalizada.",
+    "General, Número, Fecha, Texto, Personalizada."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-04-001",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 1,
+   "enunciado": "¿Cuál de las siguientes es una función matemática y trigonométrica? (Aux AGE 2006)",
+   "opciones": [
+    "=RESIDUO",
+    "=PROMEDIO",
+    "=TASA",
+    "=MEDIANA"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-002",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 2,
+   "enunciado": "En Excel 365, ¿cuál es el resultado de la siguiente operación: =COCIENTE(8;3)? (Aux AGE 2016)",
+   "opciones": [
+    "24",
+    "2",
+    "66",
+    "2.66"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-of-04-003",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 3,
+   "enunciado": "En Excel, si una celda tiene el siguiente tipo de formato personalizado #.### y el valor que introduzco es 123456,98 ¿cuál de las siguientes visualizaciones es la correcta? (Aux AGE 2018)",
+   "opciones": [
+    "123456,98",
+    "123.456,98",
+    "123.457",
+    "123457"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-04-004",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 4,
+   "enunciado": "En Excel, en una celda tenemos el valor \"539\", y en la siguiente a la derecha el valor \"Medida\". Si selecciona las dos celdas y pulsa \"Combinar y centrar'', ¿cuál de los siguientes será el resultado? (Aux AGE 2018)",
+   "opciones": [
+    "Borrará \"Medida\" y dejará el valor \"539\" centrado en la nueva celda.",
+    "Escribirá los dos valores, sin separación \"Medida539\", centrados en la nueva celda.",
+    "Borrará \"539\" y dejará el valor \"Medida\" centrado en la nueva celda.",
+    "Borrará los valores de ambas celdas, y creará una nueva celda vacía."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-005",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 5,
+   "enunciado": "En una hoja de Excel la celda A1 tiene el valor \"Azul\" y la celda A2 tiene el valor \"Verde\" (ambos sin las comillas). Seleccionamos ambas celdas y pulsamos \"Combinar y centrar\". ¿Cuál será el valor en la celda resultante después de pulsar \"Aceptar\"? (Adm. AGE 365)",
+   "opciones": [
+    "Los valores Azul y Verde separados por un espacio y centrados.",
+    "El valor Verde centrado.",
+    "Se eliminan los valores previos a la combinación de las celdas.",
+    "El valor Azul centrado."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-04-006",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 6,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/01/2021\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"mmm-aa\". ¿Qué se visualizará en la celda? (Adm. AGE Extraordinario 2019)",
+   "opciones": [
+    "ene-21",
+    "01/01/2021",
+    "44197",
+    "01-ene-21"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-of-04-007",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 7,
+   "enunciado": "En una hoja de Excel, en la columna A, de la fila 1 a la 5 hay valores numéricos. ¿Cuál de las siguientes fórmulas dará como resultado la suma de los cinco valores? (Aux AGE Estabilización 2019)",
+   "opciones": [
+    "=+A1:+A5",
+    "=SUMA(A1,A5)",
+    "=SUMA(A1:A5)",
+    "=A1+A5"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-of-04-008",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 8,
+   "enunciado": "En Excel 365, ¿cuál de los siguientes valores es correcto si aplicamos el siguiente formato de fecha a una celda: dd/mmm/aa?",
+   "opciones": [
+    "11/agosto/24",
+    "11/agosto/2024",
+    "Once de agosto del año 2024",
+    "11/ago/24"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-of-04-009",
+   "tema": "excel",
+   "origen": "oficiales",
+   "test": "Oficial 4",
+   "n": 9,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda?",
+   "opciones": [
+    "01/01/1900",
+    "01/01/1990",
+    "01/01/0001",
+    "1 de enero de 2026"
+   ],
+   "correcta": 0
   },
   {
    "id": "w-ex-01-001",
@@ -6511,6 +8684,696 @@
    "correcta": 2
   },
   {
+   "id": "x-ex-02-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 1,
+   "enunciado": "¿En qué formato debemos guardar un libro de Excel que necesitamos que sea compatible con OpenDocument?",
+   "opciones": [
+    "a) .xls",
+    "b) .ods",
+    "c) .lbo",
+    "d) .oxl"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-02-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 2,
+   "enunciado": "¿En qué pestaña del menú de opciones de Excel podemos cambiar al estilo de referencia F1C1?",
+   "opciones": [
+    "a) Fórmulas",
+    "b) General",
+    "c) Datos",
+    "d) Avanzadas"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-02-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 3,
+   "enunciado": "Señala qué elemento se relaciona con la siguiente definición: “selección de dos o más celdas contiguas”.",
+   "opciones": [
+    "a) Hoja",
+    "b) Rango",
+    "c) Selector",
+    "d) Libro"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-02-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 4,
+   "enunciado": "¿En qué lugar de la interfaz de Excel podemos visualizar el contenido real de una celda?",
+   "opciones": [
+    "a) Cuadro de nombres",
+    "b) Barra de estado",
+    "c) Barra de fórmulas",
+    "d) Asistente de funciones"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 5,
+   "enunciado": "¿Cuál de las siguientes NO es una función del cuadro de nombres?",
+   "opciones": [
+    "a) Seleccionar un conjunto de celdas",
+    "b) Nombrar un rango",
+    "c) Cambiar el nombre al libro activo",
+    "d) Mostrar el nombre de la celda activa"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 6,
+   "enunciado": "¿Cuál de las siguientes opciones NO está disponible en el menú contextual de la etiqueta de hoja?",
+   "opciones": [
+    "a) Cambiar nombre",
+    "b) Proteger hoja",
+    "c) Seleccionar todas las hojas",
+    "d) Color del fondo"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-02-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes vistas está disponible en la barra de estado de Excel?",
+   "opciones": [
+    "a) Diseño de impresión",
+    "b) Diseño web",
+    "c) Vista previa salto de página",
+    "d) Modo lectura"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 8,
+   "enunciado": "¿Qué método abreviado de teclado usaremos si necesitamos abrir el cuadro “Ir a” en Excel?",
+   "opciones": [
+    "a) CTRL + A",
+    "b) CTRL + J",
+    "c) CTRL + I",
+    "d) CTRL + B"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-02-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 9,
+   "enunciado": "¿Podemos desplazarnos por las celdas de un rango seleccionado?",
+   "opciones": [
+    "a) Sí, con el ratón y las flechas de dirección",
+    "b) No, dentro de un rango seleccionado no hay forma de desplazarse por las celdas",
+    "c) Sí, con las flechas de dirección",
+    "d) Sí, con la tecla intro y tabulador"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-02-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 2",
+   "n": 10,
+   "enunciado": "En una hoja de Excel, queremos seleccionar una fila completa, ¿qué acción debemos realizar?",
+   "opciones": [
+    "a) Doble clic en la primera celda de la fila, y pulsar el atajo CTRL + E",
+    "b) Hacer clic en la cabecera de fila",
+    "c) Nos situamos en la primera celda de la fila, y escribimos “F” en la barra de fórmulas",
+    "d) Hacemos doble clic en la primera celda de la fila, y pulsamos el atajo CTRL + May + Intro"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-03-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 1,
+   "enunciado": "En la celda A3, hemos introducido la fórmula =B4+C$5. ¿Qué contendría la D4 si hemos copiado en esta dicha fórmula?",
+   "opciones": [
+    "a) =E5+F$5",
+    "b) =A3+C$5",
+    "c) =B3+C$5",
+    "d) =B5+F$5"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-03-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 2,
+   "enunciado": "En la celda C4 se ha introducido la fórmula =$A2+B3. Si se copia el contenido de la celda C4 y se pega en la celda E7 ¿Qué fórmula dará como resultado?",
+   "opciones": [
+    "a)=$A2+B3",
+    "b)=$A5+D6",
+    "c)=$A4+D7",
+    "d)=$C4+E7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-03-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 3,
+   "enunciado": "La celda B2 de una hoja de Excel contiene la siguiente fórmula: =C2+D2+E7. Si copiamos el contenido en la celda E5, ¿qué fórmula contendrá?",
+   "opciones": [
+    "a) =C2+D2+E7",
+    "b) =C5+D5+E7",
+    "c) =F5+G5+E5",
+    "d) =F5+G5+H10"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-03-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 4,
+   "enunciado": "¿Qué tipo de referencias se están utilizando en la fórmula =$A$2+[Libro3]Hoja2!F7",
+   "opciones": [
+    "a) Referencias absoluta y externa",
+    "b) Referencias mixta y externa",
+    "c) Referencias absoluta y 3D",
+    "d) Referencias absoluta y mixta"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-03-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 5,
+   "enunciado": "En Excel 365, en la celda A1 de la Hoja1 queremos obtener el valor de la celda A1 de la Hoja2. Elige la opción adecuada:",
+   "opciones": [
+    "a) Introducir la fórmula \"=Hoja1!A1\" en la celda A1 de la Hoja 1.",
+    "b) Introducir la fórmula \"=Hoja1!A1\" en la celda A1 de la Hoja 2.",
+    "c) Introducir la fórmula \"=Hoja2!A1\" en la celda A1 de la Hoja 1.",
+    "d) Introducir la fórmula \"=Hoja2!A1\" en la celda A1 de la Hoja 2."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-03-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 3",
+   "n": 6,
+   "enunciado": "En la celda C4 se ha introducido la fórmula =$A2+B3. Si se corta el contenido de la celda C4 y se pega en la celda E7 ¿Qué fórmula dará como resultado?",
+   "opciones": [
+    "c)=$A4+D7",
+    "d)=$C4+E7",
+    "b)=$A5+D6",
+    "a)=$A2+B3"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 1,
+   "enunciado": "En una celda de una hoja Excel aparece el siguiente resultado: #¡NULO!; indica a qué puede ser debido:",
+   "opciones": [
+    "Excel nos lo muestra en el caso de que dividamos un valor entre cero.",
+    "Hemos escrito el nombre de una función de forma incorrecta.",
+    "Hemos especificado un operador de intersección entre rangos que no se cruzan.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 2,
+   "enunciado": "¿Qué valor de ERROR nos devuelve Excel cuando en una función introducimos un operando que no reconoce?",
+   "opciones": [
+    "#¡NUM!",
+    "#N/D",
+    "#¡VALOR!",
+    "#¡REF!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 3,
+   "enunciado": "En una celda de una hoja Excel introducimos un texto especialmente largo. Queremos que todo el contenido se muestre en la celda, aunque este deba mostrarse en varias líneas, modificando el alto de la misma. ¿Qué opción de Alineación tendrá ese resultado al aplicarlo?",
+   "opciones": [
+    "Reducir hasta ajustar.",
+    "Ajustar texto.",
+    "Combinar celdas.",
+    "Alineación horizontal: Justificar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 4,
+   "enunciado": "En un libro en blanco de Excel, introducimos la siguiente referencia en la celda A1 \"=Hoja3!A10\" (excluídas comillas). ¿Qué resultado nos devolverá?",
+   "opciones": [
+    "Nos devolverá el contenido de la celda A10 de la Hoja 3 de este libro.",
+    "Mostrará en la celda A10 de la Hoja 3 el contenido de la celda A1 de la Hoja 1.",
+    "Devolverá el valor de error #¡REF!",
+    "Este tipo de referencias no existen en Excel."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 5,
+   "enunciado": "Señala cuál de los siguientes NO es un formato de número en Excel 365:",
+   "opciones": [
+    "Decimal",
+    "Número",
+    "Fracción",
+    "Científica"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 6,
+   "enunciado": "¿Cuántos decimales por defecto muestra el formato de número “Fracción” en Excel 365?",
+   "opciones": [
+    "2",
+    "3",
+    "4",
+    "Ninguno"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 7,
+   "enunciado": "En Excel, ¿cuál de las siguientes opciones NO está disponible entre las categorías de número en Excel?",
+   "opciones": [
+    "Contabilidad",
+    "General",
+    "Texto corto",
+    "Especial"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-04-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 8,
+   "enunciado": "Señala cuál de las siguientes extensiones de archivo NO es compatible con Excel 365:",
+   "opciones": [
+    ".PPTX",
+    ".CSV",
+    ".PDF",
+    ".ODS"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 9,
+   "enunciado": "En la celda C4 de una hoja Excel, hemos introducido la siguiente fórmula \"=D4+$F$7\" (excluidas comillas). En caso de copiar el contenido de C4 en G6 ¿qué resultado obtendremos?",
+   "opciones": [
+    "=H6+$F$7",
+    "=D4+$F$7",
+    "=G6+H$7$",
+    "=D6+$F$7"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 10,
+   "enunciado": "¿Cuál de las siguientes herramientas, combina las celdas seleccionadas y conserva el contenido de la celda superior izquierda del rango combinado?",
+   "opciones": [
+    "Combinar y centrar.",
+    "Combinar celdas.",
+    "Ajustar texto.",
+    "Separar celdas"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-011",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 11,
+   "enunciado": "Señala qué tecla de función permite intercambiar entre los distintos tipos de referencias en Excel.",
+   "opciones": [
+    "F1",
+    "F2",
+    "F12",
+    "F4"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-04-012",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 12,
+   "enunciado": "En la celda A3 de una hoja de Excel, encontramos la fórmula \"=D3+E7\" (excluidas comillas). Si cortamos el contenido y lo pegamos en la celda B4 ¿qué resultado obtenemos?",
+   "opciones": [
+    "=D3+E7",
+    "=E4+F8",
+    "#¡REF!",
+    "=E4 + B8"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-013",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 13,
+   "enunciado": "En una hoja de Excel 365, ¿cuántas filas hay disponibles?",
+   "opciones": [
+    "1048576",
+    "16384",
+    "1163384",
+    "Depende de la capacidad del equipo"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-ex-04-014",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 14,
+   "enunciado": "Hemos introducido en la celda D4 de una hoja Excel la función =POTENCIA(200;48740). Como resultado, nos devuelve el mensaje #¡NUM!. ¿Qué significado tiene?",
+   "opciones": [
+    "La referencia introducida no es válida.",
+    "El número resultante no es válido.",
+    "Se ha utilizado un operador de intersección, sin haber celdas en común.",
+    "Se ha introducido un argumento u operando incorrecto."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-04-015",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 4",
+   "n": 15,
+   "enunciado": "En la celda B4 de una hoja Excel, hemos introducido la siguiente fórmula \"=C7+$D10\" (excluidas comillas). En caso de copiar el contenido de B4 en F10 ¿qué resultado obtendremos?",
+   "opciones": [
+    "=C7+$D10",
+    "=G13+$D16",
+    "=G10+$D7",
+    "=G13+$F16"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-001",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 1,
+   "enunciado": "En una hoja de Excel, necesitamos unir varias celdas, y que el contenido se muestre centrado en el área de la misma. ¿Qué herramienta podemos usar?",
+   "opciones": [
+    "a) Unir celdas.",
+    "b) Combinar y centrar.",
+    "c) Combinar celdas.",
+    "d) Unir y centrar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-002",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 2,
+   "enunciado": "Si estamos trabajando con Excel 365, ¿qué resultado se obtendrá con la siguiente función “=SUMA(4,7,8,90)”?",
+   "opciones": [
+    "a) 77",
+    "b)Error",
+    "c) 109",
+    "d) 90"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-003",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 3,
+   "enunciado": "Si configuramos una celda con formato de número porcentaje, y aparece 7,50%, ¿qué valor hemos introducido con anterioridad?",
+   "opciones": [
+    "a) 0,75",
+    "b) 7,5",
+    "c) 75",
+    "d) 0,075"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-004",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 4,
+   "enunciado": "Queremos Introducir números de teléfono en una columna. ¿Qué formato de celda será el más adecuado en Excel 365?",
+   "opciones": [
+    "a) Texto.",
+    "b) Especial.",
+    "c) Número.",
+    "d) General."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-005",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 5,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 00,## ¿qué mostrará si introducimos el valor 7,589 en la misma?",
+   "opciones": [
+    "a) 07,580",
+    "b) 7,589",
+    "c) 07,59",
+    "d) 08"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-006",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 6,
+   "enunciado": "¿Qué valor devuelve la función =ENTERO(-12,6) en Excel?",
+   "opciones": [
+    "a) 12",
+    "b) -13",
+    "c) -12",
+    "d) 13"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-007",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 7,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: 0,## ¿qué mostrará si introducimos el valor 0,7 en la misma?",
+   "opciones": [
+    "a) 7",
+    "b) 0,7",
+    "c) 0,70",
+    "d) ,7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-008",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 8,
+   "enunciado": "Si hemos configurado el formato personalizado 000.000,00 en una celda de Excel, ¿qué se mostrará si introducimos el valor 65897,689?",
+   "opciones": [
+    "a) 65897,689",
+    "b) 65899",
+    "c) 065.897,69",
+    "d) 065897,69"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-009",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 9,
+   "enunciado": "¿Qué valor especificaremos en la tercera sección de un formato personalizado en Excel?",
+   "opciones": [
+    "a) Valores negativos",
+    "b) Valores cero",
+    "c) Valores positivos",
+    "d) Valores de texto"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-010",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 10,
+   "enunciado": "La celda F8 de una hoja Excel, contiene el número 7,678554. ¿Qué resultado nos devolverá la función =TRUNCAR(F8;2)?",
+   "opciones": [
+    "a) 7",
+    "b) 7,67",
+    "c) 8",
+    "d) 7,68"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-ex-05-011",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 11,
+   "enunciado": "En la celda A1 hemos introducido el número 5,29; dicha celda tiene el formato 00,0 ¿Qué mostrará?",
+   "opciones": [
+    "a) 5,29",
+    "b) 5,30",
+    "c) 05,29",
+    "d) 05,3"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-012",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 12,
+   "enunciado": "¿Qué resultado nos devolverá la función =COCIENTE(5;0)?",
+   "opciones": [
+    "a)#¡REF!",
+    "b)0",
+    "c)5",
+    "d)#¡DIV/0!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-ex-05-013",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 13,
+   "enunciado": "En una celda de Excel hemos configurado el formato personalizado ##.000,00. Señala qué se mostrará en la celda si introducimos el valor 275.",
+   "opciones": [
+    "a) 275",
+    "b) 00.275.00",
+    "c) 275,00",
+    "d) 275,0"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-014",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 14,
+   "enunciado": "En Excel 365, si una celda tiene configurado el siguiente tipo de formato personalizado: ##,00 ¿qué mostrará si introducimos el valor 2,5 en la misma?",
+   "opciones": [
+    "a) 02,50",
+    "b) 2,5",
+    "c) 2,50",
+    "d) 02,5"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-ex-05-015",
+   "tema": "excel",
+   "origen": "examenes",
+   "test": "Examen 5",
+   "n": 15,
+   "enunciado": "En el formato número personalizado de Excel 365, ¿qué significa el carácter #?",
+   "opciones": [
+    "a) Muestra un dígito o cero (dígito obligatorio).",
+    "b) Muestra el caracter #",
+    "c) Muestra un dígito o nada (dígito no obligatorio).",
+    "d) Muestra los valores de una fecha."
+   ],
+   "correcta": 2
+  },
+  {
    "id": "w-vo-01-001",
    "tema": "word",
    "origen": "votaciones",
@@ -8654,6 +11517,1571 @@
     "d) Intro"
    ],
    "correcta": 0
+  },
+  {
+   "id": "x-vo-02-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 1,
+   "enunciado": "En Excel 365, las referencias a las celdas son de 3 tipos:",
+   "opciones": [
+    "Absolutas, relativas y mixtas.",
+    "Filas, columnas y celdas.",
+    "Textos, fechas y números",
+    "Totales, parciales y relativas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-02-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 2,
+   "enunciado": "La referencia $A1 es un tipo de referencia…",
+   "opciones": [
+    "Absoluta",
+    "Relativa",
+    "Externa",
+    "Mixta"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-003",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 3,
+   "enunciado": "Si trabajamos con un libro de Excel con varias hojas, y queremos hacer referencia a la celda C2 de la Hoja 3, ¿cómo construimos esa referencia?",
+   "opciones": [
+    "[Hoja3]C2",
+    "Hoja3!C2",
+    "C2!Hoja3",
+    "Hoja3"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-02-004",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 4,
+   "enunciado": "En una hoja Excel queremos rellenar la columna E con los valores de la columna D, que contiene valores numéricos, sumándoles a cada uno el valor de la celda B1, también numérica. ¿Qué formula hay que escribir en la celda E1 para que la referencia a la celda B1 sea absoluta y no cambie al copiar la fórmula en toda la columna E? (Aux AGE 2019)",
+   "opciones": [
+    "=D1+$B$1",
+    "=D1+(B1)",
+    "=D1+$B1",
+    "=D1+\"B1\""
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-02-005",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 5,
+   "enunciado": "¿Qué indica el error #¿NOMBRE? en Excel 365?",
+   "opciones": [
+    "El ancho de la columna no es suficiente",
+    "Se ha introducido un valor numérico no válido",
+    "No se reconoce el nombre de la función",
+    "La referencia introducida no es válida"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 6,
+   "enunciado": "Señala qué tipo de error mostrará Excel cuando se introduce un argumento u operando incorrecto (por ejemplo, sumar productos de un texto).",
+   "opciones": [
+    "#¿NOMBRE?",
+    "#¡VALOR!",
+    "#¡REF!",
+    "#¡NUM!"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-02-007",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 7,
+   "enunciado": "La aparición del símbolo ##### en una celda Excel significa: (Aux AGE 2005)",
+   "opciones": [
+    "Una fórmula intenta dividir por 0.",
+    "Se utiliza un nombre que Excel no reconoce.",
+    "Excel no puede calcular los valores introducidos.",
+    "El ancho de la columna no es suficiente para mostrar el contenido."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-008",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 8,
+   "enunciado": "En Excel 365, si tenemos en una celda la operación =A1+B2, siendo el contenido de la celda A1=5 y el de la celda B2=”hola”, que nos mostrará esa celda a modo de error? Aux AGE 2015)",
+   "opciones": [
+    "#N/A",
+    "#¡NUM!",
+    "#¡VALOR!",
+    "#ERROR!!!"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-009",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 9,
+   "enunciado": "En una celda de mi hoja Excel aparece el siguiente resultado: #REF!, ¿Por qué cree que ha pasado?:",
+   "opciones": [
+    "Es el resultado de una fórmula que divide por cero.",
+    "Tenemos en una celda del rango un argumento de texto donde espera uno numérico.",
+    "Se ha eliminado una celda a la que hace referencia la fórmula.",
+    "Olvidé añadir el signo = al comienzo de la formula."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-02-010",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 10,
+   "enunciado": "Indica qué error se produce cuando utilizamos un operador de intersección de dos rangos, que no tienen celdas en común.",
+   "opciones": [
+    "#¡REF!",
+    "#¡N/D!",
+    "#¡VALOR!",
+    "#¡NULO!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-011",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 11,
+   "enunciado": "Señala qué error se produce cuando se introduce un valor numérico no válido en una función (por ejemplo, un número negativo en una raíz cuadrad.",
+   "opciones": [
+    "#¡REF!",
+    "#¡VALOR!",
+    "#¡NULO!",
+    "#¡NUM!"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-012",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 12,
+   "enunciado": "¿Cuál de los siguientes no es un tipo de operador?",
+   "opciones": [
+    "Operador de referencia",
+    "Operador de función",
+    "Operador de comparación",
+    "Operador de texto"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-02-013",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 13,
+   "enunciado": "En una hoja de cálculo Excel ¿qué debemos emplear al inicio de una fórmula matemática que queramos incluir en una celda? (Aux AGE 2001)",
+   "opciones": [
+    "El símbolo matemático de la operación de que se trate.",
+    "El signo de apertura de paréntesis: (.",
+    "La identificación de las celdas donde se contengan los valores a los que aplicamos la fórmula.",
+    "El signo igual: =."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-02-014",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 2",
+   "n": 14,
+   "enunciado": "En Excel 365, ¿cuál de los siguientes es un operador válido para comenzar una fórmula en una celda? (AUX ADVO Extraordinario LIBRE 2024)",
+   "opciones": [
+    "=",
+    "/",
+    "$",
+    "&"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 1,
+   "enunciado": "¿Qué atajo usamos para abrir el cuadro formato de celdas?",
+   "opciones": [
+    "CTRL + F1",
+    "F1",
+    "CTRL + 1",
+    "F4"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-03-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 2,
+   "enunciado": "Señala cuál de las siguientes no es un tipo de alineación vertical de celdas:",
+   "opciones": [
+    "Rellenar",
+    "Superior",
+    "Inferior",
+    "Distribuida"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-003",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 3,
+   "enunciado": "En Excel ¿en qué ficha se encuentran los botones que nos permiten manipular la alineación de números y caracteres de una celda? (Aux AGE 2002)",
+   "opciones": [
+    "En ficha “Inicio”, grupo Párrafo.",
+    "En ficha “Inicio”, grupo Alineación.",
+    "En ficha \"Disposición de página\", grupo Configurar página.",
+    "En ficha \"Vista\"."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-03-004",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 4,
+   "enunciado": "¿Qué efecto tendrá en Excel activar la función “Ajustar texto”?",
+   "opciones": [
+    "Permite cambiar el ángulo de orientación del texto.",
+    "Reduce el tamaño de la fuente hasta que se muestre entero en una sola.",
+    "El contenido se muestra en la celda donde lo hemos introducido, adaptando el alto y mostrándose incluso en varias líneas.",
+    "Si tenemos varias celdas seleccionadas, al activar esta casilla se unirán en una sola."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "x-vo-03-005",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 5,
+   "enunciado": "En Excel 365, si seleccionamos tres celdas con datos numéricos, y las combinamos y centramos, ¿qué ocurrirá? (Aux AGE 2017)",
+   "opciones": [
+    "Se conservan solo los datos del extremo superior izquierdo.",
+    "Se borrarán los datos de las celdas.",
+    "Se conservará el valor de la suma de los datos.",
+    "Se conservará el valor promedio."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 6,
+   "enunciado": "¿Cuántos decimales por defecto muestra el formato “Número”?",
+   "opciones": [
+    "Ninguno",
+    "2",
+    "3",
+    "1"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-03-007",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 7,
+   "enunciado": "Por defecto, ¿cuál es el formato número aplicado en Excel 365?",
+   "opciones": [
+    "General",
+    "Número",
+    "Texto",
+    "Contabilidad"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-008",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 8,
+   "enunciado": "¿Qué formato de número vamos a configurar si queremos introducir en una celda un número de la seguridad social?",
+   "opciones": [
+    "Especial",
+    "Texto",
+    "Número",
+    "Personalizado"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-03-009",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 9,
+   "enunciado": "En Excel 365, en un campo de tipo Fracción introducimos el valor 2/4. ¿Qué valor mostrará en la hoja tras sacar el foco de la celda? (Aux AGE 2017)",
+   "opciones": [
+    "2/4",
+    "1/2",
+    "0,5",
+    "50%"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-03-010",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 3",
+   "n": 10,
+   "enunciado": "En Microsoft Excel 365, si una celda tiene el valor 1 con formato Número y se cambia a formato de Fecha corta, ¿qué contenido se mostrará visualmente en la celda",
+   "opciones": [
+    "01/01/1900",
+    "01/01/1990",
+    "01/01/0001",
+    "1 de enero de 2026"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-04-001",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 1,
+   "enunciado": "En el formato personalizado, ¿qué carácter utilizamos para añadir un dígito no obligatorio?",
+   "opciones": [
+    "a) 0",
+    "b) $",
+    "c) *",
+    "d) #"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-002",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 2,
+   "enunciado": "¿En cuántas secciones como máximo se puede dividir el formato personalizado de Excel?",
+   "opciones": [
+    "a) Dos",
+    "b) Cuatro",
+    "c) Una",
+    "d) El formato personalizado no existe en Excel."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-003",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 3,
+   "enunciado": "En Excel 365, el tipo de formato personalizado \"#.##0,00 €;[Rojo]-#.##0,00 €\" (comillas no incluidas), aplicado a una celda, ¿qué representación tendría en la celda?",
+   "opciones": [
+    "a) Daría un error de formato pues no es posible anidar formatos.",
+    "b) Corta sin redondeo a dos decimales, coloca el símbolo del euro y cambia a color rojo los valores negativos.",
+    "d) Redondea a dos decimales y aplica formato condicional con color rojo a la resta del valor de la celda con el de la fórmula aplicada.",
+    "c) Redondea a dos decimales, coloca el símbolo del euro y cambia a color rojo los valores negativos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-004",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 4,
+   "enunciado": "En una hoja Excel introducimos el siguiente dato (sin las comillas) en una celda: \"01/01/2021\". A continuación, aplicamos el siguiente formato personalizado (sin las comillas) a la celda: \"mmm-aa\". ¿Qué se visualizará en la celda? (Adm. AGE Extraordinario 365)",
+   "opciones": [
+    "d) 01-ene-21",
+    "c) 44197",
+    "b) 01/01/2021",
+    "a) ene-21"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "x-vo-04-005",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 5,
+   "enunciado": "En Excel, si una celda tiene el siguiente tipo de formato personalizado #.### y el valor que introduzco es 123456,98 ¿cuál de las siguientes visualizaciones es la correcta? (Aux AGE 2018)",
+   "opciones": [
+    "a) 123.456,98",
+    "c) 123.457",
+    "b) 123456,98",
+    "d) 123457"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-006",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 6,
+   "enunciado": "¿Cuál será el resultado de la función =COCIENTE(9;4)?",
+   "opciones": [
+    "b) 2",
+    "a) 36",
+    "d) 44",
+    "c) 2,25"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "x-vo-04-007",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 7,
+   "enunciado": "¿Qué función utilizaremos en Excel 365 si queremos redondear el contenido de una celda al entero inferior más próximo?",
+   "opciones": [
+    "b) TRUNCAR",
+    "c) ENTERO",
+    "a) REDONDEAR",
+    "REDINF"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "x-vo-04-008",
+   "tema": "excel",
+   "origen": "votaciones",
+   "test": "Votaciones clase 4",
+   "n": 8,
+   "enunciado": "¿Cuál es la finalidad de =TRUNCAR(número; nº decimales)?",
+   "opciones": [
+    "d) Convertir el número en texto",
+    "c) Eliminar decimales dejando solo los indicados, sin redondear",
+    "b) Eliminar todos los decimales",
+    "a) Redondear al número entero más cercano"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-01-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 1,
+   "enunciado": "¿Qué tipo de archivo identifica la extensión .doc cuando trabajamos con Word 365?",
+   "opciones": [
+    "Una plantilla de Word compatible con versiones anteriores a Word 2007.",
+    "Un documento de Word en formato Word 97-2003.",
+    "Un documento de Word basado en XML, correspondiente al formato predeterminado actual.",
+    "Un documento de Word habilitado para almacenar macros."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-01-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 2,
+   "enunciado": "Al configurar una impresión personalizada, queremos obtener las páginas 1 y 3, todas las comprendidas entre la 5 y la 12 (ambas inclusive) y la página 14. ¿Qué expresión debemos escribir en el apartado Páginas?",
+   "opciones": [
+    "1-3,5-12,14",
+    "1,3,5,12,14",
+    "1,3,5-12,14",
+    "1;3;5-12;14"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-01-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 3,
+   "enunciado": "La interfaz de Word 365 ofrece información sobre el documento, como la página actual, el recuento de palabras y el idioma de revisión. ¿En qué elemento se muestran estos datos?",
+   "opciones": [
+    "Panel de navegación.",
+    "Barra de estado.",
+    "Barra de herramientas de acceso rápido.",
+    "Barra de título."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-01-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 4,
+   "enunciado": "Tras seleccionar un fragmento de texto, deseamos aplicarle el efecto Doble tachado. ¿Qué procedimiento permite hacerlo en Word 365?",
+   "opciones": [
+    "Acceder a la pestaña Inicio, abrir el cuadro de diálogo Fuente mediante su iniciador y activar la opción Doble tachado.",
+    "Acceder a la pestaña Diseño, grupo Formato del documento, y seleccionar el efecto Doble tachado.",
+    "Acceder a la pestaña Inicio, grupo Párrafo, y seleccionar Doble tachado en el menú Bordes.",
+    "Acceder al cuadro de diálogo Fuente, pestaña Avanzado, y modificar la opción Espaciado a Doble tachado."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-01-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 5,
+   "enunciado": "¿Cuál de las siguientes afirmaciones describe correctamente el funcionamiento de la Barra de herramientas de acceso rápido de Word 365?",
+   "opciones": [
+    "Contiene necesariamente todos los comandos de la pestaña Inicio y no admite modificaciones.",
+    "Muestra información relativa al documento, como el número de palabras y la posición del cursor.",
+    "Permite incorporar comandos utilizados frecuentemente, manteniéndolos accesibles con independencia de la pestaña activa de la cinta de opciones.",
+    "Permite modificar exclusivamente las opciones generales de funcionamiento de Word, sin ejecutar comandos sobre el documento."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-01-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 6,
+   "enunciado": "Para incorporar el comando Configurar página a la Barra de herramientas de acceso rápido de Word 365, ¿qué procedimiento debemos seguir?",
+   "opciones": [
+    "Desde Archivo > Opciones > Personalizar cinta de opciones, seleccionar Configurar página y activar Mostrar en barra de acceso rápido.",
+    "Desde la pestaña Disposición, seleccionar Configurar página y activar la opción Incorporar a la barra de estado.",
+    "Desde Archivo > Opciones > Barra de herramientas de acceso rápido, localizar el comando en la lista correspondiente y utilizar Agregar.",
+    "Desde la pestaña Inicio, grupo Edición, seleccionar Personalizar y añadir el comando Configurar página a la barra de título."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-01-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 7,
+   "enunciado": "¿Qué sucede al pulsar la tecla Alt mientras editamos un documento con Word 365?",
+   "opciones": [
+    "Se abre directamente la vista Backstage en la opción Guardar como.",
+    "Se activa automáticamente el cuadro de diálogo Personalizar teclado.",
+    "Se muestra el panel de navegación y se selecciona el cuadro de búsqueda.",
+    "Se muestran indicadores de teclas sobre las pestañas y determinados comandos, que permiten acceder a ellos mediante el teclado."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-01-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 8,
+   "enunciado": "La cinta de opciones de Word 365 admite diferentes modos de visualización. ¿Cuál de las siguientes afirmaciones acerca de ellos es correcta?",
+   "opciones": [
+    "El Modo de pantalla completa permite ocultar las pestañas y los comandos de la cinta, que pueden mostrarse temporalmente cuando sea necesario.",
+    "La opción Mostrar solo pestañas mantiene visibles permanentemente todos los comandos de la pestaña seleccionada.",
+    "La opción Mostrar siempre la cinta de opciones oculta automáticamente los comandos cuando el cursor se sitúa en el documento.",
+    "La cinta de opciones únicamente permite ocultar los comandos, sin posibilidad de ocultar también las pestañas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-01-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 9,
+   "enunciado": "Un usuario está preparando un documento de Word 365 que contiene comentarios, información sobre sus autores y otros datos que podrían no resultar visibles durante la edición habitual. Antes de compartirlo con personas ajenas a la organización, desea comprobar si contiene información oculta o datos personales y, en su caso, eliminarlos. Respecto a las herramientas disponibles en Archivo > Información, señale la afirmación correcta.",
+   "opciones": [
+    "La opción Comprobar accesibilidad permite identificar y eliminar automáticamente los datos personales asociados a las propiedades del archivo, así como los comentarios y las marcas de revisión existentes.",
+    "La herramienta Inspeccionar documento, accesible desde Comprobar si hay problemas, permite detectar determinados tipos de información oculta y datos personales, ofreciendo la posibilidad de eliminarlos.",
+    "La opción Administrar documento permite localizar toda la información oculta del archivo y eliminarla de forma selectiva, conservando únicamente los datos de autoría que el usuario determine.",
+    "La herramienta Proteger documento permite identificar los comentarios y los datos personales almacenados, eliminándolos automáticamente al seleccionar Marcar como final."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-01-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 10,
+   "enunciado": "Al establecer una sangría especial de Primera línea mediante el cuadro de diálogo Párrafo, ¿desde qué referencia calcula Word 365 el desplazamiento de esa línea?",
+   "opciones": [
+    "Del margen izquierdo de la página.",
+    "Del margen derecho de la página.",
+    "De la sangría izquierda establecida para el párrafo.",
+    "De la sangría derecha establecida para el párrafo."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-01-011",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 11,
+   "enunciado": "De los siguientes grupos de comandos, ¿cuál NO aparece de forma predeterminada en la pestaña Inicio de la cinta de opciones de Word 365?",
+   "opciones": [
+    "Organizar.",
+    "Portapapeles.",
+    "Párrafo.",
+    "Estilos."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-01-012",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 12,
+   "enunciado": "Escribimos =rand() en una línea en blanco y pulsamos Intro. ¿Qué resultado genera Word 365 de forma predeterminada?",
+   "opciones": [
+    "Se insertan números aleatorios distribuidos en diferentes líneas del documento.",
+    "Se abre un cuadro de diálogo desde el que podemos seleccionar el número de párrafos que deseamos generar.",
+    "Se inserta texto de ejemplo compuesto por cinco párrafos, cada uno de ellos con tres oraciones.",
+    "Se genera automáticamente texto de ejemplo formado por tres párrafos de tres líneas cada uno."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-01-013",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 13,
+   "enunciado": "Entre las características de formato siguientes, ¿cuál se incluye en los efectos del cuadro de diálogo Fuente de Word 365?",
+   "opciones": [
+    "Estilo Negrita.",
+    "Color de fuente.",
+    "Tamaño de fuente.",
+    "Superíndice."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-01-014",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 14,
+   "enunciado": "Una plantilla de Word 365 debe estar habilitada para macros y permitir conservar determinadas personalizaciones y código VBA. ¿Qué extensión le corresponde?",
+   "opciones": [
+    ".docm.",
+    ".dotm.",
+    ".dotx.",
+    ".docx."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-01-015",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 1",
+   "n": 15,
+   "enunciado": "Durante la revisión de un documento extenso elaborado en Word 365, se necesita localizar las apariciones de una determinada palabra que tengan aplicado el formato de fuente Negrita, sin que la búsqueda incluya las apariciones de esa misma palabra que presenten otro formato. ¿Cuál de los siguientes procedimientos permite realizar esta operación?",
+   "opciones": [
+    "Introducir la palabra en el cuadro de búsqueda del Panel de navegación y activar la opción Solo palabras completas, que limita los resultados a las coincidencias con el mismo formato que el texto seleccionado.",
+    "Acceder a Búsqueda avanzada, introducir la palabra y seleccionar la opción Usar caracteres comodín, que permite distinguir las coincidencias según los atributos de fuente aplicados.",
+    "Abrir Búsqueda avanzada, introducir la palabra en el campo Buscar y establecer el criterio correspondiente mediante Formato > Fuente, seleccionando el estilo Negrita.",
+    "Acceder a Buscar y reemplazar, introducir la palabra en el campo Buscar y activar Coincidir mayúsculas y minúsculas, de manera que se excluyan las coincidencias que no presenten el formato de fuente indicado."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 1,
+   "enunciado": "En Microsoft Word 365, ¿cuál de las siguientes afirmaciones describe correctamente un encabezado de página y su inserción?",
+   "opciones": [
+    "Es el primer párrafo de cada página y se configura desde Disposición > Párrafo.",
+    "Es el contenido situado en la zona superior de la página, que puede repetirse, y se inserta desde Insertar > Encabezado.",
+    "Es un cuadro de texto que debe insertarse desde Inicio > Edición y no admite imágenes.",
+    "Es un elemento que aparece exclusivamente en la primera página y se configura desde Vista > Ventana."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-02-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 2,
+   "enunciado": "Hemos creado un hipervínculo a una página web y queremos mostrar un mensaje personalizado al situar el puntero sobre él. ¿Qué opción debemos utilizar?",
+   "opciones": [
+    "Editar vínculo > Dirección, sustituyendo la URL por el mensaje deseado.",
+    "Insertar > Marcador, escribiendo el mensaje como nombre del marcador.",
+    "Información en pantalla, en el cuadro de diálogo Insertar o Modificar hipervínculo.",
+    "Inicio > Estilos, modificando el estilo Hipervínculo para incluir el mensaje."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 3,
+   "enunciado": "Al insertar un gráfico en Word 365, ¿cuál de las siguientes afirmaciones es correcta?",
+   "opciones": [
+    "Debe importarse necesariamente como imagen desde Excel, por lo que sus datos no pueden modificarse.",
+    "Es posible crearlo desde Insertar > Gráfico y modificar sus datos en la hoja de cálculo asociada.",
+    "Word permite insertarlo, pero solo admite cambiar las etiquetas, no los valores de los ejes.",
+    "Los gráficos de dispersión no se encuentran entre los tipos admitidos por Word 365."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-02-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 4,
+   "enunciado": "Para modificar manualmente el contorno que sigue el texto alrededor de una imagen de Word 365, ¿qué opción de ajuste debe utilizarse?",
+   "opciones": [
+    "En línea con el texto, mediante el comando Editar puntos de ajuste.",
+    "Delante del texto, mediante las opciones de alineación del párrafo.",
+    "Detrás del texto, utilizando el comando Organizar > Agrupar.",
+    "Estrecho o Transparente y, después, Editar puntos de ajuste."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-02-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 5,
+   "enunciado": "Respecto a la configuración del margen de encuadernación en Word 365, señale la afirmación correcta.",
+   "opciones": [
+    "La posición del medianil puede fijarse libremente en Superior incluso cuando se activa Formato libro.",
+    "Al utilizar Márgenes simétricos, Word determina automáticamente la posición del medianil y deshabilita su selección manual.",
+    "Los márgenes simétricos no pueden emplearse para documentos impresos a doble cara.",
+    "La opción Dos páginas por hoja obliga a establecer el medianil en la posición Superior."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-02-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 6,
+   "enunciado": "Un documento contiene varias páginas en orientación vertical. Se desea que una página intermedia aparezca en horizontal, sin afectar a las demás. ¿Cómo puede conseguirse?",
+   "opciones": [
+    "Aplicando Horizontal desde Disposición, porque Word conserva automáticamente la orientación de las restantes páginas.",
+    "Insertando saltos de página antes y después de la página que se quiere modificar.",
+    "Delimitando esa página mediante saltos de sección y estableciendo la orientación horizontal en dicha sección.",
+    "Utilizando exclusivamente un salto de línea manual al principio de la página."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 7,
+   "enunciado": "En Microsoft Word 365, ¿qué efecto produce insertar un salto de sección Continua?",
+   "opciones": [
+    "Crea una sección nueva en la misma página, siempre que la distribución del contenido lo permita.",
+    "Inicia la siguiente sección en la página siguiente, con independencia del espacio disponible.",
+    "Comienza una sección nueva en la siguiente página par.",
+    "Finaliza únicamente el párrafo actual sin crear una sección independiente."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-02-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 8,
+   "enunciado": "En relación con las Tablas rápidas de Word 365, señale la afirmación correcta.",
+   "opciones": [
+    "Son tablas de Excel que Word convierte automáticamente en imágenes.",
+    "Son exclusivamente tablas de una fila y dos columnas que se generan al pulsar TAB.",
+    "Constituyen diseños de tabla predeterminados disponibles desde Insertar > Tabla > Tablas rápidas, que pueden reutilizarse.",
+    "Permiten crear tablas únicamente a partir de texto previamente seleccionado."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-02-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 9,
+   "enunciado": "Al acceder al panel Formato de imagen de Word 365, ¿cuál de los siguientes elementos NO corresponde a una categoría de ajustes propia de dicho panel?",
+   "opciones": [
+    "Efectos.",
+    "Imagen.",
+    "Diseño y propiedades.",
+    "Diseño de gráfico."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-02-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 2",
+   "n": 10,
+   "enunciado": "En Word 365, una vez seleccionado el texto al que queremos asociar una observación, ¿qué procedimiento permite iniciar un comentario?",
+   "opciones": [
+    "Seleccionar Comentario en la ficha Insertar y redactar el comentario, que posteriormente puede publicarse.",
+    "Seleccionar en la ficha Revisar Control de cambios y después Aceptar todas las revisiones.",
+    "Seleccionar Mostrar marcado y elegir Marcas de formato.",
+    "Seleccionar Comentario En la ficha Revisar y redactar el comentario, que posteriormente puede publicarse."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 1,
+   "enunciado": "En Microsoft Word 365, ¿cuál es la diferencia habitual entre una nota al pie y una nota al final?",
+   "opciones": [
+    "La nota al pie se sitúa en el encabezado y la nota al final, al pie de la página.",
+    "Las dos se muestran al final del documento, pero utilizan símbolos diferentes.",
+    "La nota al pie se muestra normalmente al pie de la página y la nota al final al final del documento o de la sección.",
+    "La nota al pie debe insertarse manualmente, mientras que la nota al final se crea automáticamente."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 2,
+   "enunciado": "Respecto a las líneas de cuadrícula de Microsoft Word 365, indique la afirmación correcta.",
+   "opciones": [
+    "Son líneas de referencia que facilitan la alineación de objetos y pueden mostrarse desde Vista.",
+    "Son bordes de página que se imprimen automáticamente con el documento.",
+    "Son líneas que aparecen al insertar imágenes y no pueden ocultarse.",
+    "Constituyen guías situadas únicamente en los márgenes superior e inferior."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 3,
+   "enunciado": "En la combinación de correspondencia de Word 365, ¿para qué sirve el comando Asignar campos?",
+   "opciones": [
+    "Para indicar cuáles de los campos de la lista de destinatarios se mostrarán u ocultarán en todas las tablas.",
+    "Para establecer los campos utilizados obligatoriamente para filtrar y ordenar los destinatarios.",
+    "Para crear automáticamente un origen de datos nuevo a partir del texto del documento.",
+    "Para relacionar campos de la lista de destinatarios con los campos que Word espera utilizar, como Nombre o Apellidos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-03-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 4,
+   "enunciado": "En relación con la herramienta Control de cambios de Microsoft Word 365, señale la afirmación INCORRECTA.",
+   "opciones": [
+    "Permite registrar modificaciones realizadas durante la revisión de un documento.",
+    "En el modo Revisión simple se muestran todas las inserciones en el margen del documento, pero no las eliminaciones.",
+    "Las eliminaciones pueden mostrarse tachadas y las inserciones subrayadas.",
+    "La pestaña Revisar permite configurar cómo se muestran las modificaciones registradas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-03-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 5,
+   "enunciado": "En Microsoft Word 365, ¿cuál de las siguientes opciones describe una tabla de ilustraciones?",
+   "opciones": [
+    "Una tabla formada exclusivamente por imágenes insertadas dentro de sus celdas.",
+    "Un diseño de tabla predeterminado que puede recuperarse desde la galería Tablas rápidas.",
+    "Una lista generada a partir de los títulos de ilustraciones, imágenes o tablas, que puede mostrar sus números de página.",
+    "Una tabla de contenido creada a partir de los estilos Título 1 y Título 2."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 6,
+   "enunciado": "¿En qué pestaña de Word 365 se encuentra el comando Comparar, que permite hace una comparación entre dos documentos de Word?",
+   "opciones": [
+    "Ayuda.",
+    "Revisar.",
+    "Vista.",
+    "Insertar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-03-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 7,
+   "enunciado": "En Word 365, ¿en qué pestaña de la cinta de opciones se encuentran los comandos para ver y grabar macros, además de la pestaña Programador?",
+   "opciones": [
+    "Vista.",
+    "Disposición.",
+    "Referencias.",
+    "Insertar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-03-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 8,
+   "enunciado": "Se desea traducir a otro idioma un fragmento de texto seleccionado en Word 365. ¿Qué recorrido permite acceder a esta función?",
+   "opciones": [
+    "Insertar > Vínculos > Traducir selección.",
+    "Vista > Idioma > Traducir documento.",
+    "Referencias > Idioma > Traductor.",
+    "Revisar > Idioma > Traducir."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-03-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 9,
+   "enunciado": "Para generar en Word 365 una relación alfabética de términos y las páginas donde aparecen, ¿qué herramienta debemos utilizar?",
+   "opciones": [
+    "Referencias > Tabla de contenido, aplicando previamente el estilo Título 1.",
+    "Insertar > Elementos rápidos > Autotexto.",
+    "Referencias > Índice, marcando previamente las entradas que deban incluirse.",
+    "Insertar > Vínculos > Marcador, sin necesidad de identificar entradas."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-03-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 3",
+   "n": 10,
+   "enunciado": "En Word 365 queremos utilizar los títulos de los apartados para generar posteriormente una tabla de contenido automática. ¿Qué recurso resulta más adecuado?",
+   "opciones": [
+    "Aplicar estilos de título, como Título 1 y Título 2, a los apartados correspondientes.",
+    "Modificar únicamente el tamaño de fuente para distinguir los apartados.",
+    "Insertar manualmente tabulaciones y números de página junto a cada título.",
+    "Aplicar negrita y subrayado sin utilizar estilos ni niveles de esquema."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-001",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 1,
+   "enunciado": "En Word 365, ¿cómo podemos modificar la propiedad “Escala” del texto?",
+   "opciones": [
+    "Configurando el espaciado entre caracteres desde el grupo “Párrafo” de la ficha “Disposición”.",
+    "Desde la pestaña “Inicio”, en el grupo “Fuente”, comando “Escala”.",
+    "Accediendo al cuadro de diálogo “Fuente” y modificando la opción “Escala” en la pestaña Avanzado.",
+    "No es posible modificar la escala de los caracteres en Word 365."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-002",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 2,
+   "enunciado": "¿Qué utilidad tiene la opción “Orientación” que se encuentra en la pestaña “Disposición > Configurar página”?",
+   "opciones": [
+    "Permite cambiar la orientación de la página entre vertical y horizontal.",
+    "Permite cambiar la orientación del texto dentro de los párrafos.",
+    "Permite girar imágenes insertadas en el documento.",
+    "Permite ajustar la alineación del texto en la página."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-003",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 3,
+   "enunciado": "En Word 365, ¿qué característica presenta la vista Modo de lectura?",
+   "opciones": [
+    "Permite visualizar los símbolos de formato como espacios y saltos de página.",
+    "Permite estructurar el contenido del documento mediante niveles jerárquicos.",
+    "Optimiza la visualización del documento para su lectura en pantalla, ocultando herramientas de edición",
+    "Por defecto, muestra el documento con todas las marcas de revisión en el panel de comentarios."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-004",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 4,
+   "enunciado": "En Word 365, si queremos abrir la herramienta Editor mediante un método abreviado de teclado, ¿qué combinación debemos utilizar?",
+   "opciones": [
+    "F5",
+    "F7",
+    "Ctrl + E",
+    "Alt + F7"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-005",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 5,
+   "enunciado": "Dentro de los formatos de archivo compatibles con Word 365, ¿qué indica la extensión .rtf?",
+   "opciones": [
+    "Un formato de texto enriquecido que permite compatibilidad entre diferentes procesadores de texto manteniendo parte del formato.",
+    "Un archivo de plantilla avanzada que incluye macros y automatizaciones complejas propias de Word.",
+    "Un formato exclusivo de Word para documentos protegidos mediante cifrado interno.",
+    "Un archivo de solo lectura que impide cualquier tipo de modificación del contenido."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-006",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 6,
+   "enunciado": "En un documento de Word 365, hemos insertado una tabla. ¿Qué fichas auxiliares se activan en la cinta de opciones?",
+   "opciones": [
+    "Diseño de tabla y Disposición de tabla.",
+    "Formato de tabla y Disposición de tabla.",
+    "Referencias de tabla y Vista de tabla.",
+    "Formato de tabla y Vista de tabla."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-007",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 7,
+   "enunciado": "¿Cuál de las siguientes es la función que cumplen los estilos en Word 365?",
+   "opciones": [
+    "Agrupar los párrafos en función de los formatos aplicados previamente.",
+    "Ordenar los párrafos según los formatos aplicados.",
+    "Aplicar de forma rápida un conjunto de formatos predefinidos al contenido del documento.",
+    "Eliminar automáticamente el formato del texto."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-008",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 8,
+   "enunciado": "El comando “Espaciado entre párrafos” en Word 365, cambia rápidamente el interlineado y el espacio entre párrafos, afectando a todos los párrafos existentes en el documento y a los nuevos. ¿En qué ficha de la cinta de opciones podemos encontrarlo?",
+   "opciones": [
+    "Diseño.",
+    "Disposición.",
+    "Inicio.",
+    "Revisar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-009",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 9,
+   "enunciado": "En Word 365, ¿qué ocurre si seleccionamos un párrafo de nuestro documento?",
+   "opciones": [
+    "Se activa la pestaña auxiliar “Formato de párrafo”.",
+    "Se muestra una mini barra de herramientas.",
+    "Se activa el panel de navegación.",
+    "Se abre el panel de estilos."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-010",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 10,
+   "enunciado": "¿Qué estilo se aplica por defecto al contenido de un documento nuevo de Word?",
+   "opciones": [
+    "Estilo “Título1”.",
+    "Estilo “Normal”.",
+    "Estilo “Párrafo”.",
+    "Estilo “Subtítulo1”."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-011",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 11,
+   "enunciado": "¿Qué herramienta de Word debemos usar para que se resalten todos los resultados coincidentes de una búsqueda?",
+   "opciones": [
+    "Por defecto, se resaltan todas las coincidencias.",
+    "Una vez realizada la búsqueda, dentro del cuadro de búsqueda pulsamos “Resaltado de lectura” > “Resaltar todo”.",
+    "Una vez realizada la búsqueda, pulsamos “Buscar todo”.",
+    "No es posible resaltar todas las coincidencias de una búsqueda en Word 365."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-012",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 12,
+   "enunciado": "Señale cuál de los siguientes métodos es adecuado para acceder a la edición de encabezado o pie de página:",
+   "opciones": [
+    "Doble clic en el área del margen izquierdo o derecho de la página.",
+    "Usando el comando correspondiente de la ficha “Inicio” de la cinta de opciones.",
+    "Clic con el botón secundario del ratón o doble clic en el área de encabezado o pie.",
+    "A través de “Opciones de Word”, activando el comando “Editar Encabezado y pie de página”."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-013",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 13,
+   "enunciado": "Al iniciar una combinación de correspondencia, ¿cuál de los siguientes documentos NO está disponible?",
+   "opciones": [
+    "Cartas.",
+    "Libro de Excel.",
+    "Mensajes de correo electrónico.",
+    "Etiquetas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-re-04-014",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 14,
+   "enunciado": "En Word 365, ¿para qué sirve un comentario?",
+   "opciones": [
+    "Para resaltar un texto del documento.",
+    "Para identificar una posición o selección de texto.",
+    "Para enlazar a una página web.",
+    "Para añadir una nota sobre una parte del documento."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-04-015",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 15,
+   "enunciado": "De forma predeterminada, en Word 365, dentro de la pestaña “Inicio” de la cinta de opciones, ¿cuál de los siguientes NO es un grupo de comandos?",
+   "opciones": [
+    "Fuente.",
+    "Portapapeles.",
+    "Referencias.",
+    "Estilos."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-016",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 16,
+   "enunciado": "Queremos aplicar medidas de seguridad a un documento de Word 365 antes de enviarlo a otros usuarios. Dentro de Archivo > Información > Proteger documento, indique qué opción NO está disponible:",
+   "opciones": [
+    "Cifrar con contraseña.",
+    "Restringir edición.",
+    "Marcar como final.",
+    "Convertir a PDF."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "w-re-04-017",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 17,
+   "enunciado": "En Word 365, ¿cuál de las siguientes opciones describe correctamente el funcionamiento de un salto de sección “Continua”?",
+   "opciones": [
+    "Crea una nueva sección, comenzando en la siguiente página impar.",
+    "Inserta una nueva sección y sitúa el contenido en la página siguiente.",
+    "Crea una nueva sección, comenzando en la misma página.",
+    "Inserta una nueva sección comenzando siempre en una página par."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-re-04-018",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 18,
+   "enunciado": "¿Qué es una combinación de correspondencia en Word 365?",
+   "opciones": [
+    "Una herramienta que permite unir un documento con una fuente de datos para generar documentos personalizados, como cartas o etiquetas.",
+    "Una función destinada exclusivamente a combinar varias imágenes dentro de un mismo documento.",
+    "Un sistema utilizado para proteger documentos mediante contraseña y firma digital.",
+    "Una utilidad que convierte automáticamente documentos Word en archivos PDF interactivos."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-019",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 19,
+   "enunciado": "¿Qué acción lleva a cabo la combinación de teclas Ctrl + L en Microsoft Word 365, con la configuración en español?",
+   "opciones": [
+    "Abre el cuadro de diálogo Buscar y reemplazar, en la pestaña Reemplazar.",
+    "Aplica alineación izquierda al párrafo seleccionado.",
+    "Abre el panel de navegación para buscar texto en el documento.",
+    "Permite seleccionar todo el contenido del documento."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-re-04-020",
+   "tema": "word",
+   "origen": "repaso",
+   "test": "Repaso 4",
+   "n": 20,
+   "enunciado": "Si queremos aplicar alineación izquierda a un párrafo de un documento de Microsoft Word 365, con la configuración en español, ¿qué combinación de teclas debemos utilizar?",
+   "opciones": [
+    "Ctrl + J.",
+    "Ctrl + E.",
+    "Ctrl + Q.",
+    "Ctrl + T."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "w-vf-01-001",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 1,
+   "enunciado": "No se puede cambiar el color de la Cinta de Opciones o de sus iconos (SOLO se puede\ncambiar la combinación de colores de Office, lo que afecta a la interfaz de todo el\nprograma).",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-002",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 2,
+   "enunciado": "La barra de herramientas acceso rápido, ofrece acceso rápido a comandos más usados.\nMuestra los botones de Autoguardado, guardar, rehacer y deshacer, aunque pueden\nmodificarse. No podemos cambiar la posición de la barra ni ocultarla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-003",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 3,
+   "enunciado": "La opción \"Agregar una firma digital\", en Word, permite agregar la firma digital del autor del documento,\ngarantizando su autenticidad e integridad.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-004",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 4,
+   "enunciado": "La herramienta Autoguardado está habilitada por defecto cuando el archivo está almacenado en OneDrive; si lo\nguardamos en el almacenamiento local, aparecerá desactivada.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-005",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 5,
+   "enunciado": "El tipo de fuente por defecto en Word es “Times New Roman (cuerpo)” tamaño 12. Con respecto al\ntamaño de la fuente, Word ofrece una lista de tamaños predefinidos que podemos elegir en\nla lista desplegable, donde el mínimo es 1 punto y el máximo es 72.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-006",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 6,
+   "enunciado": "Si trabajamos con una tabla en Word, el comando \"Dividir tabla\", divide la tabla en dos. La fila seleccionada, será la última fila de la primera tabla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-007",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 7,
+   "enunciado": "En Word, un marcador marca un lugar del documento que queramos encontrar fácilmente. . Los nombres de\nmarcador tienen que comenzar por una letra. Pueden incluir números y letras, pero no espacios.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-008",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 8,
+   "enunciado": "Un tema es un conjunto único de colores, fuentes y efectos, que se aplican a los elementos de un documento (formas, líneas, conjuntos de estilos, etc.). Por defecto, se utiliza el tema Office.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-01-009",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 9,
+   "enunciado": "El inspector de estilo nos muestra en un panel todos los estilos disponibles en Word: los predefinidos y los personales.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-01-010",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 1",
+   "n": 10,
+   "enunciado": "En Word existen 6 tipos de interlineado: Mínimo, máximo, múltiple, 1,5 líneas, doble y sencillo",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-001",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 1,
+   "enunciado": "En Word 365, el panel de navegación permite desplazarse por títulos, páginas y resultados de búsqueda dentro del documento.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-02-002",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 2,
+   "enunciado": "La vista Diseño web en Word, muestra el documento tal y como se imprimiría en papel, respetando márgenes, encabezados, pies de página y saltos de página definidos en el documento.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-003",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 3,
+   "enunciado": "El lector inmersivo solo está disponible en la versión web de Word y no en Word 365 de escritorio.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-004",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 4,
+   "enunciado": "Las marcas de formato que se muestran al activar la opción Mostrar todo en el grupo Párrafo forman parte del contenido real del documento y, por tanto, se imprimen siempre, aunque no sean visibles en pantalla.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-005",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 5,
+   "enunciado": "En Word 365, los estilos permiten aplicar de forma rápida y coherente un conjunto de formatos (fuente, tamaño, color y espaciado) a un texto, y además facilitan la creación automática de elementos como las tablas de contenido,",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-02-006",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 6,
+   "enunciado": "Al activar la opción \"Dividir\" dentro de la ficha Vista, Word crea dos vistas independientes del mismo documento, lo que permite trabajar simultáneamente en distintas partes del texto sin necesidad de abrir un segundo archivo.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "w-vf-02-007",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 7,
+   "enunciado": "El comando Bordes, accesible desde el grupo Párrafo de la ficha Inicio, permite aplicar bordes únicamente a tablas, siendo necesario acceder a otro menú distinto para aplicar bordes a párrafos.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-008",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 8,
+   "enunciado": "La herramienta Control de cambios registra todas las modificaciones realizadas en un documento, pero solo funciona si el documento está compartido con otros usuarios.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-009",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 9,
+   "enunciado": "Los comandos relacionados con la alineación del texto, sangrías, interlineado y espaciado entre párrafos se encuentran agrupados en el grupo Párrafo de la ficha \"Insertar\" de la cinta de opciones.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "w-vf-02-010",
+   "tema": "word",
+   "origen": "verdadero_falso",
+   "test": "Verdadero o falso 2",
+   "n": 10,
+   "enunciado": "En Word, el modo de lectura permite editar el documento con todas las herramientas de formato activas.",
+   "opciones": [
+    "Verdadero",
+    "Falso"
+   ],
+   "correcta": 1
   },
   {
    "id": "bas-in-01-041",

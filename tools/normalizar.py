@@ -7,8 +7,9 @@ Uso (desde la raíz del proyecto): python3 tools/normalizar.py"""
 import json, re
 
 ORIGEN, DESTINO = "informatica-todo.json", "tools/preguntas.json"
-ABBR = {"autoevaluacion": "au", "oficiales": "of", "examenes": "ex", "votaciones": "vo"}
-NOMBRE = {"Autoevaluacion": "Autoevaluación", "Oficial": "Oficial", "Examen": "Examen", "Votaciones Clase": "Votaciones clase"}
+ABBR = {"autoevaluacion": "au", "oficiales": "of", "examenes": "ex", "votaciones": "vo", "repaso": "re", "verdadero_falso": "vf"}
+NOMBRE = {"Autoevaluacion": "Autoevaluación", "Oficial": "Oficial", "Examen": "Examen", "Votaciones Clase": "Votaciones clase",
+          "Repaso": "Repaso", "Verdadero Falso": "Verdadero o falso"}
 TEMAS = {"4": "word", "5": "excel"}
 LETRA = {"word": "w", "excel": "x"}
 # Preguntas que dependen de una imagen que no tenemos. No entran hasta que se añada la imagen.
@@ -40,13 +41,15 @@ def oficiales_del_repo(preguntas):
     existentes = {}
     for p in preguntas:
         existentes.setdefault(clave(p), p)
+    # Las que tienen explicación propia conservan su orden: un test nuevo con la misma pregunta no debe reordenarlas.
+    con_explicacion = set(json.load(open("tools/respuestas/lote-24.json", encoding="utf8")))
     for r in repo["preguntas"]:
         e = EXAMENES_REPO.index(r["exam"]) + 1
         p = {"id": f"{LETRA_REPO[r['cat']]}-in-{e:02d}-{r['n']:03d}", "tema": r["cat"], "origen": "oficiales",
              "test": "INAP " + r["exam"].replace(" · ", " "), "n": r["n"], "enunciado": limpio(r["enunciado"]),
              "opciones": [limpio(o) for o in r["opciones"]], "correcta": r["correcta"]}
         ya = existentes.get(clave(p))
-        if ya and norm(ya["opciones"][ya["correcta"]]) == norm(p["opciones"][p["correcta"]]):
+        if ya and p["id"] not in con_explicacion and norm(ya["opciones"][ya["correcta"]]) == norm(p["opciones"][p["correcta"]]):
             p["opciones"], p["correcta"] = list(ya["opciones"]), ya["correcta"]
         preguntas.append(p)
     return len(repo["preguntas"])
