@@ -18452,6 +18452,1206 @@
     "Buscar una palabra o frase dentro de la página que estás viendo."
    ],
    "correcta": 3
+  },
+  {
+   "id": "bas-pr2-001",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 1,
+   "enunciado": "¿Cuál de estos NO es un principio básico del Esquema Nacional de Seguridad?",
+   "opciones": [
+    "Vigilancia continua.",
+    "Rentabilidad económica de las inversiones.",
+    "Diferenciación de responsabilidades.",
+    "Existencia de líneas de defensa."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "bas-pr2-002",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 2,
+   "enunciado": "Un organismo combina medidas físicas, lógicas y organizativas para que, si falla una barrera, otra frene el ataque. ¿Qué principio aplica?",
+   "opciones": [
+    "Existencia de líneas de defensa.",
+    "Reevaluación periódica.",
+    "Mínimo privilegio de acceso.",
+    "Diferenciación de responsabilidades."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "bas-pr2-003",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 3,
+   "enunciado": "Según el ENS, la responsabilidad de la seguridad de un sistema de información:",
+   "opciones": [
+    "Corresponderá solo a la empresa que fabricó el software.",
+    "Se reparte a partes iguales entre todas las personas usuarias.",
+    "Recaerá en la misma persona que se ocupa de su explotación.",
+    "Estará diferenciada de la responsabilidad sobre su explotación."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "bas-pr2-004",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 4,
+   "enunciado": "Que el ENS conciba la seguridad como un \"proceso integral\" significa que:",
+   "opciones": [
+    "Se resuelve instalando una única vez las herramientas técnicas adecuadas.",
+    "Es competencia exclusiva del personal informático, sin implicar a nadie más.",
+    "Solo se aplica cuando ya se ha producido un incidente en el sistema.",
+    "Abarca elementos humanos, materiales, técnicos, jurídicos y organizativos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "bas-pr2-005",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 5,
+   "enunciado": "El estudio de las consecuencias previsibles de un posible incidente, considerando su impacto y su probabilidad, es:",
+   "opciones": [
+    "La gestión de incidentes.",
+    "El análisis de riesgos.",
+    "La política de seguridad.",
+    "La auditoría de sistemas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "bas-pr2-006",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 6,
+   "enunciado": "Recibes un correo muy personalizado, con tu nombre, tu puesto y el de tu jefatura, que te pide con urgencia unas claves. Es un ejemplo de:",
+   "opciones": [
+    "Ataque de fuerza bruta sobre la contraseña.",
+    "Denegación de servicio.",
+    "Pharming en el servidor.",
+    "Phishing dirigido (spear phishing)."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "bas-pr2-007",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 7,
+   "enunciado": "Alguien llama haciéndose pasar por el servicio de informática y te pide la contraseña por teléfono. ¿Cómo se llama?",
+   "opciones": [
+    "Smishing.",
+    "Spyware.",
+    "Vishing.",
+    "Sniffing."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "bas-pr2-008",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 8,
+   "enunciado": "¿Qué diferencia principalmente a un gusano de un virus informático?",
+   "opciones": [
+    "El gusano necesita que la víctima abra un archivo infectado para poder existir.",
+    "El gusano solo afecta a los móviles y el virus solo a los ordenadores.",
+    "El gusano se propaga solo por la red, sin necesidad de infectar otro archivo.",
+    "El gusano es siempre inofensivo, mientras que el virus siempre destruye datos."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "bas-pr2-009",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 9,
+   "enunciado": "Descargas un juego gratuito que funciona, pero por detrás abre una puerta de acceso para un atacante. Es un:",
+   "opciones": [
+    "Cortafuegos.",
+    "Adware.",
+    "Troyano.",
+    "Gusano."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "bas-pr2-010",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 10,
+   "enunciado": "Miles de equipos envían a la vez peticiones a una web hasta saturarla. ¿De qué se trata?",
+   "opciones": [
+    "Un ataque de denegación de servicio distribuido (DDoS).",
+    "Un ataque de diccionario contra contraseñas.",
+    "Un ataque de intermediario (man in the middle).",
+    "Una campaña de phishing por correo masivo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "bas-pr2-011",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 11,
+   "enunciado": "¿Cuál es la función principal de un cortafuegos (firewall)?",
+   "opciones": [
+    "Filtrar el tráfico de red según unas reglas, permitiendo o bloqueando conexiones.",
+    "Eliminar los virus que ya están guardados en el disco duro del equipo.",
+    "Cifrar el contenido del disco para que no pueda leerse si roban el equipo.",
+    "Guardar copias de los archivos para poder recuperarlos después de un fallo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "bas-pr2-012",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 12,
+   "enunciado": "Teletrabajas desde una red que no controlas. ¿Qué crea un túnel cifrado hasta la red de tu organización?",
+   "opciones": [
+    "Una VPN.",
+    "Una red DMZ.",
+    "El modo Incógnito.",
+    "Un proxy de caché."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "bas-pr2-013",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 13,
+   "enunciado": "¿Qué copia incluye todos los cambios hechos desde la última copia completa?",
+   "opciones": [
+    "La incremental.",
+    "La diferencial.",
+    "La sincronizada.",
+    "La completa."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "bas-pr2-014",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 14,
+   "enunciado": "La regla 3-2-1 de copias de seguridad recomienda:",
+   "opciones": [
+    "Tres soportes distintos, dos copias en la oficina y una contraseña común.",
+    "Tres copias de los datos, en dos soportes distintos y una de ellas fuera del lugar.",
+    "Tres copias al día, en dos discos del mismo equipo y revisadas una vez al mes.",
+    "Tres personas responsables, dos copias cifradas y una sin cifrar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "bas-pr2-015",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 15,
+   "enunciado": "¿Para qué sirve principalmente una función resumen (hash) aplicada a un documento?",
+   "opciones": [
+    "Para comprobar que su contenido no ha cambiado.",
+    "Para evitar que otras personas puedan hacer copias de él.",
+    "Para reducir su tamaño y poder descomprimirlo más tarde.",
+    "Para ocultar su contenido y recuperarlo después con una clave."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "bas-pr2-016",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 16,
+   "enunciado": "Al firmar electrónicamente un documento con un certificado, ¿qué clave usa la persona firmante?",
+   "opciones": [
+    "La clave pública del destinatario.",
+    "Su clave pública.",
+    "Una clave compartida con el destinatario.",
+    "Su clave privada."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "bas-pr2-017",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 17,
+   "enunciado": "Te levantas un momento de tu puesto en una oficina con atención al público. ¿Qué atajo de Windows bloquea el equipo?",
+   "opciones": [
+    "Ctrl + L",
+    "Windows + L",
+    "Alt + F4",
+    "Windows + D"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "bas-pr2-018",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 18,
+   "enunciado": "Encuentras una memoria USB abandonada en el aparcamiento del trabajo. ¿Qué es lo correcto?",
+   "opciones": [
+    "Conectarla a tu equipo para ver los archivos y localizar a su dueño.",
+    "Formatearla en tu ordenador y aprovecharla para guardar tus documentos.",
+    "Entregarla al servicio de informática sin conectarla a ningún equipo.",
+    "Conectarla a un equipo que no estés usando y pasarle después el antivirus."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "bas-pr2-019",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 19,
+   "enunciado": "Un programa registra en secreto todo lo que tecleas, incluidas las contraseñas. Es un:",
+   "opciones": [
+    "Rogueware.",
+    "Rootkit de arranque.",
+    "Ransomware.",
+    "Keylogger."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "bas-pr2-020",
+   "tema": "basica",
+   "origen": "practica",
+   "test": "Práctica Seguridad de la información 2",
+   "n": 20,
+   "enunciado": "Según el ENS, la seguridad de un sistema debe contemplar acciones de:",
+   "opciones": [
+    "Prevención, sanción y publicidad.",
+    "Detección, facturación y archivo.",
+    "Respuesta, sustitución y despido.",
+    "Prevención, detección y respuesta."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "int-pr2-001",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 1,
+   "enunciado": "Quieres guardar de una sola vez todas las pestañas abiertas en una carpeta nueva de favoritos. ¿Qué pulsas en Edge?",
+   "opciones": [
+    "Ctrl + Mayús + O",
+    "Ctrl + D",
+    "Ctrl + Mayús + D",
+    "Ctrl + Mayús + B"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-002",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 2,
+   "enunciado": "Tienes varias pestañas abiertas y quieres cerrar solo la que estás viendo. ¿Qué atajo usas?",
+   "opciones": [
+    "Ctrl + Mayús + W",
+    "Ctrl + Mayús + T",
+    "Ctrl + W",
+    "Alt + F4"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-003",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 3,
+   "enunciado": "¿Cuál de estos atajos NO selecciona la dirección en la barra de direcciones de Edge?",
+   "opciones": [
+    "Ctrl + L",
+    "F4",
+    "Alt + D",
+    "Ctrl + U"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "int-pr2-004",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 4,
+   "enunciado": "¿Qué combinación pasa a la pestaña anterior?",
+   "opciones": [
+    "Alt + Flecha izquierda",
+    "Alt + Tab",
+    "Ctrl + Tab",
+    "Ctrl + Mayús + Tab"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "int-pr2-005",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 5,
+   "enunciado": "Estás en una página y quieres volver a la anterior sin usar el ratón. ¿Qué pulsas?",
+   "opciones": [
+    "Alt + Inicio",
+    "Alt + Flecha izquierda",
+    "Ctrl + Flecha izquierda",
+    "Ctrl + Mayús + Tab"
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "int-pr2-006",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 6,
+   "enunciado": "Una pestaña está reproduciendo sonido y necesitas silenciarla sin cerrar nada. ¿Qué atajo de Edge usas?",
+   "opciones": [
+    "Ctrl + M",
+    "Ctrl + S",
+    "Ctrl + Mayús + M",
+    "Ctrl + Mayús + U"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "int-pr2-007",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 7,
+   "enunciado": "Quieres copiar la pestaña actual en otra pestaña idéntica. ¿Qué pulsas en Edge?",
+   "opciones": [
+    "Ctrl + N",
+    "Ctrl + K",
+    "Ctrl + Mayús + K",
+    "Ctrl + T"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-008",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 8,
+   "enunciado": "En la barra de direcciones escribes solo \"boe\" y pulsas Ctrl + Entrar. ¿Qué hace Edge?",
+   "opciones": [
+    "Añade \"www.\" al principio y \".es\" al final.",
+    "Busca \"boe\" en una pestaña nueva en segundo plano.",
+    "Añade \"www.\" al principio y \".com\" al final.",
+    "Guarda \"boe\" como favorito y abre Favoritos."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-009",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 9,
+   "enunciado": "Copias un párrafo de una web y quieres pegarlo en un formulario sin su formato original. ¿Qué atajo usas en Edge?",
+   "opciones": [
+    "Ctrl + Mayús + V",
+    "Ctrl + Mayús + L",
+    "Ctrl + Mayús + P",
+    "Ctrl + V"
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "int-pr2-010",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 10,
+   "enunciado": "¿Qué tecla de función activa el Lector inmersivo en Edge?",
+   "opciones": [
+    "F11",
+    "F7",
+    "F12",
+    "F9"
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "int-pr2-011",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 11,
+   "enunciado": "En Chrome borras las \"contraseñas\" y los datos de \"Autocompletar formulario\". ¿Qué NO se elimina?",
+   "opciones": [
+    "Las direcciones escritas antes en los formularios.",
+    "Las tarjetas y direcciones guardadas en tu cuenta de Google.",
+    "Las entradas de Autocompletar del navegador.",
+    "Las contraseñas que habías guardado en el navegador."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "int-pr2-012",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 12,
+   "enunciado": "Al borrar la \"configuración de sitios web\" en Chrome, ¿qué se pierde?",
+   "opciones": [
+    "Las extensiones instaladas en el navegador y todas sus opciones.",
+    "Los permisos que habías concedido a las webs, como usar la cámara o la ubicación.",
+    "Los archivos que habías descargado desde las webs a la carpeta Descargas.",
+    "Los marcadores guardados en la barra y en el administrador de marcadores."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "int-pr2-013",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 13,
+   "enunciado": "Sobre los marcadores de Chrome, señala la afirmación FALSA.",
+   "opciones": [
+    "Se pueden organizar en carpetas desde el administrador de marcadores.",
+    "Se pueden buscar escribiendo @bookmarks en la barra de direcciones.",
+    "Un marcador eliminado se puede recuperar desde la papelera de Chrome.",
+    "La barra de marcadores se puede mostrar u ocultar desde el menú."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-014",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 14,
+   "enunciado": "De forma predeterminada, ¿qué hace Chrome con las ventanas emergentes?",
+   "opciones": [
+    "Las permite siempre, salvo que el sitio no use HTTPS.",
+    "Las bloquea y muestra un aviso en la barra de direcciones.",
+    "Las bloquea sin avisar y sin posibilidad de permitirlas.",
+    "Las abre en una ventana de Incógnito para aislarlas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "int-pr2-015",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 15,
+   "enunciado": "Has bloqueado las ventanas emergentes y siguen apareciendo avisos de una web. Según la ayuda de Google, ¿cuál puede ser la causa?",
+   "opciones": [
+    "Que estés suscrito a las notificaciones del sitio o que haya malware.",
+    "Que tengas demasiados marcadores guardados en la barra del navegador.",
+    "Que la web use HTTPS y Chrome no pueda filtrar su contenido cifrado.",
+    "Que la caché esté llena y haya que borrar el historial de descargas."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "int-pr2-016",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 16,
+   "enunciado": "Chrome indica que un sitio donde ibas a escribir tu DNI no usa una conexión privada. ¿Qué es lo recomendable?",
+   "opciones": [
+    "Borrar las cookies antes de escribirlos y volver a cargar la página.",
+    "Ampliar la página y comprobar que el logotipo parece el oficial.",
+    "No introducir datos personales y, si es posible, no usar el sitio.",
+    "Introducirlos desde una ventana de Incógnito para que viajen cifrados."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-017",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 17,
+   "enunciado": "¿Cuándo termina una sesión de Incógnito en Chrome?",
+   "opciones": [
+    "Al abrir una ventana normal del navegador.",
+    "Al apagar el equipo, aunque antes cierres todo.",
+    "Al cerrar todas las ventanas de Incógnito.",
+    "Al cerrar la primera pestaña de Incógnito."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "int-pr2-018",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 18,
+   "enunciado": "Quieres descargar a tu equipo un PDF enlazado en una web, sin abrirlo. ¿Qué opción del clic derecho usas?",
+   "opciones": [
+    "Abrir enlace en pestaña nueva.",
+    "Copiar dirección del enlace.",
+    "Guardar imagen como.",
+    "Guardar enlace como."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "int-pr2-019",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 19,
+   "enunciado": "Una web de noticias incluye anuncios de otra empresa, y esa empresa guarda un archivo en tu navegador. Ese archivo es:",
+   "opciones": [
+    "Una cookie de terceros.",
+    "Un marcador del navegador.",
+    "Un certificado del sitio.",
+    "Una cookie propia de la web."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "int-pr2-020",
+   "tema": "internet",
+   "origen": "practica",
+   "test": "Práctica Navegadores 2",
+   "n": 20,
+   "enunciado": "Usas un ordenador compartido y quieres consultar tu nómina dejando el menor rastro posible en él. ¿Qué haces?",
+   "opciones": [
+    "Usar Incógnito y dejar la ventana minimizada para después.",
+    "Usar una ventana normal y guardar la contraseña en el navegador.",
+    "Usar una ventana normal y cerrar solo la pestaña al terminar.",
+    "Usar Incógnito y cerrar todas sus ventanas al terminar."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-te3-001",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 1,
+   "enunciado": "De forma predeterminada, ¿quién puede crear un canal estándar en un equipo?",
+   "opciones": [
+    "Cualquier persona de la organización.",
+    "Solo el administrador de TI.",
+    "Solo los propietarios del equipo.",
+    "Todos los miembros del equipo."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-te3-002",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 2,
+   "enunciado": "Un canal privado creado en el equipo de Contratación se necesita ahora en el equipo de Personal. ¿Se puede mover?",
+   "opciones": [
+    "No: queda vinculado al equipo donde se creó.",
+    "Sí, pero antes hay que convertirlo en canal estándar.",
+    "Sí, lo puede mover cualquiera de sus miembros.",
+    "Sí, siempre que los dos equipos sean privados."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-te3-003",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 3,
+   "enunciado": "Quieres añadir a una persona de otra organización a un canal compartido. ¿Qué debe estar habilitado antes?",
+   "opciones": [
+    "El acceso público del equipo, que activa su propietario.",
+    "La moderación del canal por parte de un miembro.",
+    "La grabación en la nube de las reuniones del equipo.",
+    "La conexión directa B2B, que configuran los administradores."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-te3-004",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 4,
+   "enunciado": "En un canal de Teams con moderación, ¿quién tiene funciones de moderador de forma predeterminada?",
+   "opciones": [
+    "Los propietarios del equipo.",
+    "Todos los miembros del equipo.",
+    "Los invitados del equipo.",
+    "Quien publica el primer mensaje."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-te3-005",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 5,
+   "enunciado": "Un equipo se ha creado a partir de un grupo de Microsoft 365 que ya existía. Se añade una persona al grupo. ¿Qué ocurre en Teams?",
+   "opciones": [
+    "La persona entra solo como invitada hasta que se apruebe su alta.",
+    "No cambia nada, porque grupo y equipo se separan al crearlo.",
+    "El cambio de pertenencia se sincroniza automáticamente con el equipo.",
+    "El propietario del equipo tiene que invitarla de nuevo desde Teams."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-te3-006",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 6,
+   "enunciado": "Quien inició la grabación de una reunión de Teams abandona la reunión. ¿Qué pasa con la grabación?",
+   "opciones": [
+    "Continúa grabando.",
+    "Se detiene y se borra.",
+    "Se pausa hasta que vuelva.",
+    "Pasa a guardarse en su equipo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-te3-007",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 7,
+   "enunciado": "Sobre la grabación de reuniones en Teams, señala la afirmación FALSA.",
+   "opciones": [
+    "Los invitados no pueden iniciar la grabación.",
+    "Varias personas pueden grabar a la vez la misma reunión.",
+    "Al empezar, los participantes reciben un aviso automático.",
+    "La grabación aparece después en el chat de la reunión."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-008",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 8,
+   "enunciado": "Una asistente externa participó en una reunión grabada. ¿Cuándo podrá ver la grabación?",
+   "opciones": [
+    "Nunca, porque la grabación no se puede compartir fuera.",
+    "Cuando alguien la comparta expresamente con ella.",
+    "Siempre, por el mero hecho de haber asistido.",
+    "En cuanto termine la reunión, desde su propio OneDrive."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-009",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 9,
+   "enunciado": "¿Cuál de estos estados de Teams NUNCA se establece automáticamente?",
+   "opciones": [
+    "Ausente.",
+    "Vuelvo en seguida.",
+    "En una llamada.",
+    "En una reunión."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-010",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 10,
+   "enunciado": "¿Para cuál de estos estados NO se puede fijar una duración?",
+   "opciones": [
+    "Ocupado.",
+    "Disponible.",
+    "No molestar.",
+    "Aparecer como ausente."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-011",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 11,
+   "enunciado": "Quieres concentrarte en una tarea, pero seguir recibiendo las notificaciones. ¿Qué estado eliges?",
+   "opciones": [
+    "Modo de concentración.",
+    "Ocupado.",
+    "Desconectado.",
+    "No molestar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-012",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 12,
+   "enunciado": "Organizas una reunión y quieres que todo el mundo espere hasta que lo admitas, salvo tú y quien coorganiza. ¿Qué eliges para omitir la sala de espera?",
+   "opciones": [
+    "Personas de mi organización e invitados.",
+    "Personas de mi organización.",
+    "Solo organizadores y coorganizadores.",
+    "Todos."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-te3-013",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 13,
+   "enunciado": "¿Quién determina las opciones de reunión predeterminadas en Teams?",
+   "opciones": [
+    "El primer participante que entra en la reunión, y quedan fijas para todas.",
+    "El administrador de TI, aunque se pueden cambiar en una reunión concreta.",
+    "Cada participante para sí mismo, desde los controles de la propia reunión.",
+    "Microsoft, de forma que nadie en la organización puede modificarlas."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-te3-014",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 14,
+   "enunciado": "En Teams para escritorio en Windows, ¿qué combinación inicia un chat nuevo?",
+   "opciones": [
+    "Ctrl + E",
+    "Ctrl + Mayús + M",
+    "Ctrl + N",
+    "Ctrl + G"
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-te3-015",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 15,
+   "enunciado": "En Teams para escritorio, la combinación Ctrl + 2 sirve para:",
+   "opciones": [
+    "Abrir la segunda aplicación de la barra de aplicaciones.",
+    "Abrir el segundo equipo de la lista de equipos.",
+    "Pasar al segundo chat de la lista de conversaciones.",
+    "Dividir la pantalla en dos paneles iguales."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-te3-016",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 16,
+   "enunciado": "De forma predeterminada, ¿quién NO puede admitir personas desde la sala de espera de una reunión?",
+   "opciones": [
+    "Los coorganizadores.",
+    "Los organizadores.",
+    "Los moderadores.",
+    "Las personas asistentes."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-te3-017",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 17,
+   "enunciado": "Al crear un canal privado o compartido en Teams, ¿qué se crea automáticamente?",
+   "opciones": [
+    "Un equipo nuevo con los miembros del canal.",
+    "Un buzón de grabaciones en el equipo local.",
+    "Un sitio de SharePoint propio para ese canal.",
+    "Una carpeta en el OneDrive personal de quien lo crea."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-te3-018",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 18,
+   "enunciado": "Con la configuración predeterminada, al compartir tu pantalla en Teams, ¿en qué estado quedas?",
+   "opciones": [
+    "Ocupado.",
+    "Ausente.",
+    "No molestar.",
+    "Desconectado."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-te3-019",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 19,
+   "enunciado": "¿Qué NO queda recogido en la grabación de una reunión de Teams?",
+   "opciones": [
+    "El audio de las personas que intervienen en la reunión.",
+    "La pantalla que comparte una de las personas participantes.",
+    "El vídeo de la persona que está hablando por su cámara.",
+    "Los vídeos incrustados en una presentación de PowerPoint Live."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-te3-020",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica Teams 3",
+   "n": 20,
+   "enunciado": "Sobre los canales compartidos, señala la afirmación correcta.",
+   "opciones": [
+    "No se pueden convertir en estándar ni en privados.",
+    "Cualquier miembro del canal puede agregar a otras personas.",
+    "Están abiertos a toda la organización sin invitación.",
+    "Cualquier miembro del equipo puede crearlos."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-001",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 1,
+   "enunciado": "Abres un archivo que estaba solo en línea. ¿En qué estado queda?",
+   "opciones": [
+    "Disponible localmente: se ha descargado y puedes abrirlo sin conexión.",
+    "Pendiente de sincronizar: no se podrá volver a abrir hasta reiniciar.",
+    "Sigue solo en línea: se abre desde la nube y no ocupa nada en el disco.",
+    "Mantener siempre en este dispositivo: queda con el círculo verde relleno."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-002",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 2,
+   "enunciado": "Marcas una carpeta como \"Mantener siempre en este dispositivo\" y después se añade en ella un archivo desde otro equipo. ¿Cómo llega al tuyo?",
+   "opciones": [
+    "Se descarga como archivo siempre disponible.",
+    "Se guarda en la papelera hasta que lo aceptes.",
+    "No aparece hasta que vuelvas a marcar la carpeta.",
+    "Aparece como solo en línea, con el icono de nube."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-003",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 3,
+   "enunciado": "Buscas desde el escritorio de Windows una palabra que está dentro de un documento solo en línea. ¿Qué ocurre?",
+   "opciones": [
+    "No lo encuentra por su contenido, aunque sí podría hacerlo por el nombre.",
+    "No lo encuentra ni por nombre ni por contenido hasta descargarlo.",
+    "Lo encuentra solo si la carpeta está compartida con otra persona.",
+    "Lo encuentra por su contenido, porque Windows lo descarga para buscar."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-004",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 4,
+   "enunciado": "Una carpeta de OneDrive está solo en línea. ¿Puedes tener un archivo concreto de esa carpeta siempre disponible?",
+   "opciones": [
+    "Sí, marcando ese archivo como siempre disponible.",
+    "Sí, pero solo si es un documento de Word o de Excel.",
+    "No, los archivos heredan siempre el estado de la carpeta.",
+    "No, antes hay que descargar la carpeta completa."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-005",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 5,
+   "enunciado": "Quieres que una persona pueda leer un archivo compartido, pero no descargarlo. ¿Qué opción eliges?",
+   "opciones": [
+    "Puede revisar.",
+    "Puede editar.",
+    "No se puede descargar.",
+    "Puede ver."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-od3-006",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 6,
+   "enunciado": "Das permiso \"Puede editar\" sobre una carpeta compartida. ¿Qué puede hacer además esa persona con los elementos a los que accede?",
+   "opciones": [
+    "Convertirse en propietaria de la carpeta y quitarte el acceso.",
+    "Solo añadir archivos nuevos, sin tocar los que ya estaban.",
+    "Solo abrirlos y modificar su contenido, sin moverlos ni eliminarlos.",
+    "Copiarlos, moverlos, cambiarles el nombre, compartirlos y eliminarlos."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-od3-007",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 7,
+   "enunciado": "Envías un vínculo \"Solo las personas agregadas\" a alguien que no tenía acceso previo al archivo. ¿Qué ocurre?",
+   "opciones": [
+    "Le da acceso si pertenece a la misma organización que tú.",
+    "No le da acceso: ese vínculo solo sirve a quien ya lo tenía.",
+    "Le da acceso de lectura durante el tiempo que dure el vínculo.",
+    "Le pide una contraseña y, si la acierta, le deja entrar."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-od3-008",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 8,
+   "enunciado": "Cambias el permiso directo de una persona a \"Puede ver\", pero sigue pudiendo editar el archivo. ¿Cuál es la explicación más probable?",
+   "opciones": [
+    "Tiene acceso de edición por otra vía: un grupo, una carpeta, un sitio o un vínculo.",
+    "Los permisos de OneDrive no se pueden reducir una vez concedidos.",
+    "El permiso \"Puede ver\" también permite editar los documentos de Microsoft 365.",
+    "El cambio solo se aplica cuando el archivo se elimina y se vuelve a subir."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-009",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 9,
+   "enunciado": "Desde el Explorador de archivos, ¿cómo accedes a las versiones anteriores de un archivo de OneDrive?",
+   "opciones": [
+    "Desde las propiedades del disco, en la pestaña de herramientas.",
+    "Doble clic sobre el icono de la papelera de reciclaje de Windows.",
+    "Clic derecho sobre el archivo y \"Liberar espacio\".",
+    "Clic derecho sobre el archivo y \"Historial de versiones\"."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-od3-010",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 10,
+   "enunciado": "¿Qué ocurre con los elementos del Escritorio al hacer copia de seguridad de esa carpeta con OneDrive?",
+   "opciones": [
+    "Se comparten automáticamente con todas las personas de tu organización.",
+    "Se comprimen en un archivo que solo puede abrirse desde la web.",
+    "Aparecen también en el escritorio de los otros equipos donde uses OneDrive.",
+    "Quedan bloqueados hasta que desactives la copia de seguridad."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-od3-011",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 11,
+   "enunciado": "¿Desde dónde se administra la copia de seguridad de carpetas de OneDrive en Windows?",
+   "opciones": [
+    "Configuración de OneDrive, en \"Sincronización y copia de seguridad\".",
+    "Explorador de archivos, en las propiedades de la papelera.",
+    "Panel de control de Windows, en \"Programas y características\".",
+    "Outlook, en las opciones de la cuenta de correo."
+   ],
+   "correcta": 0
+  },
+  {
+   "id": "out-pr-od3-012",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 12,
+   "enunciado": "¿Qué le pasa al Almacén personal de OneDrive tras un periodo de inactividad?",
+   "opciones": [
+    "Deja de sincronizarse de forma definitiva.",
+    "Se bloquea y hay que desbloquearlo de nuevo.",
+    "Se vacía y los archivos van a la papelera.",
+    "Pasa a ser una carpeta normal sin protección."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-od3-013",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 13,
+   "enunciado": "¿Con cuál de estos métodos se puede verificar la identidad para entrar en el Almacén personal?",
+   "opciones": [
+    "Con la pregunta secreta que se eligió al instalar Windows.",
+    "Solo con un certificado electrónico emitido por la Administración.",
+    "Huella, reconocimiento facial, PIN o un código enviado por correo o SMS.",
+    "Únicamente repitiendo la contraseña de la cuenta de Microsoft."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-od3-014",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 14,
+   "enunciado": "Sobre un archivo que subes a OneDrive, señala la afirmación correcta.",
+   "opciones": [
+    "Lo ven automáticamente tus contactos de Outlook.",
+    "Lo puede ver toda tu organización desde que se sube.",
+    "Es público en internet mientras no le pongas contraseña.",
+    "Es privado hasta que decidas compartirlo."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-od3-015",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 15,
+   "enunciado": "¿Qué permiso de OneDrive está pensado para que se sugieran cambios en un documento de Word?",
+   "opciones": [
+    "Puede editar.",
+    "Puede ver.",
+    "No se puede descargar.",
+    "Puede revisar."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-od3-016",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 16,
+   "enunciado": "¿Cuáles de estas son carpetas estándar del equipo de las que OneDrive puede hacer copia de seguridad?",
+   "opciones": [
+    "Controladores y registro.",
+    "Escritorio y Documentos.",
+    "Papelera y archivos temporales.",
+    "Archivos de programa y Windows."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-od3-017",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 17,
+   "enunciado": "¿Qué función de Windows puede convertir solos en \"solo en línea\" los archivos que llevas tiempo sin abrir?",
+   "opciones": [
+    "El Administrador de tareas.",
+    "El Sensor de almacenamiento.",
+    "El Desfragmentador de discos.",
+    "El Historial de archivos."
+   ],
+   "correcta": 1
+  },
+  {
+   "id": "out-pr-od3-018",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 18,
+   "enunciado": "Usas \"Agregar personas\" en OneDrive. ¿A quién puedes añadir?",
+   "opciones": [
+    "Solo a una persona cada vez, y nunca a un grupo.",
+    "A cualquier persona externa, diga lo que diga tu organización sobre ello.",
+    "A personas o grupos, y a externas si tu organización lo permite.",
+    "Solo a personas de tu misma unidad administrativa."
+   ],
+   "correcta": 2
+  },
+  {
+   "id": "out-pr-od3-019",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 19,
+   "enunciado": "Sobre los archivos solo en línea de OneDrive, señala la afirmación FALSA.",
+   "opciones": [
+    "Muestran un icono de nube en el Explorador de archivos.",
+    "Se descargan cuando los abres.",
+    "No se pueden abrir sin conexión a internet.",
+    "Ocupan en el disco lo mismo que los archivos descargados."
+   ],
+   "correcta": 3
+  },
+  {
+   "id": "out-pr-od3-020",
+   "tema": "outlook",
+   "origen": "practica",
+   "test": "Práctica OneDrive 3",
+   "n": 20,
+   "enunciado": "Usando el historial de versiones, ¿cuántos archivos puedes restaurar en una misma operación?",
+   "opciones": [
+    "Todos los de una carpeta.",
+    "Uno cada vez.",
+    "Todos los de tu cuenta.",
+    "Hasta diez."
+   ],
+   "correcta": 1
   }
  ]
 }
